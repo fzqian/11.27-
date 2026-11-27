@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>招生谈单题库｜接通建联 6 题 + 价值传递 16 题</title>
+<meta name="description" content="按《接通建联》四要件与《价值传递》形态/出口/落点三段口径出的 22 道题：判断、选择、填空，附答案、解析与出处，支持按段筛选与勾选后只打印已选题。">
+<style>
+:root{
+  --bg:#F5F2EC; --paper:#FFFFFF; --ink:#16202C; --ink2:#5A6472; --ink3:#8C949F;
+  --navy:#1F3A5F; --navy2:#2C527F; --red:#A33F31; --redbg:#FAF0ED;
+  --green:#17695F; --greenbg:#ECF4F1; --amber:#8A6A1F; --amberbg:#FBF4E4;
+  --blue:#2563EB; --bluebg:#E8EFFF;
+  --line:#E6E1D6; --line2:#EFEBE2;
+  --shadow:0 1px 2px rgba(22,32,44,.04),0 8px 24px -12px rgba(22,32,44,.18);
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Courier New",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+  font-size:15px;line-height:1.78;-webkit-font-smoothing:antialiased}
+::selection{background:#C9D8E8}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(245,242,236,.92);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:980px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;gap:14px}
+.nav-brand{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--navy)}
+.nav-brand i{width:16px;height:16px;border-radius:4px;background:var(--navy);display:inline-block;flex:none}
+.nav-r{margin-left:auto;font-size:12.5px;color:var(--ink2);display:flex;gap:12px;flex-wrap:wrap}
+.nav-r a{color:var(--navy);text-decoration:none;border-bottom:1px dashed #BFB6A2}
+.nav-r a:hover{border-bottom-style:solid}
+
+.wrap{max-width:980px;margin:0 auto;padding:34px 24px 70px}
+
+/* ---------- 抬头 ---------- */
+.hd{margin:0 0 24px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--ink3);text-transform:uppercase}
+.hd h1{margin:10px 0 12px;font-size:30px;line-height:1.35;letter-spacing:-.01em}
+.hd h1 em{font-style:normal;color:var(--green)}
+.hd .lead{margin:0;font-size:15px;color:var(--ink2);max-width:780px}
+.hd .lead b{color:var(--ink);font-weight:700}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
+.meta span{font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:4px 11px 5px}
+.meta span b{color:var(--navy);font-weight:700}
+
+/* ---------- 工具条 ---------- */
+.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin:0 0 10px;
+  box-shadow:var(--shadow)}
+.bar2{margin:0 0 28px;background:#FCFBF7}
+.bar .t{font-size:13px;color:var(--ink2)}
+.bar .t b{color:var(--ink)}
+.bar .sp{margin-left:auto}
+.btn{appearance:none;font:inherit;font-size:13px;line-height:1;padding:8px 13px 9px;border-radius:999px;
+  background:#fff;border:1px solid rgba(31,58,95,.22);color:#3F5675;cursor:pointer}
+.btn:hover{background:#FBF9F3}
+.btn.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.fb{appearance:none;font:inherit;font-size:12.5px;line-height:1;padding:7px 12px 8px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink2);cursor:pointer}
+.fb b{font-weight:700;color:var(--ink3);margin-left:2px}
+.fb:hover{border-color:#BFB6A2}
+.fb.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.fb.on b{color:rgba(255,255,255,.72)}
+#pkn{font-size:12.5px;color:var(--ink3);white-space:nowrap}
+#pkn b{color:var(--navy);font-weight:700}
+
+/* ---------- 分组 ---------- */
+.grp{margin:0 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.grp .k{font:700 12px/1 var(--mono);letter-spacing:.08em;color:#fff;
+  background:var(--navy);border-radius:5px;padding:5px 9px}
+.grp h2{margin:0;font-size:19px;letter-spacing:-.005em}
+.grp .n{font-size:12.5px;color:var(--ink3)}
+.grp-note{margin:0 0 6px;font-size:13.5px;color:var(--ink2);max-width:830px}
+.blk{margin:0 0 8px}
+.set.empty,.blk.empty{display:none}
+
+/* 小段标题 */
+.sgrp{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;
+  margin:26px 0 12px;padding:3px 0 3px 12px;border-left:3px solid var(--navy)}
+.sgrp.t1{border-color:var(--blue)}
+.sgrp.t2{border-color:#0E9F6E}
+.sgrp.t3{border-color:#D97706}
+.sgrp.t4{border-color:#9AA2AC}
+.sgrp .m{font-family:inherit;font-weight:700;font-size:13.5px;line-height:1;color:var(--ink3)}
+.sgrp.t1 .m{color:var(--blue)} .sgrp.t2 .m{color:#0E9F6E}
+.sgrp.t3 .m{color:#D97706} .sgrp.t4 .m{color:#8C949F}
+.sgrp h3{margin:0;font-size:15.5px;letter-spacing:.01em}
+.sgrp .d{font-size:12.5px;color:var(--ink3)}
+.sgrp .d b{color:var(--ink2);font-weight:700}
+
+/* ---------- 题目 ---------- */
+.q{background:var(--paper);border:1px solid var(--line);border-radius:14px;scroll-margin-top:64px;
+  padding:20px 22px 18px;margin:0 0 14px;box-shadow:var(--shadow);transition:box-shadow .15s,border-color .15s}
+.q[data-hide]{display:none}
+.q.pk{border-color:#B9C7DA;box-shadow:0 0 0 3px rgba(31,58,95,.07),var(--shadow)}
+.q-h{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 0 10px}
+.q-no{font:700 13px/1 var(--mono);color:var(--ink3);letter-spacing:.06em}
+.ty{font-size:11.5px;font-weight:700;letter-spacing:.04em;border-radius:5px;padding:2px 8px 3px;line-height:1.4}
+.ty.pd{background:#E8EFFF;color:#2563EB;border:1px solid #D3E0FB}
+.ty.xz{background:#E6F9F1;color:#0E8A63;border:1px solid #CDEEDF}
+.ty.tk{background:#FFF4DF;color:#A9741A;border:1px solid #F0DFBE}
+.q-h .src{margin-left:auto;font-size:11.5px;color:var(--ink3)}
+.pick{appearance:none;font:inherit;font-size:11.5px;line-height:1.3;padding:3px 10px 4px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink3);cursor:pointer;white-space:nowrap}
+.pick:hover{border-color:#BFB6A2;color:var(--ink2)}
+.pick.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.stem{margin:0;font-size:15.5px;line-height:1.8;color:#1D2733}
+.stem b{font-weight:700}
+.blank{display:inline-block;width:44px;height:.86em;font-size:0;vertical-align:-.1em;
+  margin:0 4px;border-bottom:1.5px dashed #C0AE90;color:transparent;user-select:none}
+.blank.w{width:84px}
+.blank.xl{width:138px}
+ol.ops{margin:12px 0 2px;padding:0;list-style:none;display:grid;gap:7px}
+ol.ops li{font-size:14.5px;line-height:1.7;color:#2B3644;padding-left:26px;position:relative}
+ol.ops li i{position:absolute;left:0;top:2px;font-style:normal;font-weight:700;
+  font-family:var(--mono);font-size:12.5px;color:var(--ink3)}
+.q-f{display:flex;align-items:center;gap:10px;margin:14px 0 0}
+.ans{display:none;margin:14px 0 0;padding:13px 15px 14px;border-radius:10px;
+  background:var(--greenbg);border:1px solid #D6E8E2}
+.ans.show{display:block}
+.ans .k{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--green)}
+.ans .v{margin:6px 0 0;font-size:14.5px;line-height:1.75;color:#22303C}
+.ans .v b{color:#0B5A48}
+.ans .x{margin:9px 0 0;padding-top:9px;border-top:1px dashed #C9DED6;font-size:13.5px;line-height:1.72;color:#3B4A56}
+.ans .x b{color:var(--ink)}
+.showall .ans{display:block}
+
+/* ---------- 尾 ---------- */
+.foot{margin:34px 0 0;padding-top:18px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink3);line-height:1.8}
+.foot b{color:var(--ink2)}
+
+@media (max-width:700px){
+  .wrap{padding:24px 15px 50px}
+  .hd h1{font-size:23px}
+  .q{padding:16px 15px 15px}
+  .q-h .src{margin-left:0;width:100%;order:3}
+  .q-h .pick{order:2;margin-left:auto}
+  .q-f .btn{padding:9px 15px 10px}
+  .bar .sp{display:none}
+  #pkn{margin-left:0}
+}
+
+@media print{
+  body{background:#fff}
+  .nav,.bar,.q-f,.pick{display:none !important}
+  .q{break-inside:avoid;box-shadow:none;page-break-inside:avoid;border-color:#DDD8CC}
+  .ans{display:block !important;background:#F7FAF9}
+  .wrap{max-width:none;padding:0}
+  .q[data-hide]{display:none !important}
+  body.pp .q:not(.pk){display:none !important}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-in">
+  <div class="nav-brand"><i></i><span>体德智训 · 招生谈单题库</span></div>
+  <div class="nav-r">
+    <a href="#gA">接通建联 6</a>
+    <a href="#gB">价值传递 16</a>
+    <a href="价值传递(可用于案例分享).html">价值传递案例页</a>
+  </div>
+</div></nav>
+
+<div class="wrap">
+
+<header class="hd">
+  <div class="eyebrow">Quiz · 25 题</div>
+  <h1>接通建联 + 价值传递<br><em>二十五道判断、选择、填空</em></h1>
+  <p class="lead">题不考记忆，考的是<b>遇到具体那句话时你先做什么</b>。前 6 题出自《接通建联》的四要件与口径细则；后 19 题出自《价值传递》，按<b>形态 / 出口 / 落点 / 口径</b>四小段排开，可以整段挑，也可以单题勾选后只打印选中的。每题都标了出处，答错了能直接翻回原文核对。</p>
+  <div class="meta">
+    <span><b>6</b> 接通建联</span>
+    <span><b>19</b> 价值传递</span>
+    <span>判断 <b>10</b> · 选择 <b>12</b> · 多选 <b>1</b> · 填空 <b>2</b></span>
+    <span>建议 <b>30 分钟</b>，闭卷做</span>
+  </div>
+</header>
+
+<div class="bar">
+  <span class="t">答案默认收起，做完再对 · <b>答完一起看</b>更接近真实判断</span>
+  <span class="sp"></span>
+  <button class="btn" id="tAll" type="button">展开全部答案</button>
+  <button class="btn" id="tPrint" type="button">打印全部</button>
+</div>
+
+<div class="bar bar2">
+  <span class="t">按段筛</span>
+  <button class="fb on" type="button" data-f="all">全部<b>25</b></button>
+  <button class="fb" type="button" data-f="接通">接通<b>6</b></button>
+  <button class="fb" type="button" data-f="形态">形态<b>4</b></button>
+  <button class="fb" type="button" data-f="出口">出口<b>10</b></button>
+  <button class="fb" type="button" data-f="落点">落点<b>4</b></button>
+  <button class="fb" type="button" data-f="口径">口径<b>1</b></button>
+  <span class="sp"></span>
+  <span id="pkn">已选 <b>0</b> 题</span>
+  <button class="btn" id="tPickPrint" type="button">只打印已选</button>
+  <button class="btn" id="tClear" type="button">清空选题</button>
+</div>
+
+<!-- ============ A 接通建联 ============ -->
+<section class="blk" id="gA">
+<div class="grp"><span class="k">A</span><h2>接通建联</h2><span class="n">四要件：自我介绍 · 称呼客户 · 说明来意 · 客户回应</span></div>
+<p class="grp-note">这 6 题对应两个最容易做错的地方：把陌生线索和私域转接用同一套开场；客户不给名字时把「称呼」做成了「盘问」。</p>
+
+<div class="set">
+<article class="q" data-tag="接通">
+  <div class="q-h"><span class="q-no">A1</span><span class="ty pd">判断</span><span class="src">出处：口径细则 · 两种线索两种开口</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">「直接线索（陌生）」和「私域转接（已聊过）」只是渠道不同，开场话术可以互换——四要件反正都是那四个。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">两类线索的差别只有一处：<b>开口时「已知信息」的多少</b>。用错类型最典型的症状，就是客户已经说过三遍的信息被问第四遍。</p>
+    <p class="x"><b>做法上的分野：</b>直接线索要从「我是谁」开始立起 ①②③；私域转接要先看转接前的聊天记录，顺着原有意向承接，不从头打招呼，③ 变成<b>复述已知 + 确认</b>，而不是问一遍。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="接通">
+  <div class="q-h"><span class="q-no">A2</span><span class="ty tk">填空</span><span class="src">出处：四要件 · 首页四张卡</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">四要件是 ①<span class="blank">＿＿</span> ②<span class="blank">＿＿</span> ③<span class="blank">＿＿</span> ④<span class="blank">＿＿</span>；其中 ①②③ 判的是<b>销售的行动</b>，④ 判的是<span class="blank">＿＿</span>。直接线索的开场一句话，要同时立起 ①②③：带<span class="blank">＿＿</span>的自我介绍 + <span class="blank w">＿＿</span> + <span class="blank xl">＿＿</span>。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案</div>
+    <p class="v">① <b>自我介绍</b>（我是谁）② <b>称呼客户</b>（怎么叫他）③ <b>说明来意</b>（谈什么）④ <b>客户回应</b>（他有没有接）。<br>④ 判的是<b>客户的动作</b>——给信息、提问题、确认到具体点。<br>一句话里要办三件事：带<b>资历</b>的自我介绍 + <b>问称呼</b> + <b>给几个方向让客户挑切入点</b>。</p>
+    <p class="x"><b>关键在「带资历」：</b>模板里那句「从业 7 年、一线带训＋健身房管理、国职＋NASM 双认证」是<b>格式</b>，不是台词。当场按自己的真实情况写——几年、带过什么、拿过什么证，能被验证才叫自我介绍。照抄别人的资历，第一句就站不住。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="接通">
+  <div class="q-h"><span class="q-no">A3</span><span class="ty xz">选择</span><span class="src">出处：代称也算称呼（2026-11-10 补充口径）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户在留资信息里写了「姓黄」。开场第二句，你怎么称呼他？</p>
+  <ol class="ops">
+    <li><i>A</i>同学，先了解一下你的情况</li>
+    <li><i>B</i>黄哥，先了解一下你的情况</li>
+    <li><i>C</i>宝子，先了解一下你的情况</li>
+    <li><i>D</i>先问你全名怎么称呼，再往下聊</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">② 判的是<b>「有没有给客户一个称呼」</b>，但客户说过了就必须用上。<b>说了「姓黄」还叫「同学」，属于「没接住客户给的信息」</b>，② 不成立。</p>
+    <p class="x"><b>代称只顶替「客户没说」这一种情况。</b>而且全程只用一个——一句「宝子」一句「姐妹」来回换，显得没在听；选词跟客户的年纪、语气对上即可：「铁子」「好兄弟」偏熟络，「同学」「宝子」「姐妹」偏轻。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="接通">
+  <div class="q-h"><span class="q-no">A4</span><span class="ty pd">判断</span><span class="src">出处：代称也算称呼</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户回一句「随便，你看着叫」。这时候要追问真名，问到为止——不然 ②「称呼客户」不算完成。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">问过、客户不肯说或回「随便」，<b>再追就成了盘问</b>。这时换一个代称接着聊，<b>② 照样成立</b>。</p>
+    <p class="x"><b>口径原话：</b>「问了客户不肯说、或者回一句『随便』，再追就成了盘问。」代称不是退而求其次，是这一条本来就允许的两条路之一。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="接通">
+  <div class="q-h"><span class="q-no">A5</span><span class="ty xz">多选</span><span class="src">出处：八句禁区 · 一票否决</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">下面哪些踩了「八句禁区」？（多选）</p>
+  <ol class="ops">
+    <li><i>A</i>还在吗</li>
+    <li><i>B</i>说句话呀</li>
+    <li><i>C</i>哈喽？</li>
+    <li><i>D</i>在不在？看到回一下</li>
+    <li><i>E</i>客户沉默时，发一个「流汗」表情</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：A B C D E，全选</div>
+    <p class="v">原文列了 6 句 + 一类表情，但<b>判违规看的是意图，不是原句</b>：「哈喽？」「？？」这类<b>追问同一件事</b>的，都属于同一类。</p>
+    <p class="x"><b>为什么单独拎出来考：</b>这一条是<b>一票否决</b>性质——四要件全齐、话术也对，只要用了禁区话术，就不算做得好。新人最容易在客户沉默时踩这一脚。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="接通">
+  <div class="q-h"><span class="q-no">A6</span><span class="ty xz">选择</span><span class="src">出处：接通建联案例 c2 原文</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">开场两句立住之后，客户说：「可以等晚点吗？8 点多。」你怎么回？</p>
+  <ol class="ops">
+    <li><i>A</i>好的，那我 8 点准时找你，先简单说两句</li>
+    <li><i>B</i>可以的，兄弟，你到时候联系我</li>
+    <li><i>C</i>那你先忙，我明天再问你</li>
+    <li><i>D</i>8 点前有空的话，先看看课程资料</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">案例原文就这一句：<b>「可以的，兄弟，你到时候联系我」</b>——不问第二遍。两小时后客户自己回来，第一句是「先了解证书吧」。</p>
+    <p class="x"><b>这一题考的是心态：</b>接通建联的关键不是把人留住，是<b>让客户想回来的时候知道找谁</b>。A 把「晚点」又变回「现在」，C 把主动权让给了明天，D 在客户明确说忙的时候还塞任务。</p>
+  </div>
+</article>
+</div>
+</section>
+
+<!-- ============ B 价值传递 ============ -->
+<section class="blk" id="gB">
+<div class="grp"><span class="k">B</span><h2>价值传递</h2><span class="n">四段：形态 · 出口 · 落点 · 口径</span></div>
+<p class="grp-note">19 题全部落在原文上，按四小段排开：<b>形态</b> 4 题查「三件讲全没有」，<b>出口</b> 10 题查「路径还是名单／保证」，<b>落点</b> 4 题查「客户下一句变没变」，<b>口径</b> 1 题查「分怎么算」。出口里的 <b>B12–B14</b> 单独考「证书去向」，取自价值传递案例陈舒那一组 16:12 的原话。</p>
+
+<!-- ---------- 形态 ---------- -->
+<div class="set">
+<div class="sgrp t1"><span class="m">①</span><h3>形态</h3><span class="d">我买的到底是什么 —— <b>三件都在才算讲全</b></span></div>
+
+<article class="q" data-tag="形态">
+  <div class="q-h"><span class="q-no">B1</span><span class="ty tk">填空</span><span class="src">出处：① 形态</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">形态回答的是客户心里那句「我买的到底是什么」，要讲到的三件是：<span class="blank w">＿＿＿</span>、<span class="blank w">＿＿＿</span>、<span class="blank w">＿＿＿</span>。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：三个月线下 + 九个月线上 + 两年复训</div>
+    <p class="v">三件都在，形态才算讲全。判的是<b>讲的件数</b>，不是讲得多漂亮。</p>
+    <p class="x"><b>缺失的代价：</b>只讲「三个月线下 25200」，客户自然算成「三个月，两万五」。他不知道九个月线上还在、两年内还能免费回来复训—— <b>同样的价格，买到的东西在客户心里缩水了三分之二。</b></p>
+  </div>
+</article>
+
+<article class="q" data-tag="形态">
+  <div class="q-h"><span class="q-no">B2</span><span class="ty pd">判断</span><span class="src">出处：01 组（线索 168584）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户上来只问「先了解下学费」。他既然只问价格，那就只讲三个月线下多少钱——这样回答最省时间，形态也不算漏。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">客户问价格，不等于只想买三个月。01 组就是这么丢的：<b>只讲了三个月的课，没讲九个月线上和两年内复训</b>，客户听到的是一份「三个月两万五」的报价，后面自然接一句「这个超预算了」。</p>
+    <p class="x"><b>正确顺序：</b>先把三件讲完（形态），再把价格挂上去。系统对这类漏项给的两个标签是「课程形态<b>未讲全</b>」「未说明<b>学习产出</b>」——都是可以自查的硬指标。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="形态">
+  <div class="q-h"><span class="q-no">B3</span><span class="ty xz">选择</span><span class="src">出处：10 组（线索 167830）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户问「你们这个学多久」。你手边那份资料，标题上写的是「<b>两年三＋九模式</b>」。你怎么答？</p>
+  <ol class="ops">
+    <li><i>A</i>咱们系统培训的周期是 3 个月的哈，完整的健身教练培训课程周期是三个月</li>
+    <li><i>B</i>两年三＋九：三个月线下，毕业后九个月线上，两年内还能免费回来复训一次</li>
+    <li><i>C</i>课程内容比较多，我发你一份资料，你自己先看一下</li>
+    <li><i>D</i>三个月就能考证上岗，后面的不用管</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">10 组的原文就是 A：发的笔记标题写着「咱们体德课程是两年三＋九模式」，客户一问「学多久」，嘴上答的是「咱们系统培训的周期是 3 个月的哈」「完整的健身教练培训课程周期是三个月」。<b>资料写三＋九，嘴上只说三个月。</b></p>
+    <p class="x"><b>图和嘴不一致时，客户记住的永远是更短的那个。</b>那条对话最后一句不是客户的问题，是老师自己在问「咱们是想系统学习，考证，做教练对吗」——客户已经没得问了。C 把「讲形态」这件事交给了客户自己完成；D 直接把九个月和复训删掉了，性质更重。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="形态">
+  <div class="q-h"><span class="q-no">B4</span><span class="ty pd">判断</span><span class="src">出处：02 组（线索 169316）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">老师把三个月的课程资料发过去，客户回了两个「好的」。客户都说「好的」了，说明形态已经讲清楚了。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">02 组整段只有 10 条：发课程 → 客户「好的」→ 发培育体系笔记 → 客户「好的」→ <b>消失</b>。第二天老师追问「课程都了解清楚了嘛」，第三天再问「是有什么疑问嘛」，全程没回。</p>
+    <p class="x"><b>客户回「好的」不代表他懂了，可能代表他没话可问。</b>他手上只有「三个月」这一件事，不知道还能问什么。发资料之前，先把三件讲成一句人话——「三个月线下、九个月线上、两年内可以回来复训」——客户才知道往下该问什么。</p>
+  </div>
+</article>
+</div>
+
+<!-- ---------- 出口 ---------- -->
+<div class="set">
+<div class="sgrp t2"><span class="m">②</span><h3>出口</h3><span class="d">买完能得到什么 —— 就业路径／收入区间／证书去向，<b>至少一条讲透</b>；名单和保证都不算</span></div>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B5</span><span class="ty xz">选择</span><span class="src">出处：05 / 06 / 07 组</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户在小城市，问：「推荐就业是推荐到哪里？」下面哪种答法算把「出口」讲透了？</p>
+  <ol class="ops">
+    <li><i>A</i>全国都有合作的就业单位</li>
+    <li><i>B</i>我们还有自营品牌健萌，长沙、南京、苏州、深圳都有门店</li>
+    <li><i>C</i>先问他想回哪个城市，再按意向城市和门店类型推 1~5 家，让他自己挑一家；流程、一对一辅导、工资和前景谁把关，一并说清</li>
+    <li><i>D</i>我们就业率很高，不用担心找不到工作</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：C</div>
+    <p class="v">A、B 是<b>名单</b>，D 是<b>保证</b>，只有 C 是<b>路径</b>：先问城市（把「小县城」这个真实处境接住），再给「按你的城市和门店类型推 1~5 家、你自己挑」，最后落到具体动作——把柳州的合作单位查一下发过去。</p>
+    <p class="x"><b>为什么 A、B 不算：</b>客户听完仍然不知道自己能去哪。名单回答的是「你们有多少」，路径回答的是「我下一步干什么」——出口要的是后者。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B6</span><span class="ty pd">判断</span><span class="src">出处：06 组（线索 164590）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户问「工资什么水平」，回一句「8-12k 是普遍的」就够了——数字给了，出口就算讲透。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">出口是「买完能得到什么」：<b>就业路径 / 收入区间 / 证书去向，至少一条讲透</b>。8-12k 是平均数，没有刻度——入职第几个月、哪个城市、什么门店、底薪多少、提成怎么算，一个都没有，客户记不住也代不进去。</p>
+    <p class="x"><b>06 组更典型：</b>客户先问工资，老师第一次答的是「我不用自己找学生，学生都会找上门来」——那是<b>答怎么获客</b>，不是答工资；隔了一条视频才补「8-12k」。答偏一次，客户的追问就变成了疑心。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B7</span><span class="ty xz">选择</span><span class="src">出处：04 组（线索 168210）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户 24 岁、自己练了五年、正在打工想转行，第二句就说「我想考证＋了解一下未来就业」，之后又连问了三次「就业方向」。下面哪种答法最接近把出口讲出来？</p>
+  <ol class="ops">
+    <li><i>A</i>你想了解哪方面的？</li>
+    <li><i>B</i>阶段三会学纠正类的板块，那部分就是讲怎么带客户</li>
+    <li><i>C</i>全国合作企业 3000 多家，方向肯定不缺</li>
+    <li><i>D</i>前期先做一线教练，往上是资深教练、管理层或教学导师，再往后可以创业、做独立培训师、打比赛</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：D</div>
+    <p class="v">04 组原文就是 A → B → C 三连：第一次要身材照，第二次反问「你想了解哪方面的」，第三次答「阶段三会学纠正类的板块」——<b>那是课程，不是出路</b>；第四次才给一句「主要就是往健身方向发展」加「全国合作企业 3000 多家」。</p>
+    <p class="x"><b>真正有用的那句是什么时候出来的：</b>客户说「我交手机了，明天说」之后二十秒才补上——「前期往一线做教练，后期往培训讲师、门店店长」。客户问「就业方向」，问的不是你有多少家，是<b>「我从哪一级开始、几年后能到哪一级」</b>。把台阶按顺序摆出来，比「3000 多家」有用得多。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B8</span><span class="ty xz">选择</span><span class="src">出处：05 组（线索 167157）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户 26 岁、初中学历、眼下没上班，问：「我这种没什么经验的，去门店做教练会不会没业绩？」你怎么答？</p>
+  <ol class="ops">
+    <li><i>A</i>新教练前面需要三个月左右的积累期，谁都是从新教练过来的</li>
+    <li><i>B</i>我们就业率很高，这个你不用担心</li>
+    <li><i>C</i>前三个月大概能拿多少、多久能到平均线、私教门店和工作室差在哪——三个数摆给他</li>
+    <li><i>D</i>先去学，学出来自然就有业绩了</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：C</div>
+    <p class="v">A 就是 05 组原文（还接了一句「谁都是从新教练过来的」）。话没错，<b>但客户要的不是安慰，是数</b>：他 26 岁、初中学历、眼下没收入，三个数正好对上他的处境——这个月怎么活、多久能稳住、两条路差多少。</p>
+    <p class="x"><b>他问的是风险，不是态度。</b>「会不会没业绩」翻过来就是「前几个月我靠什么吃饭」。B、D 都是保证，客户听完只能再问一遍。左栏那句「新教练需要三个月积累期」如果再往前一步，把三个月的大致区间说出来，这题就通了。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B9</span><span class="ty pd">判断</span><span class="src">出处：15 组（线索 167774）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户翻完七张证书，问：「这些证书，可以找工作了？」这时候应该顺势再讲一遍七张证的区别，把专业度立住。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">15 组原文就是这么做的：又讲一遍证书分类，补一句「做教练需要专业能力嘛，也是这三个月学习的内容」，然后问「咱们多大了呀」。<b>这是他整段对话里唯一的出口问题，被听成了「你分不清证书」。</b></p>
+    <p class="x"><b>两件事别混：</b>证书回答的是「我凭什么被录用」，找工作回答的是「谁把我送到面试桌前」。<b>证书本身</b>（有几本、谁发、通过率）是资料；<b>证书去向</b>（你这城市、这单位认哪一种）才是出口，别拿前者顶后者。<b>「谁把我送到面试桌前」才是他花钱买的那部分</b>——第四阶段开始收意向、老师先筛一遍匹配的单位、学生从里面选、老师帮约面试，再补一句「这是部分学生的薪资情况」，让「找到工作拿多少」也有个锚。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B10</span><span class="ty pd">判断</span><span class="src">出处：16 组（线索 166691）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户问「属于包就业吗」，答「我们不能过度承诺说包就业」。这句说完，出口就算讲到位了。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">「不能过度承诺」这句是对的，但<b>说完必须接流程，否则「不承诺」在客户耳朵里就等于「没有」</b>。16 组说完这句，补的是「学校给你推荐的健身房，做了一段时间觉得不合适，我们还可以继续帮你推荐」「我们负责把你护送上岗」——还是态度，没有流程。</p>
+    <p class="x"><b>客户问的是过程，不是保单。</b>谁在做（就业部老师）、什么时候开始（第四阶段收意向）、按什么挑（城市＋薪资＋发展前景）、挑几家（3~5 家）、多久回访（定时定月）——这五件事说出来，「不能承诺」才不显得像推脱。这个客户 19 岁、明年毕业，他最需要的恰恰是「什么时候开始准备」。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B11</span><span class="ty xz">选择</span><span class="src">出处：14 组（线索 168610）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">老师问「你主要考虑费用还是时间还是就业」，客户回两个字「就业」，同一分钟又问「课程内容包括什么」。接下来四十多分钟，先讲哪个？</p>
+  <ol class="ops">
+    <li><i>A</i>两个都答，先讲课程内容，因为客户确实问了</li>
+    <li><i>B</i>先讲就业，再从就业倒回去讲课程——他自己选的那一项，才是他真正在意的</li>
+    <li><i>C</i>先讲费用，把赛普多少钱、乐刻没法比讲清楚</li>
+    <li><i>D</i>先问预算，预算不够讲了也白讲</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">14 组的原文走的是 A＋C 的混合：四个阶段学什么、赛普多少钱、乐刻没法比、体德口碑最好。讲到一半专门起了一句「然后就是就业」——<b>就断在这儿</b>。第二天再开口是「现在外面的传言都是健身教练不好做，桂源源你怎么还想着要学教练呢」。</p>
+    <p class="x"><b>客户亲手把出口递过来了，没接。</b>而且这题的成本不在「会不会讲」，在「有没有准备到能讲」：14 组前面已经答完了课程和价格，唯独就业那段是空的。南京那段不是临场想的，是把第四阶段的动作按顺序背下来的——收意向、筛一遍、学生选、帮约面试。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B12</span><span class="ty xz">选择</span><span class="src">出处：价值传递案例 · 10-26 16:12 原文</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户在健身房上班，问「三个月多少钱」。老师先答「咱价格是跟证书挂钩滴」，客户回「这个我知道」。接下来怎么答，才算把「<b>证书去向</b>」讲透了？</p>
+  <ol class="ops">
+    <li><i>A</i>我们证书挺全的：红十字会 CPR、六本学院认证，再加一个官方资格证，考哪个看你预算</li>
+    <li><i>B</i>新国职通过率 87% 以上，认真学基本都能过</li>
+    <li><i>C</i>证书本身是敲门砖，关键看你以后去的城市和单位要求——你那边是宁波，新一线，好单位基本都要求国际认证；你现在这家店最低要求是什么证？</li>
+    <li><i>D</i>证书当然越多越好，有证就不愁找工作</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：C</div>
+    <p class="v">A 是<b>证书清单</b>（有几本、叫什么），B 是<b>考试难度</b>（好不好考）——两个都在讲「证书本身」。客户听完只知道你证多，还是不知道自己该考哪个、考了够不够用。</p>
+    <p class="x"><b>C 是那组 16:12 的原话三连：</b>先承认「不过证书还是没有摆脱敲门砖的性质嘛」，再说「宁波那边是新一线诶，好单位基本上都要求国际认证啦」，最后反问「那边最低要求是啥证哇」。客户回「对我没要求」「就是让我上手」——到这一步，这张证的去向才算落在他身上。<b>D 踩红线：</b>正确口径是「证书只是敲门砖，实战和会员服务能力更重要」；说成「有证就不愁找工作」，既是越承诺，客户入职不顺时也会变成投诉。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B13</span><span class="ty pd">判断</span><span class="src">出处：判断标准 3.3 · 证书去向</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户说自己就在本地县城上班、不打算去大城市。老师回：「那你更得考国际认证，一线城市的好单位都要求这个。」——这样讲证书去向是对的。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">去向要<b>贴客户实际要去的地方</b>。口径写得很清楚：「一线城市门店可能要求国际证；<b>普通门店国职够用</b>」。客户在县城，把一线城市的标准套给他，一是把门槛说高了，二是顺手把价格推到 24800／26200 那一档。</p>
+    <p class="x"><b>正确顺序：</b>先问他「你那边门店现在最低要什么证」，按他那个市场给答案。陈舒那组的老师就是这么走的——不是先报证的高级程度，是先把客户所在城市摆出来，再问他自己那家店的门槛。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="出口">
+  <div class="q-h"><span class="q-no">B14</span><span class="ty xz">选择</span><span class="src">出处：判断标准 3.3 · 发证与考试机会</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户问：「新国职这个证，是谁发的、国家认不认？」下面哪种答法是对的？</p>
+  <ol class="ops">
+    <li><i>A</i>学校自己发的，健身行业内部都认，出去找工作够用</li>
+    <li><i>B</i>国家体育总局人力资源开发中心发的；考理论、实操、体能三项，只有 1 次机会，得一次考过</li>
+    <li><i>C</i>美国运动医学会发的，国际通用，比国职高一级</li>
+    <li><i>D</i>人社局发的，全国通用，考完不用再考别的</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">「谁发」决定这张证的<b>效力范围</b>，也是最容易被客户当场查出来的一项——说错机构，后面讲得再好都会打折。新国职由<b>国家体育总局人力资源开发中心</b>发，考理论、实操、体能，<b>只有 1 次机会</b>，近半年通过率 87% 以上。</p>
+    <p class="x"><b>顺带记清另外两种：</b>NASM-CPT 是美国运动医学会的，<b>3 次</b>考试机会，首考通过率约 82%；含金量排序是 ACE ＞ ACSM／NASM ＞ 新国职。<b>但排序是通用知识，不是去向</b>——客户在哪个城市、哪类门店，决定他该考哪一个。A、D 是把发证方说错，C 是把国际证和国职搞混，三个都属于「讲得挺顺，客户拿去一问就露」。<br><b>和「证书清单」的区别：</b>「有几本、分别叫什么」是清单，客户听不听完都不影响判断；「谁发、在哪儿有效」是去向的起点，缺了这一句，后面说他那城市认哪种就没了根据。</p>
+  </div>
+</article>
+</div>
+
+<!-- ---------- 落点 ---------- -->
+<div class="set">
+<div class="sgrp t3"><span class="m">③</span><h3>落点</h3><span class="d">跟我有什么关系 —— <b>看客户下一句变没变</b></span></div>
+
+<article class="q" data-tag="落点">
+  <div class="q-h"><span class="q-no">B15</span><span class="ty xz">选择</span><span class="src">出处：③ 落点</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">「落点」判的到底是什么？</p>
+  <ol class="ops">
+    <li><i>A</i>销售把课程卖点又强调了一遍，加深印象</li>
+    <li><i>B</i>客户下一句有没有变——问得更具体，或说出自己真正的顾虑</li>
+    <li><i>C</i>销售有没有提到客户所在的城市</li>
+    <li><i>D</i>客户有没有当场表示要报名</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">落点回答的是「跟我有什么关系」，所以它只能由<b>客户的下句话</b>来验证：问题变具体了、顾虑说出来了、开始算自己的账了——才算落上。</p>
+    <p class="x"><b>A 是最常见的误解：</b>把卖点再说一遍是「重复形态」，不是落点。C 只是手段之一（挂到客户说过的城市、年纪、收入上），D 是结果不是判据——没交定金不等于没落上。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="落点">
+  <div class="q-h"><span class="q-no">B16</span><span class="ty xz">选择</span><span class="src">出处：12 / 13 组</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户说「有意向的话，年后」，又说「家里不太支持，我得先沟通」。你怎么接？</p>
+  <ol class="ops">
+    <li><i>A</i>那行，你确定了时间跟我说，到时候跟你同步开班时间</li>
+    <li><i>B</i>家里肯定是觉得稳定最好了，你先慢慢沟通，不着急</li>
+    <li><i>C</i>最近 28 号有一个班，你那边赶得上不？</li>
+    <li><i>D</i>年后名额比较紧，建议先交个定金占个位</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：C</div>
+    <p class="v">12 组原文是 A＋B 的连招：「到时候跟你同步开班时间」「家里肯定是觉得稳定最好了」「那行，就等你确定时间」。话都客气，<b>但没有一句把「年后」落到一个日子上，也没问「辞职要提前多久提」</b>。客户最后回「好的」，再没往下走。</p>
+    <p class="x"><b>同样处境换成 C 会怎样：</b>13 组里客户说「我明年年后三月份能报名嘛，我现在还在上班」，老师只问一句「28 号的班能赶得上不」，客户当场自己算起来——离职要提前一个月、最早 11 月 25 号、正好赶上。后面厂里不放人，客户自己给出备选「我就 12 月 16 号去」并主动说「但我先交定金」。<b>硬约束不是被说服的，是被换算成一个具体日期。</b>D 的问题是把「占位」放在「算日期」前面，客户还没算清就被推着交钱。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="落点">
+  <div class="q-h"><span class="q-no">B17</span><span class="ty pd">判断</span><span class="src">出处：07 组（线索 169289）</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">客户是县城的私教，主动报了自己那本账：「一百一节、提成四十、小县城消费有限」。回「课提 40% 已经挺不错了，未来几年还有很大发展空间，收入很可观」，就算接住了客户的处境。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v">07 组原文就是这三句，三句都对，<b>但都是形容词，没有一个数落在她那个县城上</b>。客户回「是吗」「嗯嗯，应该是」，话头就停在这儿了。她把最好接的一手牌摊开了，没人接。</p>
+    <p class="x"><b>曾先生的做法是三步：</b>先问「所以你之后是想回柳州那边工作是吧」，把城市问出来；客户说「主要担心小城市健身环境不好」，先认「我们也有很多学生回到自己家里边三四线城市工作」，再拆工作室和商业健身房的区别；客户说「房子家庭都在这边」，立刻给带时间刻度的路——<b>「先在广州待个半年到一年，再回到柳州，你在柳州的执教水平就是比较拔尖的了」</b>。城市不是障碍，是路径里的一段。</p>
+  </div>
+</article>
+
+<article class="q" data-tag="落点">
+  <div class="q-h"><span class="q-no">B18</span><span class="ty xz">选择</span><span class="src">出处：③ 落点 · 判据</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">下面哪一句客户回话，能说明这一次的「落点」落上了？</p>
+  <ol class="ops">
+    <li><i>A</i>好的，谢谢老师</li>
+    <li><i>B</i>那我 11 月 25 号离职，赶得上 28 号那个班吗</li>
+    <li><i>C</i>你们校区是在长沙是吧</li>
+    <li><i>D</i>嗯嗯，我再看看</li>
+  </ol>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：B</div>
+    <p class="v">落点只看客户下一句有没有变具体——<b>B 已经在算自己的日历了</b>：哪一天离职、赶不赶得上哪个班，这是落上的证据。A、D 是礼貌收尾，C 只是确认一个信息，都还停在原地。</p>
+    <p class="x"><b>两个常见误判：</b>一是把「好的」「谢谢」当成认可，那只是对话礼仪；二是把「交定金」当成唯一标准——<b>落上不等于当场成交</b>，客户开始替自己算账，就已经落了，只是还没到付款那一步。</p>
+  </div>
+</article>
+</div>
+
+<!-- ---------- 口径 ---------- -->
+<div class="set">
+<div class="sgrp t4"><span class="m">④</span><h3>口径</h3><span class="d">分怎么算 —— <b>三项独立，不合并</b></span></div>
+
+<article class="q" data-tag="口径">
+  <div class="q-h"><span class="q-no">B19</span><span class="ty pd">判断</span><span class="src">出处：三段口径 · 首页 meta</span><button class="pick" type="button">＋ 选题</button></div>
+  <p class="stem">形态、出口、落点三项可以合成一个总分，方便给老师排名。</p>
+  <div class="q-f"><button class="btn" type="button">看答案</button></div>
+  <div class="ans">
+    <div class="k">答案：错</div>
+    <p class="v"><b>三项独立算，不合并成一个分数</b>：形态＝讲的件数、出口＝讲透几条、落点＝客户下一句变没变。三个数是三种不同的病，合成一个总分就看不出该补哪一段。</p>
+    <p class="x"><b>为什么强调这个：</b>合成总分会让「形态讲全、出口空着」的人和「三段都半桶水」的人拿到相近的分数，而前者只需要补一条路径，后者要重学整段。</p>
+  </div>
+</article>
+</div>
+</section>
+
+<p class="foot">
+  <b>口径出处：</b>《接通建联》四要件与口径细则（两种线索两种开口 · 代称也算称呼 · 八句禁区，逐字来自两份招生培训文档，2026-11-10 补充确认「代称」一条）；《价值传递》三段口径（形态／出口／落点，三项独立算）；证书去向三题（B12–B14）取自《判断标准》3.3「证书去向」与价值传递案例 10-26 16:12–16:14 那段原文（陈舒，客户在宁波健身房上班）；其余案例题分别取自 01 组（168584）、02 组（169316）、04 组（168210）、05 组（167157）、06 组（164590）、07 组（169289）、10 组（167830）、12 组（167735）、13 组（166579）、14 组（168610）、15 组（167774）、16 组（166691）的原文。<br>
+  <b>怎么挑：</b>先定这次要练哪一段——点「形态 / 出口 / 落点 / 口径」筛出来，只看那几题；只练证书去向，就筛「出口」后取 B12–B14；觉得合适的点每题右上角「＋ 选题」，选完按「只打印已选」，打出来的就是你要的那几张，答案会自动展开另附。<br>
+  <b>用法建议：</b>闭卷做完再逐题对答案；错 3 题以上的，回到对应案例页把那组「当时这么说 / 做对的样子」对着读一遍。题库与案例页同源，题里的每一句话都能在原文里找到。
+</p>
+
+</div>
+
+<script>
+(function(){
+  var all=false;
+
+  function setAll(v){
+    all=v;
+    document.querySelectorAll('.ans').forEach(function(a){ a.classList.toggle('show', v); });
+    document.querySelectorAll('.q-f .btn').forEach(function(b){ b.textContent = v ? '收起答案' : '看答案'; });
+    var t=document.getElementById('tAll');
+    t.textContent = v ? '收起全部答案' : '展开全部答案';
+    t.classList.toggle('on', v);
+  }
+
+  var tag='all';
+  function syncCount(){
+    var n=document.querySelectorAll('.q.pk').length;
+    document.getElementById('pkn').innerHTML='已选 <b>'+n+'</b> 题';
+    return n;
+  }
+
+  function syncEmpty(){
+    var pp=document.body.classList.contains('pp');
+    function visible(scope){
+      return [].slice.call(scope.querySelectorAll('.q')).filter(function(q){
+        if(q.hasAttribute('data-hide')) return false;
+        if(pp && !q.classList.contains('pk')) return false;
+        return true;
+      }).length;
+    }
+    document.querySelectorAll('.set').forEach(function(s){
+      s.classList.toggle('empty', visible(s)===0);
+    });
+    document.querySelectorAll('.blk').forEach(function(b){
+      b.classList.toggle('empty', visible(b)===0);
+    });
+  }
+
+  function applyFilter(f){
+    tag=f;
+    document.querySelectorAll('[data-f]').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-f')===f);
+    });
+    document.querySelectorAll('.q').forEach(function(q){
+      if(f==='all' || q.getAttribute('data-tag')===f) q.removeAttribute('data-hide');
+      else q.setAttribute('data-hide','');
+    });
+    syncEmpty();
+  }
+
+  document.addEventListener('click', function(e){
+    var t=e.target;
+    if(!t.tagName || t.tagName!=='BUTTON') return;
+
+    if(t.hasAttribute('data-f')){ applyFilter(t.getAttribute('data-f')); return; }
+    if(t.id==='tAll'){ setAll(!all); return; }
+    if(t.id==='tPrint'){ window.print(); return; }
+    if(t.id==='tClear'){
+      document.querySelectorAll('.q.pk').forEach(function(q){
+        q.classList.remove('pk');
+        q.querySelector('.pick').classList.remove('on');
+        q.querySelector('.pick').textContent='＋ 选题';
+      });
+      syncCount(); syncEmpty(); return;
+    }
+    if(t.id==='tPickPrint'){
+      if(!syncCount()){ alert('还没有选题。点每题右上角的「＋ 选题」先挑出这次要用的。'); return; }
+      document.body.classList.add('pp');
+      syncEmpty();
+      window.print();
+      setTimeout(function(){ document.body.classList.remove('pp'); syncEmpty(); }, 800);
+      return;
+    }
+    if(t.classList.contains('pick')){
+      var q=t.closest('.q');
+      var on=q.classList.toggle('pk');
+      t.classList.toggle('on', on);
+      t.textContent = on ? '✓ 已选' : '＋ 选题';
+      syncCount(); syncEmpty(); return;
+    }
+    if(t.classList.contains('btn')){
+      var box=t.closest('.q').querySelector('.ans');
+      var shown=box.classList.toggle('show');
+      t.textContent = shown ? '收起答案' : '看答案';
+    }
+  });
+
+  syncCount();
+})();
+</script>
+</body>
+</html>

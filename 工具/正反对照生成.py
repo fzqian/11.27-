@@ -7,7 +7,7 @@
 出  价值传递-正反对照(可用于案例分享).html
 
 一页说清一件事：同一个客户问题，未达标的那次怎么答的、做对的那次怎么答的。
-左边「当时这么说」来自质检系统（线索 ID 可核对），右边「做对的样子」来自
+左边「当时这么说」来自质检系统（），右边「做对的样子」来自
 《价值传递》页的成交／在读案例，两边原话都逐字，不改。
 
 用法：
@@ -280,9 +280,9 @@ def case_html(c, cfg, nmap=None):
   <div class="card-h">
     <span class="card-no">{esc(c['no'])}</span>
     <span class="tag">{esc(c['type'])}</span>
-    <span class="card-who">{esc(c['teacher'])} × {esc(c['customer'])}</span>
+    <span class="card-who">招生老师 × 客户</span>
     {stage_chip(stages, c['stage'])}
-    <span class="card-meta">{level_chip(c.get('level'))}<span class="card-id">线索 {esc(c['id'])}</span></span>
+    <span class="card-meta">{level_chip(c.get('level'))}</span>
   </div>
   <p class="card-scene">同样的处境：<b>{esc(c['scene'])}</b></p>
   {modes_html(c, nmap)}

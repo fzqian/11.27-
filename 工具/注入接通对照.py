@@ -82,7 +82,7 @@ def item_html(c, nmap=None):
         '<article class="xr" data-xno="%s">\n'
         '<div class="xr-h"><span class="xr-no">%s</span><span class="xr-type">%s</span>'
         '<span class="xr-who">%s × %s</span><span class="xr-st" style="background:%s">%s</span>'
-        '<span class="xr-meta">%s<span class="xr-id">线索 %s</span></span></div>\n'
+        '<span class="xr-meta">%s</span></div>\n'
         '<p class="xr-scene">同样的开场：<b>%s</b></p>\n'
         '%s\n'
         '<div class="xr-cols" data-xmode-pane="slim">\n'
@@ -98,8 +98,8 @@ def item_html(c, nmap=None):
         '<p class="xr-jg"><b>记这一句</b>%s</p>\n'
         '%s</article>'
         % (inj.esc(c.get("no", "")), inj.esc(c.get("no", "")), inj.esc(c.get("type", "")),
-           inj.esc(c.get("teacher", "")), inj.esc(c.get("customer", "")),
-           color, inj.esc(no), lv_html, inj.esc(c.get("id", "")),
+           "招生老师", "客户",   # 对外页面不出现真实姓名
+           color, inj.esc(no), lv_html,
            inj.esc(inj.scene_txt(c.get("scene", ""))),
            inj.modes_html(c, nmap),
            inj.msgs_html(c["bad"]["msgs"], "bad"), inj.esc(c["bad"].get("point", "")),
@@ -146,7 +146,8 @@ def merge_full(payload, nmap, cfg, path=FULL):
         label = c["good"]["case"]
         payload["good"][label] = {"n": len(m), "m": m, "lab": lab,
                                   "marks": {c.get("no", ""): marks}}
-        nb = len((payload["bad"].get(c["id"]) or {}).get("m") or [])
+        bkey = (payload["groups"].get(c.get("no")) or {}).get("bad")
+        nb = len((payload["bad"].get(bkey) or {}).get("m") or [])
         nmap[c.get("no")] = (nb, len(m))
         print("  完整版右栏：%s 全量 %d 条（%d 天）" % (label, len(m), len(lab)))
 
@@ -163,7 +164,7 @@ def full_html(c, nmap):
         '<div class="xfchd"><b>当时这么说</b><span>完整 %d 条</span>'
         '<button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>\n'
         '<div class="xfchat" data-xside="bad"></div>\n'
-        '<p class="xffoot">来源：鲁班质检会话原文（线索 %s）· 时间按库内记录</p>\n'
+        '<p class="xffoot">来源：鲁班质检会话原文 · 时间按库内记录</p>\n'
         '<p class="xfnote"><b>问题在哪　</b>%s</p>\n'
         '<p class="xfvd">%s</p>\n'
         '</div>\n'
@@ -179,7 +180,7 @@ def full_html(c, nmap):
         '<p class="xflegend"><i class="l1"></i>黄框＝这条线上的关键节点'
         '<i class="l2"></i>绿粗框＝这张卡讲的那一句<span>两栏各自滚动</span></p>\n'
         '</div>'
-        % (nb, inj.esc(c.get("id", "")), inj.esc(c["bad"].get("point", "")),
+        % (nb, inj.esc(c["bad"].get("point", "")),
            inj.verdict_html(c["bad"].get("verdict", "")),
            inj.esc(g.get("case", "")), ng, inj.tags_legend(c),
            inj.esc(c.get("full_src") or "来源：《接通建联》案例原文 · 与本页范本同源"),
@@ -201,7 +202,7 @@ def block_html(groups, nmap=None, off=None, c1_hidden=False, cfg=None):
     title = (cfg or {}).get("head_title") or ("本期有 <em>%d</em> 条没接通，缺的都在这四件里" % n)
     note = (cfg or {}).get("head_note") or (
         "%s<br>按 ① 自我介绍 / ② 称呼客户 / ③ 说明来意 / ④ 客户回应 排序"
-        " · 每组可切「完整版」左右并排对照 · 线索 ID 可回系统核对" % good_src)
+        " · 每组可切「完整版」左右并排对照" % good_src)
     return """<section class="xref %s" data-for="接通建联">
 <div class="xref-hd"><span class="xt">对照</span><span class="xtt">%s</span><span class="xn">%s</span></div>
 <div class="xref-body">

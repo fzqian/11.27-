@@ -424,7 +424,7 @@ def full_html(c, nmap):
         '<div class="xfchd"><b>当时这么说</b><span>完整 %d 条</span>'
         '<button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>\n'
         '<div class="xfchat" data-xside="bad"></div>\n'
-        '<p class="xffoot">来源：鲁班质检会话原文（线索 %s）· 时间按库内记录</p>\n'
+        '<p class="xffoot">来源：鲁班质检会话原文 · 时间按库内记录</p>\n'
         '<p class="xfnote"><b>问题在哪　</b>%s</p>\n'
         '<p class="xfvd">%s</p>\n'
         '</div>\n'
@@ -440,7 +440,7 @@ def full_html(c, nmap):
         '<p class="xflegend"><i class="l1"></i>黄框＝卡里用到的原话'
         '<i class="l2"></i>红／绿粗框＝卡里标出的那句<span>两栏各自滚动</span></p>\n'
         '</div>'
-        % (nb, esc(c.get("id", "")), esc(c["bad"].get("point", "")),
+        % (nb, esc(c["bad"].get("point", "")),
            verdict_html(c["bad"].get("verdict", "")),
            esc(g.get("case", "")), ng, tags_legend(c), esc(g.get("point", "")))
     )
@@ -455,7 +455,7 @@ def item_html(c, nmap=None):
         '<article class="xr" data-xno="%s">\n'
         '<div class="xr-h"><span class="xr-no">%s</span><span class="xr-type">%s</span>'
         '<span class="xr-who">%s × %s</span><span class="xr-st" style="background:%s">%s</span>'
-        '<span class="xr-meta">%s<span class="xr-id">线索 %s</span></span></div>\n'
+        '<span class="xr-meta">%s</span></div>\n'
         '<p class="xr-scene">同样的处境：<b>%s</b></p>\n'
         '%s\n'
         '<div class="xr-cols" data-xmode-pane="slim">\n'
@@ -471,8 +471,8 @@ def item_html(c, nmap=None):
         '<p class="xr-jg"><b>记这一句</b>%s</p>\n'
         '</article>'
         % (esc(c.get("no", "")), esc(c.get("no", "")), esc(c.get("type", "")),
-           esc(c.get("teacher", "")), esc(c.get("customer", "")),
-           color, esc(no), lv_html, esc(c.get("id", "")),
+           "招生老师", "客户",   # 对外页面不出现真实姓名，配置里的原名保留用于溯源
+           color, esc(no), lv_html,
            esc(scene_txt(c.get("scene", ""))),
            modes_html(c, nmap),
            msgs_html(c["bad"]["msgs"], "bad"), esc(c["bad"].get("point", "")),
@@ -490,7 +490,7 @@ def block_html(label, sales, groups, nmap=None, off=None):
         ("<!--\n%s\n-->" % item_html(c, nmap)) if (off and c.get("no") in off) else item_html(c, nmap)
         for c in groups)
     return """<section class="xref %s" data-for="%s">
-<div class="xref-hd"><span class="xt">对照</span><span class="xtt">%s</span><span class="xn">本页案例：%s（%s）<br>编号沿用《正反对照》页 · 每组可切「完整版」左右并排对照 · 线索 ID 可回系统核对</span></div>
+<div class="xref-hd"><span class="xt">对照</span><span class="xtt">%s</span><span class="xn">本页案例：%s（%s）<br>编号沿用《正反对照》页 · 每组可切「完整版」左右并排对照</span></div>
 <div class="xref-body">
 %s
 </div>
@@ -791,17 +791,18 @@ def build_payload(cfg, data):
     nmap, payload = {}, {"bad": {}, "good": {}, "groups": {}}
     if not data:
         return nmap, payload
-    for c in cfg["cases"]:
+    for idx, c in enumerate(cfg["cases"], 1):
         b = (data.get("bad") or {}).get(c["id"])
         g = (data.get("good") or {}).get(c["good"]["case"])
         nmap[c.get("no")] = ((b or {}).get("n", 0), (g or {}).get("n", 0))
+        # 键不用线索号：对外分享的页面里不能出现系统线索 ID
+        bkey = "b%02d" % idx
         payload["groups"][c.get("no")] = {
-            "bad": c["id"], "good": c["good"]["case"],
-            "type": c.get("type", ""), "teacher": c.get("teacher", ""),
-            "customer": c.get("customer", ""),
+            "bad": bkey, "good": c["good"]["case"],
+            "type": c.get("type", ""),
         }
         if b:
-            payload["bad"][c["id"]] = {"n": b["n"], "m": b["m"], "marks": b.get("marks", [])}
+            payload["bad"][bkey] = {"n": b["n"], "m": b["m"], "marks": b.get("marks", [])}
     # 不能用 set：跨进程 hash 随机化会让 JSON 键序每次都变，破坏幂等
     for lab in dict.fromkeys(c["good"]["case"] for c in cfg["cases"]):
         g = (data.get("good") or {}).get(lab)
