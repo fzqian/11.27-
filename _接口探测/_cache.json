@@ -1,0 +1,123 @@
+{
+ "page_name": "体德招生老师投入度管理看板",
+ "file_url": "https://btw-common-data.betterwestar.com/btw-admin/databoard/d981dbfc5e391c31a9e1d5d3a9f93b97.html",
+ "url": "https://supe-bi.betterwestar.com",
+ "anon_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzg0OTY3MzA4LCJleHAiOjE5NDI2NDczMDh9.9gQQvDGbUby2wMhvXCmwXJwYwcSdnAzHA55eII7jX-c",
+ "snapshot_run_id": "20261124_075525",
+ "report_run_id": "20261124_110957_qc",
+ "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+ "week_end": "2026-11-22",
+ "rule_version": "weekly-quality-20261124-contact-stop-v33",
+ "definitions": {
+  "Q_S1": {
+   "id": "Q_S1",
+   "name": "① 接入建联",
+   "weight": 5,
+   "group": "stage",
+   "standard": "首轮自我介绍、用姓名或可核对的姓氏称呼客户（也可主动询问称呼）、说明来意，客户有实质回应。",
+   "scope": "当期新进入、且初次建联在企微可观察范围内的A/B/C线索；剔除以赠课福利迁移至企微的老客。"
+  },
+  "Q_S2": {
+   "id": "Q_S2",
+   "name": "② 定级探需",
+   "weight": 5,
+   "group": "stage",
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "scope": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。"
+  },
+  "Q_S3": {
+   "id": "Q_S3",
+   "name": "③ 价值传递",
+   "weight": 15,
+   "group": "stage",
+   "standard": "讲清3个月线下＋9个月线上＋两年内免费复训1次、学习产出，并结合客户情况。",
+   "scope": "当期实际讲解课程价值或客户询问课程、就业的A/B/C线索；已讲过的信息累计识别。"
+  },
+  "Q_S4": {
+   "id": "Q_S4",
+   "name": "④ 方案报价",
+   "weight": 15,
+   "group": "stage",
+   "standard": "方案结合钱、时间或职业场景；价格对应班型/证书；给选择→提问筛选→锁定痛点。",
+   "scope": "当期有课程方案或学费报价的A/B/C线索；单独询问食宿费不触发课程报价考核。"
+  },
+  "Q_S5": {
+   "id": "Q_S5",
+   "name": "⑤ 异议处理",
+   "weight": 15,
+   "group": "stage",
+   "standard": "接住或确认真实卡点→针对性举证回应→可执行下一步，客户继续对话。",
+   "scope": "当期客户提出费用、时间、家人、基础或距离等真实异议的A/B/C线索。"
+  },
+  "Q_S6": {
+   "id": "Q_S6",
+   "name": "⑥ 逼单收口",
+   "weight": 10,
+   "group": "stage",
+   "standard": "借当期节点/政策推进，明确交定金、到校或回访动作，双方确认做什么、何时做。",
+   "scope": "已进入方案沟通且有明确学习意向，或已提出定金、到校、回访安排的A/B/C线索。"
+  },
+  "Q_M001": {
+   "id": "Q_M001",
+   "name": "客户消息及时回复率",
+   "weight": 5,
+   "group": "engagement",
+   "target": 0.95,
+   "operator": ">=",
+   "lower_better": false
+  },
+  "Q_M002": {
+   "id": "Q_M002",
+   "name": "当前超24小时未回复会话率",
+   "weight": 5,
+   "group": "engagement",
+   "target": 0.05,
+   "operator": "<=",
+   "lower_better": true
+  },
+  "Q_M003": {
+   "id": "Q_M003",
+   "name": "首周多日跟进率",
+   "weight": 5,
+   "group": "engagement",
+   "target": 0.8,
+   "operator": ">=",
+   "lower_better": false
+  },
+  "Q_M004": {
+   "id": "Q_M004",
+   "name": "双向沟通率",
+   "weight": 5,
+   "group": "engagement",
+   "target": 0.35,
+   "operator": ">=",
+   "lower_better": false
+  },
+  "Q_M005": {
+   "id": "Q_M005",
+   "name": "需求四问完整率",
+   "weight": 5,
+   "group": "engagement",
+   "target": 0.6,
+   "operator": ">=",
+   "lower_better": false
+  },
+  "Q_M006": {
+   "id": "Q_M006",
+   "name": "线索一个月后联系率",
+   "weight": 5,
+   "group": "engagement",
+   "target": 1.0,
+   "operator": ">=",
+   "lower_better": false
+  },
+  "Q_A1": {
+   "id": "Q_A1",
+   "name": "态度与红线合规率",
+   "weight": 5,
+   "group": "safety",
+   "target": 1.0,
+   "operator": ">="
+  }
+ }
+}

@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>接通建联｜体德智训 · 阶段 1</title>
+<meta name="description" content="接通建联教材版：四要件怎么判（自我介绍 / 称呼客户 / 说明来意 / 客户回应）+ 一组从头看到尾的原文案例，聊天记录整段标色，逐字可查。">
+<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/manual.css?v=2">
+<link rel="stylesheet" href="assets/livechat.css?v=5">
+<link rel="stylesheet" href="assets/connect.css?v=5">
+<link rel="stylesheet" href="assets/kit.css?v=1">
+<style>
+/* 接通建联：要点圈号后面带上名称（只作用于本页两条聊天记录，价值传递页不受影响）。
+   滚到哪一句都能直接看到这句在完成哪一项，不用回头找顶部图例。 */
+#chat1 .cl-chip,#chat2 .cl-chip{font-size:11px;font-weight:600;letter-spacing:.01em;padding:2px 6px 3px}
+</style>
+/*XREF-CSS-BEGIN*/<style>
+/* 案例内对照块（由 注入对照块.py 生成，改配置重跑即可，勿手改）
+   视觉与《价值传递-正反对照》页保持一致：白卡 + 微信式气泡。 */
+.xref{margin:30px 0 10px}
+.xref-hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:0 2px 12px;border-bottom:1px solid var(--line2)}
+.xref-hd .xt{font-size:11px;font-weight:700;letter-spacing:.1em;color:#A33F31;
+  background:#FAF0ED;border:1px solid #F0DAD3;border-radius:999px;padding:2px 9px;line-height:17px}
+.xref-hd .xtt{font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:.01em}
+.xref-hd .xtt em{font-style:normal;color:#A33F31;font-family:var(--mono);font-size:14px}
+.xref-hd .xn{margin-left:auto;font-size:11.5px;color:var(--ink3);line-height:1.5;text-align:right}
+.xref-body{margin-top:16px}
+
+/* ---------- 单组：一张白卡 ---------- */
+.xr{background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:20px 22px 22px;margin:0 0 16px;box-shadow:0 1px 2px rgba(22,32,44,.04)}
+.xr:last-child{margin-bottom:4px}
+.xr-h{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.xr-no{font:700 13px/1 var(--mono);color:var(--ink3);letter-spacing:.08em}
+.xr-type{background:#FAF0ED;color:#A33F31;border:1px solid #F0DAD3;border-radius:999px;
+  padding:2px 10px 3px;font-size:12.5px;font-weight:700}
+.xr-who{color:var(--ink2);font-size:13.5px}
+.xr-st{font-size:12px;font-weight:700;color:#fff;padding:2px 9px 3px;border-radius:999px;letter-spacing:.02em}
+.xr-meta{margin-left:auto;display:flex;align-items:center;gap:8px}
+.xr-lv{font:700 12px/1 var(--mono);color:var(--ink2);background:#EFF4F3;
+  border:1px solid var(--line);border-radius:999px;padding:3px 9px 4px;letter-spacing:.04em}
+.xr-lv i{font-style:normal;color:var(--ink3);font-weight:600;margin-right:3px}
+.xr-id{font:600 12.5px/1 var(--mono);color:var(--ink3);border:1px dashed var(--line);
+  border-radius:6px;padding:4px 8px;background:#FCFBF7}
+.xr-scene{margin:14px 0 16px;font-size:15px;line-height:1.72;color:#3C4553}
+.xr-scene b{color:var(--ink);font-weight:700}
+
+/* ---------- 两栏 ---------- */
+.xr-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.xr-col{border:1px solid var(--line);border-radius:12px;padding:15px 16px 16px;
+  background:#FCFBF8;display:flex;flex-direction:column;min-width:0}
+.xr-col.bad{background:#FDF8F6;border-color:#F0DAD3}
+.xr-col.good{background:#F7FBFA;border-color:#D6E8E2}
+.xr-col h3{margin:0 0 2px;font-size:13px;letter-spacing:.09em;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700}
+.xr-col.bad h3{color:#A33F31}
+.xr-col.good h3{color:#0E9F6E}
+.xr-col h3 span{font-weight:400;letter-spacing:0;color:var(--ink3);font-size:12.5px}
+
+/* ---------- 气泡（微信观感） ---------- */
+.xr-ms{margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.xr-row{display:flex;flex-direction:column;max-width:100%}
+.xr-row.c{align-items:flex-start}
+.xr-row.s{align-items:flex-end}
+.xr-w2{font-size:11.5px;color:var(--ink3);margin:0 4px 3px;letter-spacing:.02em}
+.xr-bub{max-width:94%;padding:8px 12px 9px;border-radius:10px;font-size:14.5px;line-height:1.68;
+  color:#111;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.xr-row.c .xr-bub{background:#fff;border:1px solid #DCDCDC}
+.xr-row.s .xr-bub{background:#95EC69;border:1px solid #7FD254}
+.xr-row.s .xr-bub.img{background:#EAF2FB;border-color:#CFE0F5;color:#4A6B8F;font-size:13.5px}
+.xr-bub.bad{box-shadow:0 0 0 2px #E8A79B}
+.xr-bub.good{box-shadow:0 0 0 2px #7FC4AE}
+
+/* ---------- 要点条（照《接通建联》页：①说明 + 圈号 + 竖色条） ---------- */
+.xr-band{border-left:3px solid var(--line);border-radius:3px 6px 6px 3px;
+  padding:5px 10px 6px;font-size:12.5px;line-height:1.62;font-weight:600;margin:2px 0 0}
+.xr-band b{font-weight:800;margin-right:5px}
+.xr-chips{display:flex;gap:3px;margin:0 4px 3px}
+.xr-row.s .xr-chips{justify-content:flex-end}
+.xr-row.c .xr-chips{justify-content:flex-start}
+.xr-chip{color:#fff;font-size:10px;line-height:1.35;padding:1px 4px 2px;border-radius:3px;
+  font-weight:700;letter-spacing:.02em}
+.xr-row .xr-bub{position:relative}
+.xr-bar{position:absolute;top:6px;bottom:6px;left:0;width:3px;border-radius:2px}
+.xr-row.s .xr-bar{left:auto;right:0}
+.xr-row.c .xr-bub.tg{padding-left:17px}
+.xr-row.s .xr-bub.tg{padding-right:17px}
+
+/* ---------- 结论 ---------- */
+.xr-note{margin:15px 0 0;padding:10px 0 0 12px;margin-top:auto;
+  border-left:3px solid var(--line);font-size:14px;color:#3C4553;line-height:1.78}
+.xr-col.bad .xr-note{border-left-color:#E8A79B}
+.xr-col.good .xr-note{border-left-color:#7FC4AE}
+.xr-col.bad .xr-note b{color:#A33F31}
+.xr-col.good .xr-note b{color:#0E9F6E}
+.xr-vd{margin:11px 0 0;font:12.5px/1.6 var(--mono);color:var(--ink3)}
+.xr-vd em{font-style:normal;color:#A33F31;font-weight:700}
+.xr-jg{margin:18px 0 0;padding-top:15px;border-top:1px dashed var(--line);
+  font-size:14.5px;line-height:1.78;color:#26303C}
+.xr-jg b{color:#8A6A1F;letter-spacing:.04em;margin-right:4px}
+
+@media (max-width:880px){
+  .xref-hd .xn{margin-left:0;width:100%;text-align:left}
+  .xr-cols{grid-template-columns:1fr}
+  .xr{padding:16px 15px 18px;border-radius:13px}
+  .xr-meta{margin-left:0;flex-wrap:wrap}
+  .xr-bub{font-size:14px}
+}
+
+/* ---------- 卡内切换：要点版 / 完整版 ----------
+   不弹层。点「完整版」就在卡片里把左右两栏换成整段会话，两栏并排、
+   各自滚动 —— 同一屏里能对着看「同一个问题两边怎么答」。 */
+.xrmodes{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 13px}
+.xrmode{appearance:none;font:inherit;font-size:13px;line-height:1;display:inline-flex;align-items:baseline;
+  padding:8px 14px 9px;border-radius:999px;cursor:pointer;background:#fff;
+  border:1px solid rgba(31,58,95,.22);color:#3F5675;
+  transition:background .15s,color .15s,border-color .15s,box-shadow .15s}
+.xrmode b{font-weight:700;margin:0 2px 0 5px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.xrmode:hover{background:#FBF9F3}
+.xrmode:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.xrmode.on{background:#1F3A5F;border-color:#1F3A5F;color:#fff;box-shadow:0 1px 4px rgba(31,58,95,.28)}
+.xrmode.on b{color:rgba(255,255,255,.72)}
+.xrmtip{margin-left:auto;font-size:11.5px;color:var(--ink3);letter-spacing:.01em}
+[data-xmode-pane][hidden]{display:none !important}
+
+/* ---------- 完整版：两栏并排，各自滚动 ---------- */
+.xfcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.xfcol{border:1px solid var(--line);border-radius:12px;padding:12px 13px 13px;background:#FCFBF8;
+  display:flex;flex-direction:column;min-width:0}
+.xfcol.bad{background:#FDF8F6;border-color:#F0DAD3}
+.xfcol.good{background:#F7FBFA;border-color:#D6E8E2}
+.xfchd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.xfchd b{font-size:13px;letter-spacing:.08em;font-weight:700}
+.xfcol.bad .xfchd b{color:#A33F31}
+.xfcol.good .xfchd b{color:#0E9F6E}
+.xfchd span{font-size:12px;color:var(--ink3)}
+.xfjump{margin-left:auto;appearance:none;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:5px 10px 6px;font:inherit;font-size:12px;color:var(--ink2);
+  cursor:pointer;line-height:1.2;white-space:nowrap}
+.xfjump:hover{border-color:#D9D2C2;color:var(--ink)}
+.xfchat{height:clamp(340px,54vh,560px);overflow:auto;-webkit-overflow-scrolling:touch;
+  border-radius:9px;padding:12px 10px 16px;color:#111;overscroll-behavior:contain;
+  /* 上下渐隐：滚到中段时提示「上面/下面还有」，不靠滚动条也知道能滚 */
+  background:
+    linear-gradient(#EDEDED 40%,rgba(237,237,237,0)) center top,
+    linear-gradient(rgba(237,237,237,0),#EDEDED 60%) center bottom,
+    radial-gradient(farthest-side at 50% 0,rgba(0,0,0,.15),rgba(0,0,0,0)) center top,
+    radial-gradient(farthest-side at 50% 100%,rgba(0,0,0,.15),rgba(0,0,0,0)) center bottom,
+    #EDEDED;
+  background-repeat:no-repeat;
+  background-size:100% 44px,100% 44px,100% 15px,100% 15px;
+  background-attachment:local,local,scroll,scroll;
+  scrollbar-width:thin;scrollbar-color:#C4C9D0 #EDEDED}
+.xfchat::-webkit-scrollbar{width:11px}
+.xfchat::-webkit-scrollbar-thumb{background:#C4C9D0;border:3px solid #EDEDED;border-radius:6px}
+.xfchat::-webkit-scrollbar-thumb:hover{background:#AEB4BC}
+.xfchat::-webkit-scrollbar-track{background:transparent}
+.xffoot{margin:9px 0 0;font-size:11.5px;color:var(--ink3);line-height:1.55}
+.xfnote{margin:11px 0 0;padding:9px 0 0 11px;border-left:3px solid var(--line);
+  font-size:13.5px;color:#3C4553;line-height:1.75}
+.xfcol.bad .xfnote{border-left-color:#E8A79B}
+.xfcol.good .xfnote{border-left-color:#7FC4AE}
+.xfcol.bad .xfnote b{color:#A33F31}
+.xfcol.good .xfnote b{color:#0E9F6E}
+.xfvd{margin:9px 0 0;font:12px/1.6 var(--mono);color:var(--ink3)}
+.xfvd em{font-style:normal;color:#A33F31;font-weight:700}
+.xflegend{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:12px 0 0;
+  font-size:11.5px;color:var(--ink3)}
+.xflegend i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.xflegend i.l1{background:#fff;box-shadow:0 0 0 2px rgba(206,158,44,.62) inset}
+.xflegend i.l2{background:#fff;box-shadow:0 0 0 2px #D9534F inset;margin-left:6px}
+.xflegend span{margin-left:auto}
+
+/* ---------- 完整版里的气泡（微信观感） ---------- */
+.xf-day{text-align:center;margin:14px 0 12px}
+.xf-day span{font-size:11px;color:#8A8A8A;background:rgba(0,0,0,.06);
+  border-radius:4px;padding:2px 8px 3px;letter-spacing:.02em}
+.xf-r{display:flex;flex-direction:column;margin:0 0 9px}
+.xf-r.m{margin-bottom:4px}
+.xf-r.m .xf-nm{display:none}
+.xf-r.c{align-items:flex-start}
+.xf-r.s{align-items:flex-end}
+.xf-nm{font-size:11px;color:#8A8A8A;margin:0 5px 3px;letter-spacing:.02em}
+.xf-bub{position:relative;max-width:90%;padding:7px 11px 8px;border-radius:8px;
+  font-size:14px;line-height:1.62;color:#111;white-space:pre-wrap;
+  word-break:break-word;overflow-wrap:anywhere;user-select:text}
+.xf-r.c .xf-bub{background:#fff;border:1px solid #DCDCDC}
+.xf-r.s .xf-bub{background:#95EC69;border:1px solid #7FD254}
+.xf-bub.media{background:#EAF2FB !important;border-color:#CFE0F5 !important;
+  color:#4A6B8F;font-size:12.5px}
+/* 卡里用到的原话：黄框；卡里标红/绿的那句：粗框 +「对照句」角标 */
+.xf-r.hit1 .xf-bub{box-shadow:0 0 0 2px rgba(206,158,44,.62)}
+.xf-r.hit1 .xf-nm{color:#9A6B14}
+.xfcol.bad .xf-r.hit2 .xf-bub{box-shadow:0 0 0 3px #D9534F}
+.xfcol.good .xf-r.hit2 .xf-bub{box-shadow:0 0 0 3px #17916A}
+.xf-r.hit2 .xf-nm{font-weight:700}
+.xfcol.bad .xf-r.hit2 .xf-nm{color:#A33F31}
+.xfcol.good .xf-r.hit2 .xf-nm{color:#0B7A55}
+.xf-r.hit2 .xf-bub{margin-top:11px}
+.xf-r.hit2 .xf-bub::after{content:"对照句";position:absolute;top:-11px;
+  font-size:10px;line-height:1;padding:2px 5px 3px;border-radius:4px;color:#fff;
+  letter-spacing:.04em;font-weight:700}
+.xf-r.c.hit2 .xf-bub::after{right:-2px;background:#D9534F}
+.xf-r.s.hit2 .xf-bub::after{left:-2px;background:#17916A}
+.xf-band{border-left:4px solid #9AA6B2;background:rgba(255,255,255,.72);color:#3F5675;
+  border-radius:2px;padding:4px 10px 6px;margin:14px 0 10px;font-size:13px;
+  font-weight:600;line-height:1.55}
+/* ---------- 要点彩标（与《接通建联》页同一套 ①②③④） ----------
+   色条贴气泡内侧、圈号挂在气泡上方，栏头一行图例说明每个号是什么。
+   只标「这句在完成哪一项」，不改判定、不改文字。 */
+.xf-tgbar{position:absolute;top:5px;bottom:5px;width:4px;border-radius:2px;pointer-events:none}
+.xf-r.s .xf-tgbar{right:3px}
+.xf-r.c .xf-tgbar{left:3px}
+.xf-r.tg.c .xf-bub{padding-left:18px}
+.xf-r.tg.s .xf-bub{padding-right:18px}
+.xf-chips{display:flex;gap:4px;margin:0 5px 3px}
+.xf-r.s .xf-chips{justify-content:flex-end}
+.xf-chip{color:#fff;font-size:10.5px;line-height:1.3;padding:1px 5px 2px;border-radius:4px;
+  font-weight:700;letter-spacing:.02em}
+.xf-tags{display:flex;flex-wrap:wrap;gap:9px 12px;margin:0 0 9px;padding:5px 9px 6px;
+  border-radius:7px;background:rgba(255,255,255,.7);border:1px solid #E3E8EA;
+  font-size:11.5px;color:var(--ink2)}
+.xf-tags span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.xf-tags i{width:9px;height:9px;border-radius:2px;flex:none}
+.xf-band.xf-note{border-left:3px solid;border-radius:3px 6px 6px 3px;font-weight:600;
+  font-size:12.5px;line-height:1.62;padding:5px 10px 6px;margin:10px 0 2px}
+.xf-empty{padding:40px 10px;text-align:center;color:#8A8A8A;font-size:13px}
+
+@media print{
+  .xrmodes,.xfwrap{display:none !important}
+}
+
+@media (max-width:880px){
+  .xfcols{grid-template-columns:1fr}
+  .xfchat{height:min(52vh,420px)}
+  .xrmtip{display:none}
+  .xf-bub{font-size:14px;max-width:92%}
+}
+
+/* ---------- 接通页专用：长短不齐时左栏不拉满 ---------- */
+.xref .xr-cols{align-items:start}
+.xref .xr-col.bad{position:sticky;top:64px}
+@media (max-width:880px){
+  .xref .xr-col.bad{position:static}
+}
+/* ---------- 完整版右栏：按天分段的日头（全量 242 条才有） ---------- */
+/* 右栏一整条线索 242 条，默认 560px 太憋，这页单独放高一点 */
+.xref .xfchat{height:clamp(420px,66vh,720px)}
+.xf-dayhd{margin:16px 0 11px;padding:8px 12px 9px;border-radius:8px;
+  background:rgba(255,255,255,.88);border-left:4px solid #9AA6B2}
+.xf-dayhd b{display:block;font-size:12.5px;color:#3F5675;letter-spacing:.02em;line-height:1.5}
+.xf-dayhd span{display:block;margin-top:3px;font-size:11.5px;line-height:1.65;color:#8A8A8A}
+/* ---------- 「后来」：这条线索后面怎么了 ---------- */
+.xr-later{margin:16px 0 0;padding:12px 15px;border-radius:10px;background:#FBF7EC;
+  border:1px solid #EADFC4;font-size:13.5px;line-height:1.8;color:#5C4B29}
+.xr-later b{color:#8A6A1F;letter-spacing:.06em;margin-right:7px;font-weight:700}
+.xr-later em{font-style:normal;font-weight:700;color:#3C4553}
+</style>/*XREF-CSS-END*/</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <div class="nav-brand"><i></i><span>体德智训 · 接通建联</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="on">接通建联</a>
+      <a href="定级探需(可用于案例分享).html">定级探需</a>
+      <a href="价值传递(可用于案例分享).html">价值传递</a>
+      <a href="方案报价(可用于案例分享).html">方案报价</a>
+      <span class="nav-off" aria-disabled="true">异议处理<em>暂不开放</em></span>
+      <span class="nav-off" aria-disabled="true">逼单收口<em>暂不开放</em></span>
+    </div>
+  </div>
+  <div class="nav-progress"></div>
+</nav>
+
+<header class="hero hero-c">
+  <div class="hero-in">
+    <div class="eyebrow">Stage 1 · 接通建联</div>
+    <h1>第一次接触<br><em>四件事做完才算接通</em></h1>
+    <div class="stage4">
+      <div class="st s1"><span class="stn">①</span><b>自我介绍</b>
+        <span class="stk">判销售的行动</span><p>我是谁</p>
+        <span class="stq">姓名或称呼 + 身份来路，能被验证</span></div>
+      <div class="st s2"><span class="stn">②</span><b>称呼客户</b>
+        <span class="stk">判销售的行动</span><p>怎么叫他</p>
+        <span class="stq">说了姓，下一句就用上；没说用代称顶</span></div>
+      <div class="st s3"><span class="stn">③</span><b>说明来意</b>
+        <span class="stk">判销售的行动</span><p>谈什么</p>
+        <span class="stq">接住线索里已有的信息，不重问一遍</span></div>
+      <div class="st s4"><span class="stn">④</span><b>客户回应</b>
+        <span class="stk">判客户的动作</span><p>他有没有接</p>
+        <span class="stq">给信息、提问题、确认到具体点</span></div>
+    </div>
+    <div class="hero-meta"><span>口径逐字来自两份招生培训文档，标了 [原文] 的不改动一个字</span><span>聊天记录整段可查 · 口径细则见下方折叠区</span></div>
+  </div>
+</header>
+
+<section class="sec" id="c-rule">
+<details class="cc-fold rv" id="ccFold">
+<summary class="cc-fold-sum">
+<span class="ccf-no">C1 / 口径</span>
+<span class="ccf-t">口径细则</span>
+<span class="ccf-chips"><b>两种线索两种开口</b><b>代称也算称呼</b><b>八句禁区</b></span>
+<span class="ccf-act"><span class="t1">展开看 ↓</span><span class="t2">收起 ↑</span></span>
+</summary>
+<div class="cc-fold-body">
+<div class="rv cc-part">
+  <h3>两种线索，两种开口</h3>
+  <p>两类线索的差别只有一处：<b>开口时「已知信息」的多少</b>。用错类型最典型的症状，
+  就是客户已经说过三遍的信息被问第四遍。</p>
+
+  <div class="cc-lead2">
+    <div class="l2"><span class="l2t">直接线索 · 陌生</span>
+      <p class="l2q">哈喽，你好！我是体德从业7年的健身教练x老师，有一线带训+健身房管理经验，国职+NASM双认证教练，怎么称呼你啊 同学？</p>
+      <p class="l2q">哈喽，你好！我是体德智训负责招生+就业指导的x老师，看到你有咨询意向，咱们主要是想了解这边的环境、课程内容、证书区别、价格、吃住安排、还是就业方面呢？我先挑你感兴趣的讲。</p>
+      <p class="l2n">自我介绍带资历 + 问称呼 + 给选项让客户挑切入点，①②③ 全靠这一句立起来。</p></div>
+    <div class="l2 l2b"><span class="l2t">私域转接 · 已聊过</span>
+      <p class="l2q">先看转接前的聊天记录。顺着用户原有意向承接沟通，不要重复问用户已经说过的信息，不从头开始打招呼问好，有前端沟通的铺垫可直入主题。</p>
+      <p class="l2n">③ 的重点变成<b>复述已知 + 确认</b>，不是问一遍。两类都要说明来意，
+      但说什么算说明来意不一样。</p></div>
+  </div>
+</div>
+
+<div class="rv cc-part">
+  <h3>客户不报名字：代称也算称呼</h3>
+  <p>② 判的是<b>「有没有给客户一个称呼」</b>，不是「有没有问到真名」。问了客户不肯说、或者回一句「随便」，
+  再追就成了盘问。这时换一个代称接着聊，② 照样成立。</p>
+
+  <ul class="cc-alias">
+    <li>同学</li><li>铁子</li><li>好兄弟</li><li>宝子</li><li>姐妹</li>
+  </ul>
+
+  <div class="cc-vs">
+    <div class="vs vs-y"><span class="vst">算</span>
+      <p>客户没给名字（或只说「随便」），销售用一个代称<b>从头叫到尾</b></p></div>
+    <div class="vs vs-n"><span class="vst">不算</span>
+      <p>客户说了「姓黄」，下一句还叫「同学」——<b>没接住客户给的信息</b></p></div>
+  </div>
+
+  <p class="cc-fine">代称只顶替<b>「客户没说」</b>这一种情况；说过了就必须用上，这是 ② 的要害。
+  全程只用同一个，一句「宝子」一句「姐妹」来回换，显得没在听；选词跟客户的年纪、语气对上即可——
+  「铁子」「好兄弟」偏熟络，「同学」「宝子」「姐妹」偏轻。<br>
+  <b>来源</b>：这一条是 2026-11-10 补充确认的团队口径，两份培训文档里没有原文，按约定执行。</p>
+</div>
+
+<div class="rv cc-part">
+  <h3>八句禁区</h3>
+  <p>文档原话：这类话术带有催促、质问感，容易给陌生客户造成压迫感，引发反感、拉黑，
+  新人尤其注意避开。开场与客户沉默唤醒，都要规避。</p>
+  <ul class="cc-ban">
+    <li>喂喂喂，还了解吗？</li>
+    <li>吱一声啊</li>
+    <li>还在吗</li>
+    <li>说句话呀</li>
+    <li>在不在？看到回一下</li>
+    <li>怎么不说话了？还考虑吗？</li>
+    <li class="b2">发 无语 / 流汗 / 狗头 等不礼貌的表情</li>
+  </ul>
+  <p class="cc-fine">原文列了 6 句 + 一类表情。判违规看的是<b>意图</b>不是原句——
+  「在吗」「哈喽？」「？？」这类追问同一件事的，都属于同一类。这一条是<b>一票否决</b>性质：
+  四要件全齐但用了禁区话术，不算做得好。</p>
+</div>
+</div>
+</details>
+</section>
+
+<section class="sec" id="c-good">
+<div class="sec-head rv"><div class="sec-no">第 2 块 / 做对的</div>
+<h2>参考话术：</h2></div>
+
+<article id="c1" class="qcard cc-case rv">
+
+<!-- <figure class="mcase-shot cclive" id="live1">
+<input type="checkbox" id="sw1" class="swchk">
+<div class="shotbar"><span class="sbt">原文 · 整段聊天记录</span><span class="sbd">①第 1 条 ②第 1-3 条 ③第 3-4 条 ④第 6 条</span>
+<div class="cl-tools"><button type="button" class="lcb lcb1" data-lc="chat1">复制全文</button><button type="button" class="lcb" data-lcsel="chat1">全选</button><label class="swtoggle" for="sw1"><span class="t1">展开全部 ↓</span><span class="t2">收起 ↑</span></label>
+</div></div>
+<div class="cl-wrap"><div class="shotwin"><div class="cl-chat" id="chat1" data-cc-head="招生老师 × 黄女士｜接通建联 · 第 0-38 条（34 条原文）&#10;〔①②③④ = 自我介绍／称呼客户／说明来意／客户回应〕">
+<div class="cl-title">客户「黄女士」｜招生老师｜接通建联 · 第 0-38 条</div>
+<div class="cl-sub">这一段共 39 条，图片与表情消息 5 条略过，其余逐条排下来。色条与标签只标一件事：这句话在完成哪一项。</div>
+<div class="cl-legend"><span class="cl-lg"><i style="background:#2563EB"></i><b style="color:#2563EB">①自我介绍</b></span><span class="cl-lg"><i style="background:#0E9F6E"></i><b style="color:#0E9F6E">②称呼客户</b></span><span class="cl-lg"><i style="background:#D97706"></i><b style="color:#D97706">③说明来意</b></span><span class="cl-lg"><i style="background:#7C3AED"></i><b style="color:#7C3AED">④客户回应</b></span></div>
+<div class="cl-body">
+<div class="cl-time"><span>9月29日 11:44</span></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="1"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">你好啊</span></div></div>
+<div class="cl-band" style="background:#E8EFFF;border-left-color:#2563EB;color:#2563EB">① 自我介绍：姓名 + 资历一起给：从业 4 年认证教练、6 年团队管理</div>
+<div class="cl-band" style="background:#E6F9F1;border-left-color:#0E9F6E;color:#0E9F6E">② 称呼客户：先问「怎么称呼你呀」，客户答姓黄，下一句立刻用上</div>
+<div class="cl-msg s" data-who="招生老师" data-k="12" data-i="4"><div class="cl-chips"><span class="cl-chip" style="background:#2563EB">① 自我介绍</span><span class="cl-chip" style="background:#0E9F6E">② 称呼客户</span></div><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:linear-gradient(#2563EB 0 50%,#0E9F6E 50% 100%)"></i><span class="cl-txt">哈喽哈喽，同学你好~ 我是体德从业4年的认证教练黄老师，有6年团队管理经验，怎么称呼你呀？</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="2" data-i="5"><div class="cl-chips"><span class="cl-chip" style="background:#0E9F6E">② 称呼客户</span></div><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:#0E9F6E"></i><span class="cl-txt">姓黄 你可以叫我黄女士[害羞]</span></div></div>
+<div class="cl-band" style="background:#FFF4DF;border-left-color:#D97706;color:#D97706">③ 说明来意：把客服留言里的三条一次复述，客户只需回一个字确认</div>
+<div class="cl-msg s" data-who="招生老师" data-k="23" data-i="7"><div class="cl-chips"><span class="cl-chip" style="background:#0E9F6E">② 称呼客户</span><span class="cl-chip" style="background:#D97706">③ 说明来意</span></div><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:linear-gradient(#0E9F6E 0 50%,#D97706 50% 100%)"></i><span class="cl-txt">哈哈哈 好滴黄女士 咱们客服这边留言信息 是人在河源 想了解国内国际认证区别 目前是零基础想学健身教练~</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="3" data-i="8"><div class="cl-chips"><span class="cl-chip" style="background:#D97706">③ 说明来意</span></div><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:#D97706"></i><span class="cl-txt">是的呢</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="9"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">可以呢 你平时有健身的习惯不？健身多久啦~</span></div></div>
+<div class="cl-band" style="background:#F2EBFE;border-left-color:#7C3AED;color:#7C3AED">④ 客户回应：不是「嗯哦」，是确认完自己抛出问题</div>
+<div class="cl-msg c" data-who="黄女士" data-k="4" data-i="11"><div class="cl-chips"><span class="cl-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:#7C3AED"></i><span class="cl-txt">你们从零基础到拿证需要多久</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="12"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">还是说完全没去过健身房</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="13"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">之前健身过一两年</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="14"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">最近这一年没去了</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="15"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">（引“你们从零基础到拿证需要多久”）零基础的教练班课程 学习+考证 3个月全日制脱产哦~</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="16"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">（引“之前健身过一两年”）原来 之前是找教练带你练嘛</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="17"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">那也不算是0基础 只是可能之前练了一段时间 空了一段 有点陌生</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="18"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">对的</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="19"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">但是感觉动作还是有些不标准</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="20"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">那跟很多姐妹一样 就是脱离教练 可能就不太知道怎么练了</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="21"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">太久没练陌生了</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="22"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">私教的话 更多是带练 就不会讲太多原理 更多是直接指定让你练什么就练什么</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="23"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">在学校呢 就是教你原理 让你知道为什么你要练这个 这个动作对应什么肌肉群 有什么效果 让你自己可以给自己制定计划</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="24"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">可以把整个流程和学习内容 价格发来看看吗</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="25"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">阔以滴</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="26"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">对的</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="27"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">在学校学习 是3 个月线下全日制集中学习，半天理论、半天实操，分四个阶段循序渐进上课，每个阶段都会进行理论和实操的考试。平时周一到周五上课，每天七节课。周末双休，可以休息，也可以自主加练 课程安排是每天早上8点开始上课，晚上6点后是自由训练时间~</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="28"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">（引“大学生暑假在李维刚创办的体德智训学习，我这一天都…”）这些是过来学习的同学做的记录 可以看看 每天基本就是在吃住练 沉浸式学校学习 ~</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="29"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">内容比较多 你看完跟我说哈~</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="30"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">好嘞</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="31"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">哈哈哈你今天应该上班吧</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="32"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">没有上班有点闲所以想找点事做[偷笑]</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="33"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">嘶 那你也是赶上好时候了 哈哈哈</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="34"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">我看完微你</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="35"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">马上国庆放7天</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="36"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">好嘞 你先看</span></div></div>
+<div class="cl-msg c" data-who="黄女士" data-k="" data-i="37"><div class="cl-nm">黄女士</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">好的 价格和学习内容呢？发来看看</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="38"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">这些是课程内容 你先看下哦~ 费用主要是跟你考取不同证书会有一些区别 另外我了解下 咱们是哪一年的嘞？因为考证和入学都会有年龄的要求~</span></div></div>
+</div>
+<div class="cl-note">【结论】四要件在开场 6 句内全部成立：第 1 句自我介绍 + 问称呼，第 3 句用上客户给的姓、同时把留言三条复述确认，第 6 句客户自己抛问题——建联结束，需求沟通开始。</div>
+</div></div></div>
+</figure> -->
+</article>
+
+<article id="c2" class="qcard cc-case rv">
+
+<figure class="mcase-shot cclive" id="live2">
+<input type="checkbox" id="sw2" class="swchk">
+<div class="shotbar"><span class="sbt">原文 · 整段聊天记录</span><span class="sbd">①第 1 条 ②第 1、5、14 条 ③第 1、2、16、19-20 条 ④第 6、9-13 条</span>
+<div class="cl-tools"><button type="button" class="lcb lcb1" data-lc="chat2">复制全文</button><button type="button" class="lcb" data-lcsel="chat2">全选</button><label class="swtoggle" for="sw2"><span class="t1">展开全部 ↓</span><span class="t2">收起 ↑</span></label>
+</div></div>
+<div class="cl-wrap"><div class="shotwin"><div class="cl-chat" id="chat2" data-cc-head="招生老师 × 杜先生｜接通建联 · 第 0-20 条（17 条原文）&#10;〔①②③④ = 自我介绍／称呼客户／说明来意／客户回应〕">
+<div class="cl-title">客户「杜先生」｜招生老师｜接通建联 · 第 0-20 条</div>
+<div class="cl-sub">这一段共 21 条，图片与表情消息 4 条略过，其余逐条排下来。色条与标签只标一件事：这句话在完成哪一项。</div>
+<div class="cl-legend"><span class="cl-lg"><i style="background:#2563EB"></i><b style="color:#2563EB">①自我介绍</b></span><span class="cl-lg"><i style="background:#0E9F6E"></i><b style="color:#0E9F6E">②称呼客户</b></span><span class="cl-lg"><i style="background:#D97706"></i><b style="color:#D97706">③说明来意</b></span><span class="cl-lg"><i style="background:#7C3AED"></i><b style="color:#7C3AED">④客户回应</b></span></div>
+<div class="cl-body">
+<div class="cl-time"><span>10月7日 18:05</span></div>
+<div class="cl-band" style="background:#E8EFFF;border-left-color:#2563EB;color:#2563EB">① 一句里三件一起给：报家门 + 称呼「兄弟」 + 给二选一（课程 / 证书），客户不用自己想从哪问起</div>
+<div class="cl-msg s" data-who="招生老师" data-k="123" data-i="2"><div class="cl-chips"><span class="cl-chip" style="background:#2563EB">① 自我介绍</span><span class="cl-chip" style="background:#0E9F6E">② 称呼客户</span><span class="cl-chip" style="background:#D97706">③ 说明来意</span></div><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:linear-gradient(#2563EB 0 50%,#0E9F6E 50% 100%)"></i><span class="cl-txt">哈喽呀兄弟很高兴认识你，我是体德智训负责课程介绍的子渝老师，你想先从课程开始了解，还是证书开始了解呢</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="3" data-i="3"><div class="cl-chips"><span class="cl-chip" style="background:#D97706">③ 说明来意</span></div><div class="cl-bub"><i class="cl-bar" style="background:#D97706"></i><span class="cl-txt">你也可以把自己的需求跟想法告诉我，我给你解答</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="" data-i="4"><div class="cl-nm">杜先生</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">可以等晚点吗？8点多这样子</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="2" data-i="5"><div class="cl-chips"><span class="cl-chip" style="background:#0E9F6E">② 称呼客户</span></div><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:#0E9F6E"></i><span class="cl-txt">可以的，兄弟，你到时候联系我</span></div></div>
+<div class="cl-band" style="background:#F2EBFE;border-left-color:#7C3AED;color:#7C3AED">④ 客户说还在健身房，老师只回一个表情——不问第二遍，也不催</div>
+<div class="cl-msg c" data-who="杜先生" data-k="4" data-i="7"><div class="cl-chips"><span class="cl-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="cl-nm">杜先生</div><div class="cl-bub"><i class="cl-bar" style="background:#7C3AED"></i><span class="cl-txt">我现在还在在健身房[捂脸]</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="" data-i="8"><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">OK</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="" data-i="9"><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">👌</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="" data-i="10"><div class="cl-nm">杜先生</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">现在可以了</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="4" data-i="11"><div class="cl-chips"><span class="cl-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="cl-bub"><i class="cl-bar" style="background:#7C3AED"></i><span class="cl-txt">先了解证书吧</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="4" data-i="12"><div class="cl-bub"><i class="cl-bar" style="background:#7C3AED"></i><span class="cl-txt">想到时候去考个健身房教练证这种</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="4" data-i="13"><div class="cl-bub"><i class="cl-bar" style="background:#7C3AED"></i><span class="cl-txt">然后另外的话，想去提升个人能力</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="2" data-i="14"><div class="cl-chips"><span class="cl-chip" style="background:#0E9F6E">② 称呼客户</span></div><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:#0E9F6E"></i><span class="cl-txt">（引“先了解证书吧”）好的兄弟</span></div></div>
+<div class="cl-band" style="background:#FFF4DF;border-left-color:#D97706;color:#D97706">③ 客户自己选了「先了解证书」，老师先问基本情况，不急着把产品倒出来</div>
+<div class="cl-msg s" data-who="招生老师" data-k="3" data-i="16"><div class="cl-chips"><span class="cl-chip" style="background:#D97706">③ 说明来意</span></div><div class="cl-bub"><i class="cl-bar" style="background:#D97706"></i><span class="cl-txt">那兄弟，我先了解一下你的基本情况啵</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="" data-i="17"><div class="cl-nm">杜先生</div><div class="cl-bub"><i class="cl-bar" style="background:transparent"></i><span class="cl-txt">可以的</span></div></div>
+<div class="cl-msg c" data-who="杜先生" data-k="4" data-i="18"><div class="cl-chips"><span class="cl-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="cl-bub"><i class="cl-bar" style="background:#7C3AED"></i><span class="cl-txt">大概是包括什么的？</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="3" data-i="19"><div class="cl-chips"><span class="cl-chip" style="background:#D97706">③ 说明来意</span></div><div class="cl-nm">招生老师</div><div class="cl-bub"><i class="cl-bar" style="background:#D97706"></i><span class="cl-txt">兄弟，我刚刚看你跟我说你自己有健身，那你现在这个体型的话，应该练得不错吧</span></div></div>
+<div class="cl-msg s" data-who="招生老师" data-k="3" data-i="20"><div class="cl-bub"><i class="cl-bar" style="background:#D97706"></i><span class="cl-txt">（引“大概是包括什么的？”）兄弟，结合你刚刚说的这两点：
+第一点是想提升自己健身水平。
+第2点是想要考这个认证，这两点在我们校区的课程内都是包含的。我们的优势就是这两点</span></div></div>
+</div>
+<div class="cl-note">【结论】四要件在开场两句内立住：第 1 句同一口气给了「我是谁 + 怎么叫你 + 从哪开始」，客户没有拒绝，只说「可以等晚点吗？8点多」。老师只回「可以的，兄弟，你到时候联系我」，不问第二遍——两小时后客户自己回来，第一句就是「先了解证书吧」。接通建联的关键不是把人留住，是让客户想回来的时候知道找谁。</div>
+</div></div></div>
+</figure>
+</article>
+
+<section class="xref xref-auto" data-for="接通建联">
+<div class="xref-hd"><span class="xt">对照</span><span class="xtt">这一条没接通：三句话里，没有一句说清自己是谁</span><span class="xn">线索 169213 · 彭自扬 × 哈斯铁尔<br>左栏是原文；右栏是另一位老师接同类线索的做法。点「完整版」右栏是杜先生这条线索的全部 242 条（跨 32 天，10 月 22 日交定金）</span></div>
+<div class="xref-body">
+<article class="xr" data-xno="01">
+<div class="xr-h"><span class="xr-no">01</span><span class="xr-type">自我介绍</span><span class="xr-who">彭自扬 × 哈斯铁尔</span><span class="xr-st" style="background:#2563EB">①自我介绍</span><span class="xr-meta"><span class="xr-lv"><i>意向</i>A</span><span class="xr-id">线索 169213</span></span></div>
+<p class="xr-scene">同样的开场：<b>客户抖音进线。老师第一句「哈喽你好呀」，第二句直接问「你意向到我们哪个校区学习呀」——还没说自己是谁，先让客户做选择。客户隔了一夜才回。</b></p>
+<div class="xrmodes"><button type="button" class="xrmode on" data-xmode="slim">要点版<b>22</b>条</button><button type="button" class="xrmode" data-xmode="full">完整版<b>258</b>条</button><span class="xrmtip">完整版左右两栏同时展开，可对着看</span></div>
+<div class="xr-cols" data-xmode-pane="slim">
+<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 系统判定关联原话</span></h3>
+<div class="xr-ms"><div class="xr-row s"><div class="xr-w2">老师</div><div class="xr-bub">哈喽你好呀</div></div><div class="xr-row s"><div class="xr-w2">老师</div><div class="xr-bub bad">你意向到我们哪个校区学习呀</div></div><div class="xr-row s"><div class="xr-w2">老师</div><div class="xr-bub">我给你介绍一下</div></div><div class="xr-row c"><div class="xr-w2">客户</div><div class="xr-bub">你好</div></div><div class="xr-row c"><div class="xr-w2">客户</div><div class="xr-bub">好的 介绍一下吧</div></div></div>
+<p class="xr-note"><b>问题在哪　</b>三句里没有姓名、没有身份、没有来路。客户被问「意向哪个校区」，可他连对面是招生老师还是客服都不知道，只能回「你好」「好的 介绍一下吧」——把球又推回来。</p>
+<p class="xr-vd">系统判定：缺自我介绍 · 缺客户称呼 · 未说明来意 · 客户无实质回应</p></div>
+<div class="xr-col good"><h3>做对的样子 <span>杜先生 · 3 条要点</span></h3>
+<div class="xr-ms"><div class="xr-band" style="color:#2563EB;background:#E8EFFF;border-left-color:#2563EB"><b>①</b> 一句里三件一起给：报家门 + 称呼「兄弟」+ 给二选一（课程 / 证书），客户不用自己想从哪问起</div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#2563EB">① 自我介绍</span><span class="xr-chip" style="background:#0E9F6E">② 称呼客户</span><span class="xr-chip" style="background:#D97706">③ 说明来意</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:linear-gradient(#2563EB 0% 33%,#0E9F6E 33% 66%,#D97706 66% 100%)"></i>哈喽呀兄弟很高兴认识你，我是体德智训负责课程介绍的子渝老师，你想先从课程开始了解，还是证书开始了解呢</div></div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">③ 说明来意</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#D97706"></i>你也可以把自己的需求跟想法告诉我，我给你解答</div></div><div class="xr-row c"><div class="xr-w2">客户</div><div class="xr-bub">可以等晚点吗？8点多这样子</div></div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">② 称呼客户</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>可以的，兄弟，你到时候联系我</div></div><div class="xr-band" style="color:#7C3AED;background:#F2EBFE;border-left-color:#7C3AED"><b>④</b> 客户说还在健身房，老师只回一个表情——不问第二遍，也不催</div><div class="xr-row c tg"><div class="xr-w2">客户</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#7C3AED"></i>我现在还在在健身房[捂脸]</div></div><div class="xr-row c"><div class="xr-w2">客户</div><div class="xr-bub">OK</div></div><div class="xr-row s"><div class="xr-w2">老师</div><div class="xr-bub">👌</div></div><div class="xr-row c"><div class="xr-w2">客户</div><div class="xr-bub">现在可以了</div></div><div class="xr-row c tg"><div class="xr-w2">客户</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#7C3AED"></i>先了解证书吧</div></div><div class="xr-row c tg"><div class="xr-w2">客户</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#7C3AED"></i>想到时候去考个健身房教练证这种</div></div><div class="xr-row c tg"><div class="xr-w2">客户</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#7C3AED"></i>然后另外的话，想去提升个人能力</div></div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">② 称呼客户</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>（引“先了解证书吧”）好的兄弟</div></div><div class="xr-band" style="color:#D97706;background:#FFF4DF;border-left-color:#D97706"><b>③</b> 客户自己选了「先了解证书」，老师先问基本情况，不急着把产品倒出来</div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">③ 说明来意</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#D97706"></i>那兄弟，我先了解一下你的基本情况啵</div></div><div class="xr-row c"><div class="xr-w2">客户</div><div class="xr-bub">可以的</div></div><div class="xr-row c tg"><div class="xr-w2">客户</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">④ 客户回应</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#7C3AED"></i>大概是包括什么的？</div></div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">③ 说明来意</span></div><div class="xr-bub tg"><i class="xr-bar" style="background:#D97706"></i>兄弟，我刚刚看你跟我说你自己有健身，那你现在这个体型的话，应该练得不错吧</div></div><div class="xr-row s tg"><div class="xr-w2">老师</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">③ 说明来意</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#D97706"></i>（引“大概是包括什么的？”）兄弟，结合你刚刚说的这两点：
+第一点是想提升自己健身水平。
+第2点是想要考这个认证，这两点在我们校区的课程内都是包含的。我们的优势就是这两点</div></div></div>
+<p class="xr-note"><b>好在　</b>第一句四件事一起给：我是谁（子渝老师）、管什么（课程介绍）、怎么叫你（兄弟）、从哪开始（课程还是证书）。客户人在健身房，只回一句「可以等晚点吗？8点多」——老师没有追一句「那您几点方便」，也没有甩资料，只回「可以的，兄弟，你到时候联系我」。两个小时后客户自己回来：「现在可以了」「先了解证书吧」「想去提升个人能力」，需求、方向一次给全。接着老师不倒产品，先问基本情况，再引着客户那句「大概是包括什么的？」回：「这两点在我们校区的课程内都是包含的」。</p></div>
+</div>
+<div class="xfwrap" data-xmode-pane="full" hidden>
+<div class="xfcols">
+<div class="xfcol bad">
+<div class="xfchd"><b>当时这么说</b><span>完整 16 条</span><button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>
+<div class="xfchat" data-xside="bad"></div>
+<p class="xffoot">来源：鲁班质检会话原文（线索 169213）· 时间按库内记录</p>
+<p class="xfnote"><b>问题在哪　</b>三句里没有姓名、没有身份、没有来路。客户被问「意向哪个校区」，可他连对面是招生老师还是客服都不知道，只能回「你好」「好的 介绍一下吧」——把球又推回来。</p>
+<p class="xfvd">系统判定：缺自我介绍 · 缺客户称呼 · 未说明来意 · 客户无实质回应</p>
+</div>
+<div class="xfcol good">
+<div class="xfchd"><b>做对的样子</b><span>杜先生 · 完整 242 条</span><button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>
+<div class="xf-tags"><span><i style="background:#2563EB"></i>①自我介绍</span><span><i style="background:#0E9F6E"></i>②称呼客户</span><span><i style="background:#D97706"></i>③说明来意</span><span><i style="background:#7C3AED"></i>④客户回应</span></div>
+<div class="xfchat" data-xside="good"></div>
+<p class="xffoot">来源：子渝老师与杜先生的全量会话（242 条 / 32 天，10-07 → 11-08）。按天分段，黄框是关键节点。真名改「杜先生」、手机号与网校分享链接打码，其余逐字未改。</p>
+<p class="xfnote"><b>好在　</b>第一句四件事一起给：我是谁（子渝老师）、管什么（课程介绍）、怎么叫你（兄弟）、从哪开始（课程还是证书）。客户人在健身房，只回一句「可以等晚点吗？8点多」——老师没有追一句「那您几点方便」，也没有甩资料，只回「可以的，兄弟，你到时候联系我」。两个小时后客户自己回来：「现在可以了」「先了解证书吧」「想去提升个人能力」，需求、方向一次给全。接着老师不倒产品，先问基本情况，再引着客户那句「大概是包括什么的？」回：「这两点在我们校区的课程内都是包含的」。</p>
+</div>
+</div>
+<p class="xflegend"><i class="l1"></i>黄框＝这条线上的关键节点<i class="l2"></i>绿粗框＝这张卡讲的那一句<span>两栏各自滚动</span></p>
+</div>
+<p class="xr-jg"><b>记这一句</b>接通的标志不是把人留住，是客户想回来的时候知道找谁。第一句把「我是谁 + 怎么叫你 + 从哪开始」给全，后面他忙就让他忙，别追问、别轰炸。</p>
+<p class="xr-later"><b>后来</b>这条线索一共 242 条、跨 32 天，「要点版」只截了 10 月 7 日那一晚的 17 句（点「完整版」，右栏就是这 242 条原文，从 10 月 7 日第一晚一直到 11 月 8 日）。10 月 13 日老师主动回访，问出客户在广西科技师范学院（来宾），离成都 800 公里，成都首期 12 月 9 日开班但优惠名额不能预留，最后留在广州校区——可以预留，还多申请了 500 大学生优惠。10 月 22 日客户自己发「哥，在吗」，当天交定金、发付款截图，老师给他开专属订单、开通线上预习课。一个说「可以等晚点吗」的客户，15 天后自己回来把钱交了。</p></article>
+</div>
+</section></section>
+
+<footer class="foot">
+  <div class="eyebrow">Stage 1 · Connect</div>
+  <p>接通建联 · 判据取自《招生老师沟通六阶段参考场景》阶段 1、《招生老师参考话术》§一 破冰话术 ｜ 本页只留一条：杜先生（抖音直接进线，客户推迟两小时又自己回来；全量 242 条，10 月 22 日交定金）｜ 逐句读过原文，非词表命中</p>
+</footer>
+
+<script src="assets/livechat.js?v=5"></script>
+<script>
+/* 顶部导航「一 · 口径」指向 #c-rule，而那一块默认是折着的。
+   点导航要能直接看到内容，所以落到这个锚点时自动展开一次；
+   手动收起后不再抢着打开（只在 hash 变化时触发）。 */
+(function () {
+  var d = document.getElementById('ccFold');
+  if (!d) return;
+  function sync() {
+    if (location.hash === '#c-rule') d.open = true;
+  }
+  sync();
+  window.addEventListener('hashchange', sync);
+})();
+</script>
+<!--XR-DATA-S-->
+<script type="application/json" id="xfData">{"bad":{"169213":{"n":16,"m":[["s","11-20 15:09","哈喽你好呀","文本"],["s","11-20 15:09","你意向到我们哪个校区学习呀","文本"],["s","11-20 15:09","我给你介绍一下","文本"],["c","11-21 09:21","你好","文本"],["c","11-21 09:22","好的 介绍一下吧","文本"],["s","11-21 09:33","https://www.tidezhixun.com","文本"],["s","11-21 09:33","体德智训健身学院保姆级介绍 1. 培训体系 (8) 笔记","28"],["s","11-21 09:33","[视频号]孙Pro教你练手臂3#体德学员训练日常 #体德智训 #健身教练培训#李维刚 体德野生摄影师","链接"],["s","11-21 09:33","[视频号]“常见膝外侧疼痛” #健身教练培训 #健身教练考证 #体德智训 #体德健身培训学院 李华真的很努力","链接"],["s","11-21 09:33","[视频号]#TSSA-CPT职业教练培训班 3个月带你养成职业健身教练🏅 体德实战明星导师【邹志杰老师】 基础原理+分析讲解+实训演示指导 360°专业系统教学，为热爱赋能🔥 体德智训","链接"],["s","11-21 09:33","咱们的课程是3+9模式 3指的是：3个月的线下集中学习理论和实操技术以及训练水平 9指的是：到校赠送9个月线上视频持续进阶学习，300+动作库，计划库等随时拿来看 假如说三个月觉得自己身材专业等方面没达到预期，可以两年内免费回来重新学习一次，不用二次交学费。","文本"],["s","11-21 09:34","这些是三个月的课程和平常的一个上课形式，你先瞧瞧","文本"],["c","11-21 09:34","费用多少","文本"],["s","11-21 09:34","费用的话看你考什么证书","文本"],["s","11-21 09:34","价格是21800-25200这个区间","文本"],["s","11-23 08:55","有想法学习吗","文本"]],"marks":[[0,1],[1,2],[2,1],[3,1],[4,1]]}},"good":{"杜先生":{"n":242,"m":[["s","10-07 18:04","[握手]","图片"],["s","10-07 18:05","哈喽呀兄弟很高兴认识你，我是体德智训负责课程介绍的子渝老师，你想先从课程开始了解，还是证书开始了解呢","文本"],["s","10-07 18:06","你也可以把自己的需求跟想法告诉我，我给你解答","文本"],["s","10-07 18:06","[呲牙]","图片"],["c","10-07 18:08","可以等晚点吗？8点多这样子","文本"],["s","10-07 18:08","可以的，兄弟，你到时候联系我","文本"],["c","10-07 18:08","我现在还在在健身房[捂脸]","文本"],["c","10-07 18:08","OK","文本"],["s","10-07 18:08","👌","文本"],["c","10-07 20:25","现在可以了","文本"],["c","10-07 20:29","先了解证书吧","文本"],["c","10-07 20:29","[呲牙]","图片"],["c","10-07 20:30","想到时候去考个健身房教练证这种","文本"],["c","10-07 20:30","然后另外的话，想去提升个人能力","文本"],["s","10-07 20:31","（引“先了解证书吧”）好的兄弟","文本"],["s","10-07 20:31","[动画表情]","图片"],["s","10-07 20:31","那兄弟，我先了解一下你的基本情况啵","文本"],["c","10-07 20:31","可以的","文本"],["c","10-07 20:32","大概是包括什么的？","文本"],["s","10-07 20:32","兄弟，我刚刚看你跟我说你自己有健身，那你现在这个体型的话，应该练得不错吧","文本"],["s","10-07 20:33","（引“大概是包括什么的？”）兄弟，结合你刚刚说的这两点：\n第一点是想提升自己健身水平。\n第2点是想要考这个认证，这两点在我们校区的课程内都是包含的。我们的优势就是这两点","文本"],["c","10-07 20:33","[图片]","图片"],["c","10-07 20:33","[图片]","图片"],["c","10-07 20:33","[图片]","图片"],["c","10-07 20:33","[图片]","图片"],["c","10-07 20:33","现在就到这样[捂脸]","文本"],["s","10-07 20:33","首先，你提升健身教练水平的话，我们有3个月的线下课程专项系统性提神专业技能","文本"],["s","10-07 20:34","哇嚓，你这个练的很不错啊","文本"],["s","10-07 20:34","你这个长相，加你这身材，在大学里面很多女孩子追你吧","文本"],["c","10-07 20:34","那就是培训吧","文本"],["c","10-07 20:35","哈哈，健身房里面大的太多了[捂脸]","文本"],["s","10-07 20:35","对了，3个月的全日制教学，包含系统培训加考证加就业","文本"],["c","10-07 20:35","没有的，刚刚上大一","文本"],["s","10-07 20:35","（引“没有的，刚刚上大一”）那才刚开学一个月","文本"],["c","10-07 20:35","那就是培训了之后就是考那个教练证这种吧？","文本"],["c","10-07 20:36","对的，我就是想先了解，然后到时候去你们那边","文本"],["s","10-07 20:36","（引“那就是培训了之后就是考那个教练证这种吧？”）对了，我们培训是教职业健身教练的专业技能，考证的话，是在毕业前考。考证跟技能提升是区分开的板块","文本"],["s","10-07 20:36","（引“对的，我就是想先了解，然后到时候去你们那边”）可以呀，兄弟，那我给你先介绍课程嘛","文本"],["s","10-07 20:37","那你刚上大一的话，那就是等于说毕业之后就走健身教练这条路了呀","文本"],["s","10-07 20:37","我大学的时候，我同学也是这样子走的，他也是大学健身健了4年，然后毕业就直接走健身教练这条路","文本"],["s","10-07 20:37","那我们开始先介绍证书吧，兄弟","文本"],["c","10-07 20:38","OK","文本"],["c","10-07 20:38","对的[呲牙]","文本"],["c","10-07 20:38","这条路可以吗，感觉我就是纯热爱[捂脸]","文本"],["s","10-07 20:39","那证书的话，我们国内目前有两种证书：一种是国内认证，另一种是国际认证，那国内认证只有一个了，就是我们说的新国职，那国际认证的话，就是四大国际认证","文本"],["c","10-07 20:39","先介绍证书吧","文本"],["s","10-07 20:39","（引“这条路可以吗，感觉我就是纯热爱”）我同学的话，他是大学的时候就去考证了","文本"],["s","10-07 20:40","目前主流的证书是：新国职、NASM/ACSM、ACE；\n含金量排序：ACE＞ACSM/NASM＞新国职；\n你可以理解为：新国职是本科文凭，ACE、ACSM/NASM是研究生文凭。","文本"],["s","10-07 20:40","那么这就是我们国内官方认可的5个证书了，一个国内认证，4大国际认证","文本"],["s","10-07 20:40","那么我们体德学院的话，它是可以考一个国内认证和3个国际认证的，我们校区都是考点考场","文本"],["s","10-07 20:40","[小程序]","图片"],["c","10-07 20:41","OK，我看看","文本"],["s","10-07 20:41","兄弟，你有了解过这些证书吗","文本"],["c","10-07 20:41","就是在你们那里培训完了，然后证书都可以在你们那里考了这种","文本"],["c","10-07 20:42","有了解一点点","文本"],["s","10-07 20:42","有了解的话，你就挑一个你喜欢的，我给你先讲你喜欢的。没了解的话，我就4个都给你讲一下","文本"],["s","10-07 20:42","（引“就是在你们那里培训完了，然后证书都可以在你们那里…”）对的","文本"],["c","10-07 20:42","要不然四个都讲一下吧[捂脸]有点不清楚","文本"],["s","10-07 20:42","可以的，兄弟","文本"],["s","10-07 20:43","那我开始给你讲了","文本"],["c","10-07 20:43","OK","文本"],["s","10-07 20:43","[小程序]","图片"],["s","10-07 20:43","这个是健身教练职业能力培训证书，就是我们说的新国职，它是国家体育总局人力资源中心颁发的一个官方认证","文本"],["s","10-07 20:44","也是我们国内唯一官方渠道可考取的证书","文本"],["s","10-07 20:45","这个证书的意义就跟你驾照是差不多一样的。你有驾照，你就能开车了。你没驾照的话，你要开车的话，就是无证驾驶","文本"],["s","10-07 20:45","这是一个入门级的证书","文本"],["s","10-07 20:45","然后接下来我给你讲我们校区学生考的人数最多的国际认证，ace","文本"],["c","10-07 20:45","可以","文本"],["s","10-07 20:45","[小程序]","图片"],["s","10-07 20:46","ACE——\"最会沟通的教练证，陪人养成习惯这个体系是它最强\"\n\nACE是美国运动委员会发的证，全球 9 万多持证人，也就是执证人数最多的一个国际认证，它的核心不是教你练得多专业，而是教你怎么跟客户沟通，怎么让客户坚持来健身，这一点对于咱们教练来说是很关键的","文本"],["s","10-07 20:46","ACE它用的是“IFT 模型”，重点在行为改变 —— 比如客户办了卡不来，怎么办？怎么用动机式访谈让他动起来？怎么帮一个 \"年年减肥年年肥\" 的人真正养成运动习惯？\n\n举例：同样一个客户说 \"教练我太累了不想练\"，ACE 出身的教练不会直接说 \"那你今天少练两组\"，而是会用行为心理学的方法，帮你找到 \"不想练背后的真正原因\"，然后调整方案让你能坚持；","文本"],["s","10-07 20:47","运动科学这块 ACE 讲得相对浅一点，它更像健身教练 + 心理咨询师的结合体","文本"],["s","10-07 20:48","ACE的话，它注重这个沟通心理学跟行为心理学的，他更注重的是怎样通过跟客户沟通去增强这个粘性的这样的一个证书，它这个证书的功能是这样子的","文本"],["s","10-07 20:49","然后，这是ace证书的解释。另外的话，我再给你讲一下nasm","文本"],["s","10-07 20:49","[小程序]","图片"],["s","10-07 20:50","NASM适合理论基础比较薄弱、想提升自己的职业专业水平的人群，这个证书他主要讲的就是纠正，还有它的OPT训练模型，是四大证书里面最全面的。是四大国际证书中最好考的。","文本"],["s","10-07 20:50","OPT模型：认为运动分为5个阶梯\n第一阶梯：稳定性训练，刚开始是建立用户的关节稳定性，并不是一来就上大重量，\n第二阶梯，力量耐力训练。在有着良好的关节功能下，使我们的肌耐力逐步提升\n第三阶梯：肌肥大，在有良好的关节稳定和耐力前提下，通过各种抗阻力，使得我们的肌肉生长达到峰值。\n第四阶梯：最大力量，在综合前四个阶梯下去做自己的极限重量 1RM\n第五阶梯：爆发力。有以上的基础后同过各种爆发力训练，让我们的既然充分调动运用，达到最好的运动水平。这就是OPT模型 跟盖房子一样","文本"],["s","10-07 20:52","然后，NASM证书的话，它是适合钻研这个专业技能赛道人群的。就是说啊，适合不断提升自己的专业水平这个方向去发展的话，你就可以考这个证书，更多的就是通过实时的调整给会员的这个训练计划，用专业性提升会员粘性，他讲的是这个方面的","文本"],["s","10-07 20:54","目前，我们体德的话，考的证书就是这三大证书。然后，acsm的话，我们就不讲了。因为这个证书考的人比较少，他就是适合极少部分人群","文本"],["s","10-07 20:54","兄弟，你看一看这3个证就行了，acsm的话，我们校区虽然是考场考点，但是没什么人考","文本"],["c","10-07 20:55","OK","文本"],["s","10-07 20:55","兄弟，你先看一下证书，然后你感觉一下哪个适合你。然后我们再做下一步的这个规划。后面的话，我再给你讲我们的这个课程，三个月课程到底学什么，然后毕业之后我们的推荐就业流程是怎么样的","文本"],["s","10-07 20:56","还有，我们的校区环境，日常的食宿管理方面，后续我也给你讲清楚","文本"],["s","10-07 20:56","[动画表情]","图片"],["c","10-07 20:56","OK，明白，我去了解一下","文本"],["c","10-07 20:57","看到时候要考什么？","文本"],["c","10-07 20:57","之后有什么问题再问你","文本"],["c","10-07 20:57","[动画表情]","图片"],["s","10-07 20:57","先了解下证书嘛","文本"],["s","10-07 20:58","[动画表情]","图片"],["s","10-07 20:58","我明天上班","文本"],["s","10-07 20:58","大把时间跟你聊天","文本"],["s","10-07 20:58","[呲牙][呲牙][呲牙]","图片"],["c","10-07 20:58","那刚才说的那个上大学就考证了，那他那个的话是不用培训三个月吗？","文本"],["s","10-07 20:59","他分段培训呀，考证也是请假去考证","文本"],["c","10-07 20:59","可以哦","文本"],["c","10-07 20:59","[动画表情]","图片"],["c","10-07 20:59","噢噢，就是有时间就去培训这种呗","文本"],["s","10-07 21:00","就我们那个时候考证还没有这么系统的培训，你晓得不，就找不到这么系统的培训的机构。然后他考证的话，是有半个月时间要先培训嘛，然后再考证嘛。那半个月时间他都是拆分开来，然后去培训的","文本"],["s","10-07 21:00","（引“噢噢，就是有时间就去培训这种呗”）对呀","文本"],["s","10-07 21:00","就是我们三个月课程，分四个阶段，每个阶段15天。你可以15天一个阶段，一个阶段一个阶段学","文本"],["s","10-07 21:01","课程内容的话，我先不跟你讲吧，兄弟，我们明天讲，反正你先看证书嘛，我们一步一步来，这样你了解的东西更详细","文本"],["c","10-07 21:01","OK，了解[呲牙]","文本"],["c","10-07 21:02","那这种培训价格都是一样的吗？","文本"],["s","10-07 21:02","我们课程价格固定，证书你看自己适合什么，就考什么","文本"],["s","10-07 21:02","我们体德的价格全网透明的","文本"],["s","10-07 21:02","[呲牙]","图片"],["c","10-07 21:03","OK[旺柴]","文本"],["s","10-07 21:04","👌","文本"],["s","10-13 10:02","兄弟","文本"],["s","10-13 10:02","你是在哪里上学呀","文本"],["s","10-13 10:04","[动画表情]","图片"],["s","10-13 10:06","看下你离成都近么，我们成都校区新开","文本"],["s","10-13 10:08","成都校区有优惠，我想着给个搞一个名额","文本"],["s","10-13 10:08","[阴险]","图片"],["c","10-13 10:14","我在广西科技师范学院，来宾校区的[捂脸]","文本"],["c","10-13 10:14","刚刚看了一下","文本"],["c","10-13 10:15","800公里大概","文本"],["c","10-13 10:15","[流泪]","图片"],["s","10-13 10:16","那还是来广州吧，成都太远了","文本"],["s","10-13 10:16","[捂脸][捂脸]","图片"],["s","10-13 10:16","你算下路费","文本"],["s","10-13 10:17","我可以给你拿到1千五的优惠名额，目前能拿的有新国职和ACE","文本"],["c","10-13 10:19","然后所以底价的话，大概就是在两千两万三千多这样子嘛？","文本"],["c","10-13 10:20","车费的话，来回1200左右我这里","文本"],["s","10-13 10:20","[图片]","图片"],["s","10-13 10:20","你参考ACE和国职，这个基础上少1500","文本"],["s","10-13 10:21","定金优惠后再少1500哦","文本"],["c","10-13 10:21","那就是我交了这个定金之后是什么时候去都可以吗？还是说有时间限制的？","文本"],["c","10-13 10:21","OK","文本"],["s","10-13 10:23","我问清楚先","文本"],["c","10-13 10:23","OK","文本"],["s","10-13 10:24","[捂脸]确定了","文本"],["s","10-13 10:24","12月9号那个开班才可以","文本"],["s","10-13 10:24","首期享受","文本"],["c","10-13 10:25","那其他校区也是这种哦[捂脸]","文本"],["s","10-13 10:25","因为我是昨天开会的时候才知道这个消息的","文本"],["s","10-13 10:25","那没法了","文本"],["s","10-13 10:25","还是来广州吧","文本"],["c","10-13 10:25","确实[流泪]","文本"],["s","10-13 10:25","它成都校区优惠名额不能预留","文本"],["s","10-13 10:26","可以预留的话还能给你省点钱","文本"],["c","10-13 10:27","噢噢，那广州校区可以预留吗？[捂脸]我什么时候去，我也不太确定，有可能也是毕业以后或者是大三这样子[流泪]","文本"],["s","10-13 10:29","广州可以预留，但是拿不到1500这么多的优惠，可以在这基础上给你拿500优惠","文本"],["s","10-13 10:29","这个是可以预留的，因为这个是大学生优惠可以给你申请","文本"],["c","10-13 10:30","OK","文本"],["s","10-13 10:31","这个定金优惠后的基础上，再优惠500，今年是6 7 8 9 月这个时间可以申请，你参考下","文本"],["s","10-13 10:31","广州校区的","文本"],["c","10-13 10:31","现在10月了嘞","文本"],["s","10-13 10:32","（引“噢噢，那广州校区可以预留吗？ 我什么时候去，我也…”）你不是说大三再来嘛","文本"],["c","10-13 10:33","对的","文本"],["s","10-13 10:33","对呀","文本"],["c","10-13 10:35","那这个定金我尽量在这个月发给你吧","文本"],["s","10-13 10:36","OK","文本"],["s","10-13 10:37","等你交了定金，我再给你一个福利","文本"],["s","10-13 10:37","[阴险]","图片"],["c","10-13 10:38","[动画表情]","图片"],["s","10-13 10:46","👌","文本"],["c","10-22 12:43","哥，在吗","文本"],["s","10-22 13:02","在","文本"],["s","10-22 13:02","刚刚午休起来呢","文本"],["s","10-22 13:08","兄弟，怎么啦[旺柴]","文本"],["c","10-22 13:14","定金直接发给你嘛","文本"],["c","10-22 13:14","[动画表情]","图片"],["s","10-22 13:16","不是呢，我给你发我们公司对公账户的收款码，公司后台给你生成一个专属订单","文本"],["c","10-22 13:16","OK","文本"],["s","10-22 13:16","现在交嘛兄弟，我去给你开专属订单，稍等","文本"],["c","10-22 13:17","可以","文本"],["c","10-22 13:17","现在吧","文本"],["s","10-22 13:17","你真实姓名和电话号码发我一下","文本"],["c","10-22 13:17","杜先生\n191****7539","文本"],["s","10-22 13:22","[图片]","图片"],["s","10-22 13:22","兄弟，扫这个码付款就行啦","文本"],["s","10-22 13:24","好的兄弟，收到了","文本"],["c","10-22 13:24","OK[旺柴]","文本"],["s","10-22 13:24","付款截图发我一下呗","文本"],["s","10-22 13:25","[动画表情]","图片"],["c","10-22 13:25","[图片]","图片"],["c","10-22 13:25","[图片]","图片"],["s","10-22 13:25","好的兄弟","文本"],["c","10-22 13:25","到时候得去了再联系你们","文本"],["s","10-22 13:26","你到时候提前跟我说","文本"],["s","10-22 13:26","我给你提前安排好","文本"],["s","10-22 13:26","好兄弟","文本"],["s","10-22 13:26","[握手]","图片"],["c","10-22 13:26","OK[握手]","文本"],["c","10-22 13:28","还有什么福利吗？[旺柴]","文本"],["s","10-22 13:28","给你开通线上课","文本"],["c","10-22 13:28","这个怎么说[色]","文本"],["s","10-22 13:28","你可以用这个线上课一直学到你入学为止","文本"],["s","10-22 13:29","起到一个跟我们课程配套的线上提前学习作用","文本"],["c","10-22 13:30","OK","文本"],["c","10-22 13:30","[动画表情]","图片"],["s","10-22 13:30","我一步步给你弄哈","文本"],["c","10-22 13:30","可以","文本"],["c","10-22 13:30","[旺柴]","图片"],["s","10-22 13:30","[旺柴]","图片"],["s","10-22 13:36","〔链接〕vhb1v.xetslk.com","文本"],["s","10-22 13:36","〔链接〕appc8hnwcnu2540.h5.xet.pomoho.com","文本"],["s","10-22 13:36","兄弟，这是我们的线上预习课，你点第一个链接领取，领取完点第二个链接就可以看了","文本"],["s","10-22 13:37","用你发我的号码领取哦","文本"],["c","10-22 13:37","OK[旺柴]","文本"],["c","10-22 13:37","[动画表情]","图片"],["s","10-22 13:38","领取好后，激活应该要明天才能看","文本"],["s","10-22 13:38","[动画表情]","图片"],["c","10-22 13:38","[图片]","图片"],["c","10-22 13:38","这个班级","文本"],["s","10-22 13:38","写个延期待定","文本"],["c","10-22 13:38","OK","文本"],["s","10-22 13:50","领取好了呗","文本"],["s","10-22 13:50","[动画表情]","图片"],["c","10-22 14:20","好了","文本"],["c","10-22 14:20","[握手]","图片"],["s","10-22 14:20","[握手]","图片"],["s","10-22 14:20","就是你身边有想考健身教练证的朋友、学长你可以推荐他们来我们这","文本"],["s","10-22 14:21","我们有推荐费给你","文本"],["s","10-22 14:21","体德在校生福利","文本"],["s","10-22 14:22","或者你到时候找个搭子一起来，也能给你推荐费","文本"],["s","10-22 14:22","[旺柴]","图片"],["c","10-22 14:26","[动画表情]","图片"],["c","10-22 14:27","一个有多少大概","文本"],["c","10-22 14:27","可以可以","文本"],["c","10-22 14:27","[旺柴][握手]","图片"],["s","10-22 14:35","三个月培训的是800到1000","文本"],["s","10-22 14:36","单独考健身教练认证的的是200到500","文本"],["c","10-22 14:41","那这个是如果我介绍给你的话，是他们交完定金之后，还是他们培训完之后我才能得钱？","文本"],["c","10-22 14:41","[色]","图片"],["s","10-22 15:01","过来培训入学10天后","文本"],["s","10-22 15:01","就会打给你哦","文本"],["c","10-22 18:11","[动画表情]","图片"],["c","11-08 15:38","哥，能问一下要增肌的话要吃几倍碳水还有蛋白质啊","文本"],["c","11-08 15:38","[动画表情]","图片"],["s","11-08 15:48","要有热量盈余","文本"],["s","11-08 15:48","这个你可以根据自己的身体情况看","文本"],["c","11-08 15:49","行，我去查查[捂脸]","文本"],["s","11-08 15:51","有盈余就行了，量的话看自己的吸收情况","文本"],["s","11-08 15:51","主要吃干净的食物就行了","文本"],["c","11-08 15:52","我以为就是像网上那些根据自己的体重来，然后吃几倍碳水蛋白质这种，给我吃三杯碳水，感觉体重越吃越瘦[捂脸]","文本"],["s","11-08 15:53","就是不要套格式啊，就你每天吃的干净一些，然后算一下今天自己有多少的这个盈余，然后就控制好盈余就行了。量的话，就根据自己吸收来定，你要是肠胃吸收好的话，就可以稍微让这个多一些，就是不要有缺口","文本"],["c","11-08 15:55","OK，谢谢哥[呲牙]学会了","文本"],["c","11-08 15:55","[动画表情]","图片"],["s","11-08 15:55","[动画表情]","图片"]],"lab":{"10-07":["10 月 7 日 周三 · 建联 → 讲证书","老师第一句把「我是谁 + 怎么叫你 + 从哪开始」一起给；客户在健身房，说「可以等晚点吗？8 点多」。20:25 客户自己回来「现在可以了」，从「先了解证书」开始讲，讲了新国职、ACE、NASM。"],"10-13":["10 月 13 日 周二 · 回访 → 校区与优惠","老师主动回访，问出客户在广西科技师范学院（来宾校区）、离成都 800 公里；成都首期名额不能预留，改广州——可以预留，还能多申请 500 大学生优惠。客户：「这个定金我尽量在这个月发给你」。"],"10-22":["10 月 22 日 周四 · 交定金 → 开课","客户 12:43 自己发「哥，在吗」；13:22 老师发对公收款码，13:24 到账。当天开专属订单、开线上预习课（可以一直学到入学）、讲转介绍奖励。"],"11-08":["11 月 8 日 周日 · 入学前 · 还在问训练","离交定金 17 天，客户回来问增肌要吃几倍碳水蛋白质；老师不套公式，只说「算盈余、吃干净、量看自己吸收」。"]},"marks":{"01":[[4,1],[5,2],[9,1],[115,1],[152,1],[158,1],[162,1],[173,1],[189,1]]},"tags":{"01":{"1":["1","2","3"],"5":["2"],"14":["2"],"2":["3"],"16":["3"],"19":["3"],"20":["3"],"6":["4"],"10":["4"],"12":["4"],"13":["4"],"18":["4"]}},"notes":{"01":[{"i":1,"k":"1","n":"自我介绍","t":"一句里三件一起给：报家门 + 称呼「兄弟」+ 给二选一（课程 / 证书），客户不用自己想从哪问起"},{"i":6,"k":"4","n":"客户回应","t":"客户说还在健身房，老师只回一个表情——不问第二遍，也不催"},{"i":16,"k":"3","n":"说明来意","t":"客户自己选了「先了解证书」，老师先问基本情况，不急着把产品倒出来"}]}}},"groups":{"01":{"bad":"169213","good":"杜先生","type":"自我介绍","teacher":"彭自扬","customer":"哈斯铁尔"}}}</script>
+
+<script>
+/* 卡内「要点版 / 完整版」：完整版左右两栏并排、各自滚动。
+   数据在 #xfData，切到完整版才渲染（全站两千多条，不能进首屏 DOM）。
+   由 注入对照块.py 生成，改配置重跑即可，别手改这一段。 */
+(function () {
+  var el = document.getElementById('xfData');
+  if (!el) return;
+  var D;
+  try { D = JSON.parse(el.textContent); } catch (e) { return; }
+  var MEDIA = { '图片': 1, '表情': 1, '文件': 1, '链接': 1, '语音': 1, '视频': 1, '聊天记录': 1, '14': 1, '28': 1 };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+
+  /* marks: [[句子下标, 1=卡里用到 / 2=卡里标红绿的那句], ...]
+     同一段会话被多组引用，标记按组传进来 —— 切 01 只标 01 用到的句子。
+     tags: {句子下标: ["1","4"]} —— 这句在完成哪一项（①自我介绍 ②称呼客户 ③说明来意 ④客户回应）。
+     一套口径来自《接通建联》页，颜色不另起一套。 */
+  var TG = { '1': ['#2563EB', '①', '#E8EFFF'], '2': ['#0E9F6E', '②', '#E6F9F1'],
+             '3': ['#D97706', '③', '#FFF4DF'], '4': ['#7C3AED', '④', '#F2EBFE'] };
+  /* 句子上方那个小标签要写全：光一个 ④ 看到中间就忘了是啥意思。
+     要点条（xf-band）里只留圈号，不重复名称。 */
+  var TN = { '1': '自我介绍', '2': '称呼客户', '3': '说明来意', '4': '客户回应' };
+
+  function render(t, marks, tags, notes) {
+    if (!t || !t.m || !t.m.length) return '<div class="xf-empty">这段记录没有取到原文</div>';
+    var M = {}, k;
+    for (k = 0; k < (marks || []).length; k++) M[marks[k][0]] = marks[k][1];
+    /* notes: [{i:完整版下标, k:'1', t:'一句要点'}] —— 在这条消息前插一条要点说明，
+       和要点版里那条一模一样，切过去位置也对得上 */
+    var NB = {};
+    for (k = 0; k < (notes || []).length; k++) NB[notes[k].i] = notes[k];
+    var out = [], lastDay = '';
+    for (var i = 0; i < t.m.length; i++) {
+      var m = t.m[i];
+      if (NB[i]) {
+        var NC = TG[NB[i].k] || ['#8A8A8A', '', '#F2F2F2'];
+        out.push('<div class="xf-band xf-note" style="color:' + NC[0] + ';background:' + (NC[2] || '#F2F2F2')
+          + ';border-left-color:' + NC[0] + '"><b>' + NC[1] + '</b> ' + esc(NB[i].t) + '</div>');
+      }
+      if (m[0] === 'band') { out.push('<div class="xf-band">' + esc(m[2]) + '</div>'); continue; }
+      var day = String(m[1] || '').slice(0, 5);
+      if (day && day !== lastDay) {
+        /* t.lab 可选：按天给「10 月 7 日 周三 · 建联 → 讲证书」这种带标题的日头。
+           不给就还是默认的小日期条，老页面行为不变。 */
+        var L = (t.lab || {})[day];
+        if (L) {
+          out.push('<div class="xf-dayhd"><b>' + esc(L[0]) + '</b>'
+            + (L[1] ? '<span>' + esc(L[1]) + '</span>' : '') + '</div>');
+        } else {
+          out.push('<div class="xf-day"><span>' + esc(day) + '</span></div>');
+        }
+        lastDay = day;
+      }
+      var who = m[0] === 'c' ? 'c' : 's';
+      var f = M[i] || 0;
+      var media = !!MEDIA[m[3]];
+      var tg = (tags || {})[i] || [];
+      var cls = 'xf-r ' + who + (media ? ' m' : '') + (tg.length ? ' tg' : '')
+        + (f === 2 ? ' hit2' : (f === 1 ? ' hit1' : ''));
+      var bcls = 'xf-bub' + (media ? ' media' : '');
+      var tm = m[1] ? ' title="' + esc(m[1]) + '"' : '';
+      var chips = '', bar = '';
+      if (tg.length) {
+        chips = '<div class="xf-chips">';
+        for (var q = 0; q < tg.length; q++) {
+          var C = TG[tg[q]] || ['#8A8A8A', ''];
+          chips += '<span class="xf-chip" style="background:' + C[0] + '">' + C[1]
+            + (TN[tg[q]] ? ' ' + TN[tg[q]] : '') + '</span>';
+        }
+        chips += '</div>';
+        /* 一句同属两项时色条画双色（接通页的做法）——硬分段，不用渐变过渡 */
+        var stops = [];
+        for (var r = 0; r < tg.length; r++) {
+          var c2 = (TG[tg[r]] || ['#8A8A8A'])[0];
+          stops.push(c2 + ' ' + (100 * r / tg.length) + '%');
+          stops.push(c2 + ' ' + (100 * (r + 1) / tg.length) + '%');
+        }
+        bar = '<i class="xf-tgbar" style="background:' +
+          (tg.length > 1 ? 'linear-gradient(' + stops.join(',') + ')' : stops[0].split(' ')[0]) + '"></i>';
+      }
+      out.push('<div class="' + cls + '">' + chips
+        + '<div class="xf-nm">' + (who === 'c' ? '客户' : '老师') + '</div>'
+        + '<div class="' + bcls + '"' + tm + '>' + bar + esc(m[2]) + '</div></div>');
+    }
+    return out.join('');
+  }
+
+  /* 自己算位移，比 scrollIntoView 稳（嵌套滚动容器里 smooth 经常不动） */
+  function center(chat, hit, smooth) {
+    if (!hit) return false;
+    var cr = chat.getBoundingClientRect(), hr = hit.getBoundingClientRect();
+    var top = Math.max(0, chat.scrollTop + (hr.top - cr.top) - chat.clientHeight / 2 + hr.height / 2);
+    if (smooth && chat.scrollTo) chat.scrollTo({ top: top, behavior: 'smooth' });
+    else chat.scrollTop = top;
+    return true;
+  }
+
+  function load(card, no) {
+    var g = D.groups[no];
+    if (!g) return;
+    var chats = card.querySelectorAll('.xfchat');
+    for (var i = 0; i < chats.length; i++) {
+      if (chats[i].getAttribute('data-done')) continue;
+      var side = chats[i].getAttribute('data-xside'), t, mk, tg = {}, nt = [];
+      if (side === 'bad') { t = D.bad[g.bad] || {}; mk = t.marks || []; }
+      else {
+        t = D.good[g.good] || {};
+        mk = (t.marks || {})[no];
+        tg = (t.tags || {})[no] || {};
+        nt = (t.notes || {})[no] || [];
+      }
+      chats[i].innerHTML = render(t, mk, tg, nt);
+      chats[i].setAttribute('data-done', '1');
+    }
+  }
+
+  function setMode(card, m) {
+    var btns = card.querySelectorAll('.xrmode');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-xmode') === m);
+    }
+    var panes = card.querySelectorAll('[data-xmode-pane]');
+    for (var j = 0; j < panes.length; j++) {
+      panes[j].hidden = panes[j].getAttribute('data-xmode-pane') !== m;
+    }
+    if (m !== 'full') return;
+    var no = card.getAttribute('data-xno');
+    load(card, no);
+    // 短记录：两侧各自停在对照处，一左一右同一屏看「同一处怎么答」。
+    // 长记录（整条线索，如接通页 242 条）：回到开头 —— 硬居中会把日头和第一天开头挤出去，
+    // 读者反而不知道从哪看起；要对齐到某一句用栏里的「跳到对照处」。
+    var chats = card.querySelectorAll('.xfchat');
+    for (var k = 0; k < chats.length; k++) {
+      var ch = chats[k];
+      if (ch.querySelectorAll('.xf-r').length > 60) { ch.scrollTop = 0; continue; }
+      center(ch, ch.querySelector('.hit2') || ch.querySelector('.hit1'), false);
+    }
+    // 切完把「切换条 + 两栏」框进一屏：以切换条为锚，不用再上下找
+    var wrap = card.querySelector('.xfwrap'), bar = card.querySelector('.xrmodes');
+    if (!wrap || !bar) return;
+    var rb = bar.getBoundingClientRect(), rw = wrap.getBoundingClientRect();
+    if (rb.top < 66 || rw.bottom > window.innerHeight - 6) {
+      var cur = window.pageYOffset || document.documentElement.scrollTop;
+      var y = Math.max(0, cur + rb.top - 68);
+      // 远距离用平滑滚动会拖两秒（主页面 html 还设了 scroll-behavior:smooth），
+      // 这里临时关掉它直接跳；只在近处才滑一下
+      if (Math.abs(y - cur) > window.innerHeight * 1.2) {
+        var root = document.documentElement, old = root.style.scrollBehavior;
+        root.style.scrollBehavior = 'auto';
+        window.scrollTo(0, y);
+        root.style.scrollBehavior = old;
+      } else {
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t.closest) return;
+    var b = t.closest('.xrmode');
+    if (b) {
+      var card = b.closest('article');
+      if (card) setMode(card, b.getAttribute('data-xmode'));
+      return;
+    }
+    var j = t.closest('.xfjump');
+    if (j) {
+      var col = j.closest('.xfcol');
+      var chat = col && col.querySelector('.xfchat');
+      if (!chat) return;
+      if (!center(chat, chat.querySelector('.hit2') || chat.querySelector('.hit1'), true)) {
+        var old = j.textContent;
+        j.textContent = '这组没有标出的句子';
+        setTimeout(function () { j.textContent = old; }, 1400);
+      }
+    }
+  });
+})();
+</script>
+<!--XR-DATA-E-->
+</body>
+</html>

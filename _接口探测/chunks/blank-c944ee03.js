@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-c27b6911.js";import{r,g as t,o as n}from"./app-35e1bcb3.js";const c={};function s(_,a){const o=r("RouterView");return n(),t(o)}const p=e(c,[["render",s]]);export{p as default};
