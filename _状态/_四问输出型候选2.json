@@ -1,0 +1,3062 @@
+[
+ {
+  "clue": 169321,
+  "key": "ce897f361175e857ea42af34305d9db2",
+  "cust": "下雨天",
+  "staff": "李聪",
+  "date": "2026-11-21",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 16,
+  "n_staff": 13,
+  "n_cust": 3,
+  "staff_run": 7,
+  "s_len": 876,
+  "c_len": 5,
+  "c_ratio": 0.188
+ },
+ {
+  "clue": 169631,
+  "key": "3d7b9264804b0cae8adf7c59a0987373",
+  "cust": "Leon",
+  "staff": "何小威",
+  "date": "2026-11-22",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 78,
+  "n_staff": 60,
+  "n_cust": 18,
+  "staff_run": 9,
+  "s_len": 987,
+  "c_len": 86,
+  "c_ratio": 0.231
+ },
+ {
+  "clue": 169617,
+  "key": "3e056ff6cf302b14ff5d0904e84f372e",
+  "cust": "陈",
+  "staff": "体德智训-高兴老师✌️",
+  "date": "2026-11-22",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 23,
+  "n_staff": 17,
+  "n_cust": 6,
+  "staff_run": 5,
+  "s_len": 467,
+  "c_len": 21,
+  "c_ratio": 0.261
+ },
+ {
+  "clue": 169165,
+  "key": "ccde5ed6ed55008ebf5b771654fd52b9",
+  "cust": "潜心修炼的木马",
+  "staff": "刘诗慧",
+  "date": "2026-11-20",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 142,
+  "n_staff": 111,
+  "n_cust": 31,
+  "staff_run": 15,
+  "s_len": 1753,
+  "c_len": 499,
+  "c_ratio": 0.218
+ },
+ {
+  "clue": 169318,
+  "key": "24abe2e4bcd4402295b7607d36967dde",
+  "cust": "ㅤㅤㅤㅤㅤㅤㅤㅤ",
+  "staff": "邓杰均",
+  "date": "2026-11-21",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 26,
+  "n_staff": 22,
+  "n_cust": 4,
+  "staff_run": 12,
+  "s_len": 724,
+  "c_len": 13,
+  "c_ratio": 0.154
+ },
+ {
+  "clue": 169265,
+  "key": "5d06d173c8a3c1e2f9314c3d31ebae83",
+  "cust": "晚风",
+  "staff": "吴文增",
+  "date": "2026-11-21",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 265,
+  "n_staff": 170,
+  "n_cust": 95,
+  "staff_run": 16,
+  "s_len": 4462,
+  "c_len": 765,
+  "c_ratio": 0.358
+ },
+ {
+  "clue": 169170,
+  "key": "b1c15b1156fdf8d2a4d7b870087672b4",
+  "cust": "sfj",
+  "staff": "邹振涵",
+  "date": "2026-11-20",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 7,
+  "n_staff": 5,
+  "n_cust": 2,
+  "staff_run": 3,
+  "s_len": 125,
+  "c_len": 9,
+  "c_ratio": 0.286
+ },
+ {
+  "clue": 169119,
+  "key": "fd18b4940da3d5571f34e4bdc3f17e96",
+  "cust": "赵景睿",
+  "staff": "陈永林",
+  "date": "2026-11-20",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 90,
+  "n_staff": 62,
+  "n_cust": 28,
+  "staff_run": 9,
+  "s_len": 1571,
+  "c_len": 233,
+  "c_ratio": 0.311
+ },
+ {
+  "clue": 169098,
+  "key": "2df20c450c6f2ccfcc2b858f80c83a61",
+  "cust": "Xdoo",
+  "staff": "邓成伟",
+  "date": "2026-11-20",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 49,
+  "n_staff": 32,
+  "n_cust": 17,
+  "staff_run": 7,
+  "s_len": 977,
+  "c_len": 149,
+  "c_ratio": 0.347
+ },
+ {
+  "clue": 169051,
+  "key": "dc758e413a837866dd63af293dfe3e86",
+  "cust": "🍀灼林",
+  "staff": "范江伟",
+  "date": "2026-11-20",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 48,
+  "n_staff": 33,
+  "n_cust": 15,
+  "staff_run": 8,
+  "s_len": 731,
+  "c_len": 128,
+  "c_ratio": 0.312
+ },
+ {
+  "clue": 169058,
+  "key": "368f18de833381c34d85ee641f57fa14",
+  "cust": "努尔",
+  "staff": "李子昂",
+  "date": "2026-11-20",
+  "level": "B",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 57,
+  "n_staff": 40,
+  "n_cust": 17,
+  "staff_run": 5,
+  "s_len": 1069,
+  "c_len": 120,
+  "c_ratio": 0.298
+ },
+ {
+  "clue": 168871,
+  "key": "467d7ae5f01b99849fcfa484525aa3e7",
+  "cust": "12",
+  "staff": "李聪",
+  "date": "2026-11-19",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 28,
+  "n_staff": 21,
+  "n_cust": 7,
+  "staff_run": 6,
+  "s_len": 733,
+  "c_len": 62,
+  "c_ratio": 0.25
+ },
+ {
+  "clue": 169004,
+  "key": "7eb2066f6062ec50e2289d704e2bcf28",
+  "cust": "Bruce Liang",
+  "staff": "罗晓东",
+  "date": "2026-11-19",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 38,
+  "n_staff": 32,
+  "n_cust": 6,
+  "staff_run": 17,
+  "s_len": 1445,
+  "c_len": 33,
+  "c_ratio": 0.158
+ },
+ {
+  "clue": 168931,
+  "key": "decb020623d460124c59accdf0a54a38",
+  "cust": "提拉米苏",
+  "staff": "席睿",
+  "date": "2026-11-19",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 122,
+  "n_staff": 74,
+  "n_cust": 48,
+  "staff_run": 6,
+  "s_len": 1315,
+  "c_len": 533,
+  "c_ratio": 0.393
+ },
+ {
+  "clue": 168891,
+  "key": "c3702207d0e9408504c0a420f1e6183e",
+  "cust": "诚迅板材-王航浩",
+  "staff": "邓杰均",
+  "date": "2026-11-19",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 17,
+  "n_staff": 14,
+  "n_cust": 3,
+  "staff_run": 12,
+  "s_len": 362,
+  "c_len": 49,
+  "c_ratio": 0.176
+ },
+ {
+  "clue": 168890,
+  "key": "c99d80154652ecbfb75f0cd03a268677",
+  "cust": "睡到自然醒",
+  "staff": "刘振文",
+  "date": "2026-11-19",
+  "level": "B",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 69,
+  "n_staff": 52,
+  "n_cust": 17,
+  "staff_run": 11,
+  "s_len": 1389,
+  "c_len": 149,
+  "c_ratio": 0.246
+ },
+ {
+  "clue": 33296,
+  "key": "405b6ff2d63db59088f3ce6852f9bda0",
+  "cust": "晴天(自律版)",
+  "staff": "陈永林",
+  "date": "2024-11-27",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 13,
+  "n_staff": 12,
+  "n_cust": 1,
+  "staff_run": 10,
+  "s_len": 306,
+  "c_len": 23,
+  "c_ratio": 0.077
+ },
+ {
+  "clue": 168873,
+  "key": "e91f3cb427736cc46fb69211b0aa8e6c",
+  "cust": "🥭",
+  "staff": "许富祥",
+  "date": "2026-11-19",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 59,
+  "n_staff": 43,
+  "n_cust": 16,
+  "staff_run": 10,
+  "s_len": 907,
+  "c_len": 85,
+  "c_ratio": 0.271
+ },
+ {
+  "clue": 168815,
+  "key": "c757737369015d428ebee08b1dc7cda5",
+  "cust": "ISUKI",
+  "staff": "梁翡顺",
+  "date": "2026-11-19",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 41,
+  "n_staff": 25,
+  "n_cust": 16,
+  "staff_run": 6,
+  "s_len": 611,
+  "c_len": 135,
+  "c_ratio": 0.39
+ },
+ {
+  "clue": 168826,
+  "key": "f38bb05855e94021b82ea72a93037fcc",
+  "cust": "林东森",
+  "staff": "李聪",
+  "date": "2026-11-19",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 66,
+  "n_staff": 46,
+  "n_cust": 20,
+  "staff_run": 6,
+  "s_len": 1747,
+  "c_len": 164,
+  "c_ratio": 0.303
+ },
+ {
+  "clue": 168751,
+  "key": "8371d791dcc3e1664593a2d983822170",
+  "cust": "初心.",
+  "staff": "席睿",
+  "date": "2026-11-18",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 253,
+  "n_staff": 175,
+  "n_cust": 78,
+  "staff_run": 9,
+  "s_len": 3510,
+  "c_len": 611,
+  "c_ratio": 0.308
+ },
+ {
+  "clue": 168650,
+  "key": "dfa0d4367d95b2dbf1576869e49d72f1",
+  "cust": "无限.",
+  "staff": "莫炼芳",
+  "date": "2026-11-18",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 15,
+  "n_staff": 10,
+  "n_cust": 5,
+  "staff_run": 6,
+  "s_len": 537,
+  "c_len": 24,
+  "c_ratio": 0.333
+ },
+ {
+  "clue": 168793,
+  "key": "0a5c40d60b439932237fc17fd8dff8a2",
+  "cust": "知一",
+  "staff": "何小威",
+  "date": "2026-11-19",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 25,
+  "n_staff": 21,
+  "n_cust": 4,
+  "staff_run": 8,
+  "s_len": 563,
+  "c_len": 78,
+  "c_ratio": 0.16
+ },
+ {
+  "clue": 168790,
+  "key": "928dcd6f68d1ad9f682dcf38cb2afef1",
+  "cust": "oi",
+  "staff": "谢志恒",
+  "date": "2026-11-19",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 77,
+  "n_staff": 53,
+  "n_cust": 24,
+  "staff_run": 15,
+  "s_len": 1248,
+  "c_len": 296,
+  "c_ratio": 0.312
+ },
+ {
+  "clue": 168687,
+  "key": "466d5748d8b3d348d65ace72c598e674",
+  "cust": "李斌斌",
+  "staff": "张谭烨",
+  "date": "2026-11-18",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 200,
+  "n_staff": 142,
+  "n_cust": 58,
+  "staff_run": 13,
+  "s_len": 3082,
+  "c_len": 511,
+  "c_ratio": 0.29
+ },
+ {
+  "clue": 168603,
+  "key": "eddc33c7e198fcb039fb7b5e117e3601",
+  "cust": "S.",
+  "staff": "张飞虎",
+  "date": "2026-11-18",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 159,
+  "n_staff": 98,
+  "n_cust": 61,
+  "staff_run": 6,
+  "s_len": 1328,
+  "c_len": 461,
+  "c_ratio": 0.384
+ },
+ {
+  "clue": 168679,
+  "key": "92c9f6c29409364f47d28637b6cbe3c4",
+  "cust": "彭永忠",
+  "staff": "邓成伟",
+  "date": "2026-11-18",
+  "level": "B",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 25,
+  "n_staff": 14,
+  "n_cust": 11,
+  "staff_run": 4,
+  "s_len": 625,
+  "c_len": 240,
+  "c_ratio": 0.44
+ },
+ {
+  "clue": 168674,
+  "key": "40c14167cb4b738fe02a2df1988df4e6",
+  "cust": "相亲相爱一家人",
+  "staff": "李颖清",
+  "date": "2026-11-18",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 22,
+  "n_staff": 17,
+  "n_cust": 5,
+  "staff_run": 4,
+  "s_len": 248,
+  "c_len": 50,
+  "c_ratio": 0.227
+ },
+ {
+  "clue": 168656,
+  "key": "803185eb35b91b5cae255487c5b8bc19",
+  "cust": "开心果",
+  "staff": "刘诗慧",
+  "date": "2026-11-18",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 53,
+  "n_staff": 39,
+  "n_cust": 14,
+  "staff_run": 8,
+  "s_len": 868,
+  "c_len": 41,
+  "c_ratio": 0.264
+ },
+ {
+  "clue": 168606,
+  "key": "58a758002ca8375c17b61bd20644a0a3",
+  "cust": "CHANGE Lab 毛教练",
+  "staff": "师梓毅",
+  "date": "2026-11-18",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 177,
+  "n_staff": 105,
+  "n_cust": 72,
+  "staff_run": 6,
+  "s_len": 1834,
+  "c_len": 511,
+  "c_ratio": 0.407
+ },
+ {
+  "clue": 168604,
+  "key": "681cff50123b6de7e4c892ab56479455",
+  "cust": "胡龙｜严选好房",
+  "staff": "师梓毅",
+  "date": "2026-11-18",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 59,
+  "n_staff": 40,
+  "n_cust": 19,
+  "staff_run": 6,
+  "s_len": 757,
+  "c_len": 195,
+  "c_ratio": 0.322
+ },
+ {
+  "clue": 168576,
+  "key": "5fc4f481684621038b1f8d84c4d43709",
+  "cust": "Yeefun",
+  "staff": "席睿",
+  "date": "2026-11-18",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 218,
+  "n_staff": 141,
+  "n_cust": 77,
+  "staff_run": 26,
+  "s_len": 3933,
+  "c_len": 593,
+  "c_ratio": 0.353
+ },
+ {
+  "clue": 167217,
+  "key": "3cef7cb3b1163748c70c09a7a1754825",
+  "cust": "Ace",
+  "staff": "黄文茜",
+  "date": "2026-11-12",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 11,
+  "n_staff": 9,
+  "n_cust": 2,
+  "staff_run": 7,
+  "s_len": 248,
+  "c_len": 8,
+  "c_ratio": 0.182
+ },
+ {
+  "clue": 168200,
+  "key": "2991b10e1135057a9b260c1c69827282",
+  "cust": "豆生",
+  "staff": "范江伟",
+  "date": "2026-11-16",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 34,
+  "n_staff": 28,
+  "n_cust": 6,
+  "staff_run": 12,
+  "s_len": 857,
+  "c_len": 34,
+  "c_ratio": 0.176
+ },
+ {
+  "clue": 168179,
+  "key": "02efe09f648ac44deb151c366dbcd330",
+  "cust": "南",
+  "staff": "邓成伟",
+  "date": "2026-11-16",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 34,
+  "n_staff": 20,
+  "n_cust": 14,
+  "staff_run": 3,
+  "s_len": 548,
+  "c_len": 110,
+  "c_ratio": 0.412
+ },
+ {
+  "clue": 167243,
+  "key": "cc045ee77ca34430a86f61433d7da7d9",
+  "cust": "多喜乐",
+  "staff": "李聪",
+  "date": "2026-11-12",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 38,
+  "n_staff": 27,
+  "n_cust": 11,
+  "staff_run": 6,
+  "s_len": 958,
+  "c_len": 71,
+  "c_ratio": 0.289
+ },
+ {
+  "clue": 166877,
+  "key": "530504fd1f2ae84188ce65e4e34fbca6",
+  "cust": "lingling",
+  "staff": "莫炼芳",
+  "date": "2026-11-10",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 63,
+  "n_staff": 30,
+  "n_cust": 33,
+  "staff_run": 4,
+  "s_len": 496,
+  "c_len": 257,
+  "c_ratio": 0.524
+ },
+ {
+  "clue": 168141,
+  "key": "d53366821b89c059e86a248e5f13947f",
+  "cust": "習 慣 ㄋ ヾ",
+  "staff": "范江伟",
+  "date": "2026-11-16",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 19,
+  "n_staff": 14,
+  "n_cust": 5,
+  "staff_run": 10,
+  "s_len": 410,
+  "c_len": 29,
+  "c_ratio": 0.263
+ },
+ {
+  "clue": 167692,
+  "key": "3c5153d85657ee49b6a2dc9f7e1a3473",
+  "cust": "炘垚",
+  "staff": "李聪",
+  "date": "2026-11-14",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 10,
+  "n_staff": 9,
+  "n_cust": 1,
+  "staff_run": 8,
+  "s_len": 605,
+  "c_len": 6,
+  "c_ratio": 0.1
+ },
+ {
+  "clue": 168143,
+  "key": "5d3328cdda16cceee6a046f0d3ba0b42",
+  "cust": "lonelyྉ",
+  "staff": "黄文茜",
+  "date": "2026-11-16",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 10,
+  "n_staff": 8,
+  "n_cust": 2,
+  "staff_run": 3,
+  "s_len": 156,
+  "c_len": 3,
+  "c_ratio": 0.2
+ },
+ {
+  "clue": 168029,
+  "key": "becec1d7a1b9a0b0b74f447736182bda",
+  "cust": "E R",
+  "staff": "莫炼芳",
+  "date": "2026-11-15",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 13,
+  "n_staff": 9,
+  "n_cust": 4,
+  "staff_run": 5,
+  "s_len": 377,
+  "c_len": 29,
+  "c_ratio": 0.308
+ },
+ {
+  "clue": 167630,
+  "key": "9af9b8f11304e4a075978ecd1ac8bb98",
+  "cust": "风",
+  "staff": "邓成伟",
+  "date": "2026-11-14",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 33,
+  "n_staff": 23,
+  "n_cust": 10,
+  "staff_run": 6,
+  "s_len": 726,
+  "c_len": 53,
+  "c_ratio": 0.303
+ },
+ {
+  "clue": 166607,
+  "key": "9160decb3942356208abb16507981662",
+  "cust": "秋",
+  "staff": "何小威",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 93,
+  "n_staff": 71,
+  "n_cust": 22,
+  "staff_run": 10,
+  "s_len": 1479,
+  "c_len": 325,
+  "c_ratio": 0.237
+ },
+ {
+  "clue": 168076,
+  "key": "846bd5faab0aa7f387b7ee0a6ede486c",
+  "cust": "🍊橙子不是橘子",
+  "staff": "莫炼芳",
+  "date": "2026-11-15",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 149,
+  "n_staff": 81,
+  "n_cust": 68,
+  "staff_run": 6,
+  "s_len": 2942,
+  "c_len": 796,
+  "c_ratio": 0.456
+ },
+ {
+  "clue": 168128,
+  "key": "ee122770ceefa8e1844907dfcedabb90",
+  "cust": "艾.养生有道【倪亚秦】",
+  "staff": "张飞虎",
+  "date": "2026-11-16",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 176,
+  "n_staff": 100,
+  "n_cust": 76,
+  "staff_run": 8,
+  "s_len": 2158,
+  "c_len": 1191,
+  "c_ratio": 0.432
+ },
+ {
+  "clue": 167955,
+  "key": "b71eb8ae6445afe9602f849657ff2fcd",
+  "cust": "王多鱼",
+  "staff": "师梓毅",
+  "date": "2026-11-15",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 19,
+  "n_staff": 11,
+  "n_cust": 8,
+  "staff_run": 4,
+  "s_len": 200,
+  "c_len": 108,
+  "c_ratio": 0.421
+ },
+ {
+  "clue": 168095,
+  "key": "f88dcfb3b08bdf835ce62210c95aff75",
+  "cust": "R",
+  "staff": "何小威",
+  "date": "2026-11-15",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 23,
+  "n_staff": 16,
+  "n_cust": 7,
+  "staff_run": 5,
+  "s_len": 206,
+  "c_len": 31,
+  "c_ratio": 0.304
+ },
+ {
+  "clue": 167946,
+  "key": "ccdb3eacabefc8058275f79d67a00fea",
+  "cust": "LEiCRYING",
+  "staff": "路梦丽",
+  "date": "2026-11-15",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 164,
+  "n_staff": 101,
+  "n_cust": 63,
+  "staff_run": 11,
+  "s_len": 2770,
+  "c_len": 373,
+  "c_ratio": 0.384
+ },
+ {
+  "clue": 167834,
+  "key": "66de0e221fa5daca6c79afe71409d53b",
+  "cust": "二茹",
+  "staff": "何小威",
+  "date": "2026-11-14",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 36,
+  "n_staff": 32,
+  "n_cust": 4,
+  "staff_run": 12,
+  "s_len": 851,
+  "c_len": 7,
+  "c_ratio": 0.111
+ },
+ {
+  "clue": 167752,
+  "key": "64b55760083c56c448a205ed31d98862",
+  "cust": "A惠惠Taurus²⁰²⁶",
+  "staff": "邓成伟",
+  "date": "2026-11-14",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 17,
+  "n_staff": 13,
+  "n_cust": 4,
+  "staff_run": 7,
+  "s_len": 360,
+  "c_len": 68,
+  "c_ratio": 0.235
+ },
+ {
+  "clue": 167725,
+  "key": "91d3220df5c8702c36513941f87a3bce",
+  "cust": "恒",
+  "staff": "李龙海",
+  "date": "2026-11-14",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 24,
+  "n_staff": 21,
+  "n_cust": 3,
+  "staff_run": 8,
+  "s_len": 814,
+  "c_len": 22,
+  "c_ratio": 0.125
+ },
+ {
+  "clue": 167711,
+  "key": "70a8dcae933b8069be640cce78f9097b",
+  "cust": "npc",
+  "staff": "邓成伟",
+  "date": "2026-11-14",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 64,
+  "n_staff": 46,
+  "n_cust": 18,
+  "staff_run": 9,
+  "s_len": 1323,
+  "c_len": 262,
+  "c_ratio": 0.281
+ },
+ {
+  "clue": 167735,
+  "key": "16609eba11924d34ea688db74d66a3ac",
+  "cust": "z",
+  "staff": "陈永林",
+  "date": "2026-11-14",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 130,
+  "n_staff": 71,
+  "n_cust": 59,
+  "staff_run": 10,
+  "s_len": 1148,
+  "c_len": 515,
+  "c_ratio": 0.454
+ },
+ {
+  "clue": 167770,
+  "key": "e14e33dac17b6a931b797d39c1079f65",
+  "cust": "🤯",
+  "staff": "刘振文",
+  "date": "2026-11-14",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 18,
+  "n_staff": 14,
+  "n_cust": 4,
+  "staff_run": 6,
+  "s_len": 282,
+  "c_len": 29,
+  "c_ratio": 0.222
+ },
+ {
+  "clue": 167681,
+  "key": "6812c9b564334f398f514831b6355808",
+  "cust": "十七",
+  "staff": "刘振文",
+  "date": "2026-11-14",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 24,
+  "n_staff": 22,
+  "n_cust": 2,
+  "staff_run": 20,
+  "s_len": 1029,
+  "c_len": 5,
+  "c_ratio": 0.083
+ },
+ {
+  "clue": 167658,
+  "key": "1b8fedfb14a586c779e8c6bd0ae44527",
+  "cust": "程洪伟",
+  "staff": "邓杰均",
+  "date": "2026-11-14",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 33,
+  "n_staff": 24,
+  "n_cust": 9,
+  "staff_run": 8,
+  "s_len": 735,
+  "c_len": 34,
+  "c_ratio": 0.273
+ },
+ {
+  "clue": 167571,
+  "key": "8ae8b825cd5e8347bcdf7e7b98c4932d",
+  "cust": "不做有氧💪🏿",
+  "staff": "吴文增",
+  "date": "2026-11-13",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 84,
+  "n_staff": 64,
+  "n_cust": 20,
+  "staff_run": 16,
+  "s_len": 2573,
+  "c_len": 125,
+  "c_ratio": 0.238
+ },
+ {
+  "clue": 167514,
+  "key": "fa042891f1f9adb7d75ef254c0c215b0",
+  "cust": "serendipity",
+  "staff": "李聪",
+  "date": "2026-11-13",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 43,
+  "n_staff": 29,
+  "n_cust": 14,
+  "staff_run": 8,
+  "s_len": 1086,
+  "c_len": 132,
+  "c_ratio": 0.326
+ },
+ {
+  "clue": 167030,
+  "key": "4adf8255e5ce3c8b93c797ff4dce6067",
+  "cust": "开心",
+  "staff": "李聪",
+  "date": "2026-11-10",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 36,
+  "n_staff": 19,
+  "n_cust": 17,
+  "staff_run": 4,
+  "s_len": 704,
+  "c_len": 167,
+  "c_ratio": 0.472
+ },
+ {
+  "clue": 167470,
+  "key": "6d47888ea9a825e99f39ef320862a13a",
+  "cust": "是非人",
+  "staff": "黄文茜",
+  "date": "2026-11-13",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 7,
+  "n_staff": 5,
+  "n_cust": 2,
+  "staff_run": 3,
+  "s_len": 111,
+  "c_len": 5,
+  "c_ratio": 0.286
+ },
+ {
+  "clue": 143300,
+  "key": "b4c20a1544b5797c84262494b06f615c",
+  "cust": "Aurora³.",
+  "staff": "陈永林",
+  "date": "2026-06-26",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 28,
+  "n_staff": 22,
+  "n_cust": 6,
+  "staff_run": 8,
+  "s_len": 399,
+  "c_len": 32,
+  "c_ratio": 0.214
+ },
+ {
+  "clue": 167463,
+  "key": "ee18bb67fde53270119dbf0e348c3803",
+  "cust": "mw",
+  "staff": "刘振文",
+  "date": "2026-11-13",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 28,
+  "n_staff": 24,
+  "n_cust": 4,
+  "staff_run": 17,
+  "s_len": 552,
+  "c_len": 15,
+  "c_ratio": 0.143
+ },
+ {
+  "clue": 167448,
+  "key": "086ce615d8d1b7e33d89191119f40ff6",
+  "cust": "A-",
+  "staff": "李聪",
+  "date": "2026-11-13",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 13,
+  "n_staff": 11,
+  "n_cust": 2,
+  "staff_run": 6,
+  "s_len": 552,
+  "c_len": 29,
+  "c_ratio": 0.154
+ },
+ {
+  "clue": 167296,
+  "key": "0c33c7d9b2c9c6601037a330eaaa3f52",
+  "cust": "秀秀瘦腹日记@月子期",
+  "staff": "刘亚玲",
+  "date": "2026-11-12",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 46,
+  "n_staff": 29,
+  "n_cust": 17,
+  "staff_run": 5,
+  "s_len": 766,
+  "c_len": 107,
+  "c_ratio": 0.37
+ },
+ {
+  "clue": 166825,
+  "key": "62562f5cb26fb8f4be03570ac0908ff9",
+  "cust": "14_",
+  "staff": "刘诗慧",
+  "date": "2026-11-09",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 43,
+  "n_staff": 35,
+  "n_cust": 8,
+  "staff_run": 27,
+  "s_len": 995,
+  "c_len": 50,
+  "c_ratio": 0.186
+ },
+ {
+  "clue": 167309,
+  "key": "ccf45913b88913a5f0ec5d93d93e39bf",
+  "cust": "三",
+  "staff": "邓杰均",
+  "date": "2026-11-12",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 51,
+  "n_staff": 37,
+  "n_cust": 14,
+  "staff_run": 7,
+  "s_len": 851,
+  "c_len": 84,
+  "c_ratio": 0.275
+ },
+ {
+  "clue": 167241,
+  "key": "3804febf4b1309657b3e639137793dea",
+  "cust": "FINNICK",
+  "staff": "邓杰均",
+  "date": "2026-11-12",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 35,
+  "n_staff": 28,
+  "n_cust": 7,
+  "staff_run": 11,
+  "s_len": 808,
+  "c_len": 83,
+  "c_ratio": 0.2
+ },
+ {
+  "clue": 167087,
+  "key": "6e07d6d2748ec4d05670662cdc2853be",
+  "cust": "🗯",
+  "staff": "吴兴伟",
+  "date": "2026-11-11",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 27,
+  "n_staff": 15,
+  "n_cust": 12,
+  "staff_run": 3,
+  "s_len": 356,
+  "c_len": 199,
+  "c_ratio": 0.444
+ },
+ {
+  "clue": 167158,
+  "key": "68ace5e74fdf3f4d616b0687bbb73cfe",
+  "cust": "，",
+  "staff": "师梓毅",
+  "date": "2026-11-12",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 109,
+  "n_staff": 68,
+  "n_cust": 41,
+  "staff_run": 5,
+  "s_len": 1556,
+  "c_len": 431,
+  "c_ratio": 0.376
+ },
+ {
+  "clue": 166802,
+  "key": "4a23f5c9b26928574f9dc917d878fcf4",
+  "cust": "Echo",
+  "staff": "刘诗慧",
+  "date": "2026-11-09",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 61,
+  "n_staff": 53,
+  "n_cust": 8,
+  "staff_run": 21,
+  "s_len": 1309,
+  "c_len": 69,
+  "c_ratio": 0.131
+ },
+ {
+  "clue": 167121,
+  "key": "ba536679a75f0e3670c9f3c6eafeb529",
+  "cust": "密",
+  "staff": "刘诗慧",
+  "date": "2026-11-11",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 65,
+  "n_staff": 39,
+  "n_cust": 26,
+  "staff_run": 8,
+  "s_len": 500,
+  "c_len": 175,
+  "c_ratio": 0.4
+ },
+ {
+  "clue": 167091,
+  "key": "f052dfc96099b8f608bd5f2d83c54767",
+  "cust": "草酸艾司",
+  "staff": "邓杰均",
+  "date": "2026-11-11",
+  "level": "B",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 33,
+  "n_staff": 26,
+  "n_cust": 7,
+  "staff_run": 9,
+  "s_len": 658,
+  "c_len": 126,
+  "c_ratio": 0.212
+ },
+ {
+  "clue": 167037,
+  "key": "80870c78a371a078599b9d7548ddf665",
+  "cust": "西格玛男人",
+  "staff": "路梦丽",
+  "date": "2026-11-11",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 31,
+  "n_staff": 27,
+  "n_cust": 4,
+  "staff_run": 15,
+  "s_len": 745,
+  "c_len": 20,
+  "c_ratio": 0.129
+ },
+ {
+  "clue": 167071,
+  "key": "5d2750de6cda7a769c54aafb71cf9277",
+  "cust": "Catherine",
+  "staff": "罗晓东",
+  "date": "2026-11-11",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 57,
+  "n_staff": 41,
+  "n_cust": 16,
+  "staff_run": 7,
+  "s_len": 1917,
+  "c_len": 130,
+  "c_ratio": 0.281
+ },
+ {
+  "clue": 166973,
+  "key": "15913087f02913aa43bc78c703efcf7d",
+  "cust": "Fly",
+  "staff": "何小威",
+  "date": "2026-11-10",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 44,
+  "n_staff": 33,
+  "n_cust": 11,
+  "staff_run": 9,
+  "s_len": 451,
+  "c_len": 117,
+  "c_ratio": 0.25
+ },
+ {
+  "clue": 166960,
+  "key": "ff9c174357763b646f88d5b8cbffa573",
+  "cust": "CC教练",
+  "staff": "邓杰均",
+  "date": "2026-11-10",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 39,
+  "n_staff": 33,
+  "n_cust": 6,
+  "staff_run": 10,
+  "s_len": 921,
+  "c_len": 28,
+  "c_ratio": 0.154
+ },
+ {
+  "clue": 166941,
+  "key": "a11542f75c7fbacd070a7b72e665b1d2",
+  "cust": "幸福每一天",
+  "staff": "邓杰均",
+  "date": "2026-11-10",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 26,
+  "n_staff": 21,
+  "n_cust": 5,
+  "staff_run": 13,
+  "s_len": 522,
+  "c_len": 52,
+  "c_ratio": 0.192
+ },
+ {
+  "clue": 166750,
+  "key": "7f2119ac6391f6e19aa089e67e2f3190",
+  "cust": "Lina",
+  "staff": "李聪",
+  "date": "2026-11-09",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 46,
+  "n_staff": 36,
+  "n_cust": 10,
+  "staff_run": 13,
+  "s_len": 1426,
+  "c_len": 82,
+  "c_ratio": 0.217
+ },
+ {
+  "clue": 166906,
+  "key": "7246e963c11468fe3f38e0bed4ffea87",
+  "cust": "辉",
+  "staff": "邓成伟",
+  "date": "2026-11-10",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 17,
+  "n_staff": 13,
+  "n_cust": 4,
+  "staff_run": 9,
+  "s_len": 478,
+  "c_len": 14,
+  "c_ratio": 0.235
+ },
+ {
+  "clue": 166898,
+  "key": "aafce7e33f932d3b929ce37e75d6a1b0",
+  "cust": "小黄鱼想卖鱼🐟",
+  "staff": "彭自扬",
+  "date": "2026-11-10",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 57,
+  "n_staff": 41,
+  "n_cust": 16,
+  "staff_run": 9,
+  "s_len": 1135,
+  "c_len": 174,
+  "c_ratio": 0.281
+ },
+ {
+  "clue": 165549,
+  "key": "cc9b57646f6ff243ab0145c625ac2042",
+  "cust": "落白",
+  "staff": "刘诗慧",
+  "date": "2026-11-02",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 30,
+  "n_staff": 28,
+  "n_cust": 2,
+  "staff_run": 27,
+  "s_len": 841,
+  "c_len": 4,
+  "c_ratio": 0.067
+ },
+ {
+  "clue": 166839,
+  "key": "d5adcc548484a4474f049cf9b67d6c0f",
+  "cust": "面包仙人",
+  "staff": "罗晓东",
+  "date": "2026-11-09",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 25,
+  "n_staff": 18,
+  "n_cust": 7,
+  "staff_run": 7,
+  "s_len": 644,
+  "c_len": 41,
+  "c_ratio": 0.28
+ },
+ {
+  "clue": 166598,
+  "key": "5712ce5bc3ce655e18f560f98dcb27b7",
+  "cust": "Simon Ho",
+  "staff": "席睿",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 70,
+  "n_staff": 47,
+  "n_cust": 23,
+  "staff_run": 5,
+  "s_len": 1167,
+  "c_len": 220,
+  "c_ratio": 0.329
+ },
+ {
+  "clue": 165709,
+  "key": "ca9624d53abd664759da99bef0f84f80",
+  "cust": "无三不成礼",
+  "staff": "艾海平",
+  "date": "2026-11-03",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 152,
+  "n_staff": 129,
+  "n_cust": 23,
+  "staff_run": 46,
+  "s_len": 3540,
+  "c_len": 266,
+  "c_ratio": 0.151
+ },
+ {
+  "clue": 165739,
+  "key": "d3f86db7a5c0359df60dedd7e88721ad",
+  "cust": "失眠.",
+  "staff": "刘诗慧",
+  "date": "2026-11-03",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 66,
+  "n_staff": 52,
+  "n_cust": 14,
+  "staff_run": 19,
+  "s_len": 1066,
+  "c_len": 112,
+  "c_ratio": 0.212
+ },
+ {
+  "clue": 166648,
+  "key": "a572f0f0ee0bb1c658f52546bc8e980f",
+  "cust": "睡个好觉",
+  "staff": "何小威",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 69,
+  "n_staff": 59,
+  "n_cust": 10,
+  "staff_run": 14,
+  "s_len": 1770,
+  "c_len": 82,
+  "c_ratio": 0.145
+ },
+ {
+  "clue": 166544,
+  "key": "e466e713f72c059bf1d9f06fafc11f85",
+  "cust": "南渡有你",
+  "staff": "莫炼芳",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 8,
+  "n_staff": 5,
+  "n_cust": 3,
+  "staff_run": 3,
+  "s_len": 55,
+  "c_len": 24,
+  "c_ratio": 0.375
+ },
+ {
+  "clue": 166737,
+  "key": "9b1ebb1f79b95f15a679bf3ce8c078e4",
+  "cust": "白桃汽水🍑",
+  "staff": "李龙海",
+  "date": "2026-11-09",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 19,
+  "n_staff": 17,
+  "n_cust": 2,
+  "staff_run": 14,
+  "s_len": 480,
+  "c_len": 11,
+  "c_ratio": 0.105
+ },
+ {
+  "clue": 166591,
+  "key": "35d6bb12f708fc1c12e31cb2d939dcee",
+  "cust": "莫须有",
+  "staff": "邹振涵",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 7,
+  "n_staff": 5,
+  "n_cust": 2,
+  "staff_run": 3,
+  "s_len": 127,
+  "c_len": 6,
+  "c_ratio": 0.286
+ },
+ {
+  "clue": 166504,
+  "key": "8a377e1af8e071b997799968deba2efa",
+  "cust": "早点睡",
+  "staff": "邹振涵",
+  "date": "2026-11-07",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 82,
+  "n_staff": 44,
+  "n_cust": 38,
+  "staff_run": 6,
+  "s_len": 2021,
+  "c_len": 317,
+  "c_ratio": 0.463
+ },
+ {
+  "clue": 166639,
+  "key": "6ac737859f285ff60286a5b7949173ff",
+  "cust": "亭瑜伽｜女子塑形·蕾蕾",
+  "staff": "莫炼芳",
+  "date": "2026-11-08",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 66,
+  "n_staff": 34,
+  "n_cust": 32,
+  "staff_run": 4,
+  "s_len": 1143,
+  "c_len": 216,
+  "c_ratio": 0.485
+ },
+ {
+  "clue": 166628,
+  "key": "cb3e56e474e1df246b3d135cc7b1836f",
+  "cust": "jia",
+  "staff": "邓成伟",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 11,
+  "n_staff": 8,
+  "n_cust": 3,
+  "staff_run": 6,
+  "s_len": 311,
+  "c_len": 12,
+  "c_ratio": 0.273
+ },
+ {
+  "clue": 166618,
+  "key": "4c87db12788d14979dc32dff5d56e70a",
+  "cust": ".",
+  "staff": "黄文茜",
+  "date": "2026-11-08",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 10,
+  "n_staff": 9,
+  "n_cust": 1,
+  "staff_run": 8,
+  "s_len": 252,
+  "c_len": 1,
+  "c_ratio": 0.1
+ },
+ {
+  "clue": 166539,
+  "key": "7778a81a687d8311de53725dbe0bce07",
+  "cust": "阅己悦己越己",
+  "staff": "邓杰均",
+  "date": "2026-11-08",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 113,
+  "n_staff": 74,
+  "n_cust": 39,
+  "staff_run": 7,
+  "s_len": 1931,
+  "c_len": 279,
+  "c_ratio": 0.345
+ },
+ {
+  "clue": 166425,
+  "key": "8e1469eb17550801becaf8842e8b1382",
+  "cust": "吴晓飞",
+  "staff": "范江伟",
+  "date": "2026-11-07",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 25,
+  "n_staff": 18,
+  "n_cust": 7,
+  "staff_run": 7,
+  "s_len": 412,
+  "c_len": 61,
+  "c_ratio": 0.28
+ },
+ {
+  "clue": 166321,
+  "key": "8d8d9e637f26814be18cc30289bb1d9b",
+  "cust": "啊斌",
+  "staff": "邹振涵",
+  "date": "2026-11-06",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 64,
+  "n_staff": 42,
+  "n_cust": 22,
+  "staff_run": 15,
+  "s_len": 1484,
+  "c_len": 130,
+  "c_ratio": 0.344
+ },
+ {
+  "clue": 166414,
+  "key": "f9d68b47dac1176fc6ba151418371c40",
+  "cust": "Lucky.",
+  "staff": "师梓毅",
+  "date": "2026-11-07",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 30,
+  "n_staff": 24,
+  "n_cust": 6,
+  "staff_run": 17,
+  "s_len": 450,
+  "c_len": 35,
+  "c_ratio": 0.2
+ },
+ {
+  "clue": 166340,
+  "key": "327d4b75716071dae25645b3405fa375",
+  "cust": "Bob.",
+  "staff": "吴兴伟",
+  "date": "2026-11-06",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 76,
+  "n_staff": 42,
+  "n_cust": 34,
+  "staff_run": 6,
+  "s_len": 640,
+  "c_len": 186,
+  "c_ratio": 0.447
+ },
+ {
+  "clue": 166265,
+  "key": "0b55532a83d795104bc49fd37faeb3a6",
+  "cust": "罗",
+  "staff": "莫炼芳",
+  "date": "2026-11-06",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 9,
+  "n_staff": 8,
+  "n_cust": 1,
+  "staff_run": 6,
+  "s_len": 170,
+  "c_len": 2,
+  "c_ratio": 0.111
+ },
+ {
+  "clue": 163240,
+  "key": "bd9c0fa31659f78e8f77450aef5f850e",
+  "cust": "会说话的哑巴",
+  "staff": "罗维",
+  "date": "2026-10-23",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 45,
+  "n_staff": 22,
+  "n_cust": 23,
+  "staff_run": 3,
+  "s_len": 231,
+  "c_len": 236,
+  "c_ratio": 0.511
+ },
+ {
+  "clue": 166174,
+  "key": "247f9ff41d310839dbd30562f4104500",
+  "cust": "。",
+  "staff": "范江伟",
+  "date": "2026-11-05",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 209,
+  "n_staff": 105,
+  "n_cust": 104,
+  "staff_run": 4,
+  "s_len": 1787,
+  "c_len": 933,
+  "c_ratio": 0.498
+ },
+ {
+  "clue": 166234,
+  "key": "2439919e660166a17d1f8e45fb64d135",
+  "cust": "大釗",
+  "staff": "邹振涵",
+  "date": "2026-11-06",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 50,
+  "n_staff": 28,
+  "n_cust": 22,
+  "staff_run": 5,
+  "s_len": 819,
+  "c_len": 353,
+  "c_ratio": 0.44
+ },
+ {
+  "clue": 155229,
+  "key": "033e09094de24b0d48149be69dce5e68",
+  "cust": ".",
+  "staff": "邓杰均",
+  "date": "2026-09-06",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 60,
+  "n_staff": 50,
+  "n_cust": 10,
+  "staff_run": 14,
+  "s_len": 1237,
+  "c_len": 138,
+  "c_ratio": 0.167
+ },
+ {
+  "clue": 166161,
+  "key": "fb327eebee70bdae5b89b382cdf3f4dd",
+  "cust": "💚 胜利 💚",
+  "staff": "邓成伟",
+  "date": "2026-11-05",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 53,
+  "n_staff": 46,
+  "n_cust": 7,
+  "staff_run": 27,
+  "s_len": 2202,
+  "c_len": 80,
+  "c_ratio": 0.132
+ },
+ {
+  "clue": 166156,
+  "key": "46ff767951eaaed5ac68cdd36bd1bbd3",
+  "cust": "阿文",
+  "staff": "邓杰均",
+  "date": "2026-11-05",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 21,
+  "n_staff": 15,
+  "n_cust": 6,
+  "staff_run": 7,
+  "s_len": 313,
+  "c_len": 15,
+  "c_ratio": 0.286
+ },
+ {
+  "clue": 166036,
+  "key": "a4f4ff125dad16306d5a0912dc2013c6",
+  "cust": "Mr 许",
+  "staff": "邹振涵",
+  "date": "2026-11-05",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 20,
+  "n_staff": 16,
+  "n_cust": 4,
+  "staff_run": 9,
+  "s_len": 433,
+  "c_len": 26,
+  "c_ratio": 0.2
+ },
+ {
+  "clue": 165907,
+  "key": "a9c10281f6bc8b8312ad113f42e20556",
+  "cust": "～",
+  "staff": "费宇轩",
+  "date": "2026-11-04",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 33,
+  "n_staff": 24,
+  "n_cust": 9,
+  "staff_run": 13,
+  "s_len": 594,
+  "c_len": 53,
+  "c_ratio": 0.273
+ },
+ {
+  "clue": 165963,
+  "key": "daa759491f7fb49fb009480074dfd60a",
+  "cust": "依依",
+  "staff": "李聪",
+  "date": "2026-11-04",
+  "level": "B",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 48,
+  "n_staff": 37,
+  "n_cust": 11,
+  "staff_run": 8,
+  "s_len": 1382,
+  "c_len": 71,
+  "c_ratio": 0.229
+ },
+ {
+  "clue": 165423,
+  "key": "1cc4ba0800362c83b43c199a49c2e048",
+  "cust": "歌手🎤迪力夏",
+  "staff": "邹振涵",
+  "date": "2026-11-01",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 30,
+  "n_staff": 17,
+  "n_cust": 13,
+  "staff_run": 4,
+  "s_len": 632,
+  "c_len": 101,
+  "c_ratio": 0.433
+ },
+ {
+  "clue": 165786,
+  "key": "0bee25d3640750f9337100092c45546c",
+  "cust": "1",
+  "staff": "陈永林",
+  "date": "2026-11-03",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 30,
+  "n_staff": 22,
+  "n_cust": 8,
+  "staff_run": 8,
+  "s_len": 392,
+  "c_len": 35,
+  "c_ratio": 0.267
+ },
+ {
+  "clue": 165805,
+  "key": "a18915810a106977c329bd95067fb804",
+  "cust": "砚",
+  "staff": "邓成伟",
+  "date": "2026-11-04",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 51,
+  "n_staff": 39,
+  "n_cust": 12,
+  "staff_run": 14,
+  "s_len": 1442,
+  "c_len": 228,
+  "c_ratio": 0.235
+ },
+ {
+  "clue": 165298,
+  "key": "36ed91efa1fbad07cf4d91871396a09a",
+  "cust": "陈晓霖",
+  "staff": "席睿",
+  "date": "2026-11-01",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 26,
+  "n_staff": 21,
+  "n_cust": 5,
+  "staff_run": 9,
+  "s_len": 431,
+  "c_len": 12,
+  "c_ratio": 0.192
+ },
+ {
+  "clue": 165720,
+  "key": "8f25f0b02bce4969e34009773bb1b36a",
+  "cust": "把快乐买断",
+  "staff": "邓成伟",
+  "date": "2026-11-03",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 24,
+  "n_staff": 18,
+  "n_cust": 6,
+  "staff_run": 9,
+  "s_len": 668,
+  "c_len": 30,
+  "c_ratio": 0.25
+ },
+ {
+  "clue": 165716,
+  "key": "eb029f0f23cd96e5c3fa98a4fa6977c1",
+  "cust": "X.",
+  "staff": "范江伟",
+  "date": "2026-11-03",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 20,
+  "n_staff": 17,
+  "n_cust": 3,
+  "staff_run": 15,
+  "s_len": 585,
+  "c_len": 24,
+  "c_ratio": 0.15
+ },
+ {
+  "clue": 165748,
+  "key": "67f468df025716e8b8b6ab0b2a3769e6",
+  "cust": "灰灰",
+  "staff": "邓成伟",
+  "date": "2026-11-03",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 49,
+  "n_staff": 36,
+  "n_cust": 13,
+  "staff_run": 8,
+  "s_len": 1314,
+  "c_len": 260,
+  "c_ratio": 0.265
+ },
+ {
+  "clue": 165655,
+  "key": "37c37f8d415fcb41e02413e27cc1e42a",
+  "cust": "ㅤ      ㅤㅤ",
+  "staff": "邓杰均",
+  "date": "2026-11-03",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 22,
+  "n_staff": 19,
+  "n_cust": 3,
+  "staff_run": 9,
+  "s_len": 570,
+  "c_len": 10,
+  "c_ratio": 0.136
+ },
+ {
+  "clue": 164974,
+  "key": "90577eddd2f4b576db3aae31ead99ed7",
+  "cust": "银澜赴远",
+  "staff": "范江伟",
+  "date": "2026-10-30",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 46,
+  "n_staff": 39,
+  "n_cust": 7,
+  "staff_run": 11,
+  "s_len": 1305,
+  "c_len": 62,
+  "c_ratio": 0.152
+ },
+ {
+  "clue": 165675,
+  "key": "b8cd92306ebc5af45ea165d19e58d212",
+  "cust": "不吃甜的",
+  "staff": "艾海平",
+  "date": "2026-11-03",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 43,
+  "n_staff": 36,
+  "n_cust": 7,
+  "staff_run": 27,
+  "s_len": 707,
+  "c_len": 37,
+  "c_ratio": 0.163
+ },
+ {
+  "clue": 164474,
+  "key": "7140736268c4e235abed9942e5691cb7",
+  "cust": "十九.",
+  "staff": "席睿",
+  "date": "2026-10-29",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 20,
+  "n_staff": 17,
+  "n_cust": 3,
+  "staff_run": 9,
+  "s_len": 557,
+  "c_len": 13,
+  "c_ratio": 0.15
+ },
+ {
+  "clue": 165656,
+  "key": "70852358f9ad153dc3891e678d4a5cdc",
+  "cust": "回响",
+  "staff": "邓杰均",
+  "date": "2026-11-03",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 25,
+  "n_staff": 22,
+  "n_cust": 3,
+  "staff_run": 10,
+  "s_len": 761,
+  "c_len": 14,
+  "c_ratio": 0.12
+ },
+ {
+  "clue": 165267,
+  "key": "861b704ef121e14616e3f4cc496a486a",
+  "cust": "AAA上海静安区第一纯爱",
+  "staff": "李聪",
+  "date": "2026-11-01",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 30,
+  "n_staff": 27,
+  "n_cust": 3,
+  "staff_run": 12,
+  "s_len": 1117,
+  "c_len": 16,
+  "c_ratio": 0.1
+ },
+ {
+  "clue": 29365,
+  "key": "6fb18a0521a48fdc1acf57f14c4f103b",
+  "cust": "等待相似缘",
+  "staff": "张飞虎",
+  "date": "2026-11-03",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 97,
+  "n_staff": 67,
+  "n_cust": 30,
+  "staff_run": 8,
+  "s_len": 968,
+  "c_len": 250,
+  "c_ratio": 0.309
+ },
+ {
+  "clue": 165548,
+  "key": "2dd879d14b51142e0706bca669fb15cc",
+  "cust": "      .泪过无痕",
+  "staff": "刘振文",
+  "date": "2026-11-02",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 85,
+  "n_staff": 59,
+  "n_cust": 26,
+  "staff_run": 10,
+  "s_len": 1077,
+  "c_len": 109,
+  "c_ratio": 0.306
+ },
+ {
+  "clue": 163818,
+  "key": "d799431287c9c913a3b2191785f5ec0a",
+  "cust": "Dalin",
+  "staff": "刘振文",
+  "date": "2026-10-26",
+  "level": "B",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 187,
+  "n_staff": 108,
+  "n_cust": 79,
+  "staff_run": 10,
+  "s_len": 904,
+  "c_len": 533,
+  "c_ratio": 0.422
+ },
+ {
+  "clue": 163662,
+  "key": "1501c581ff6bdf2f9d4315fae427d955",
+  "cust": ".",
+  "staff": "何小威",
+  "date": "2026-10-25",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 13,
+  "n_staff": 10,
+  "n_cust": 3,
+  "staff_run": 4,
+  "s_len": 197,
+  "c_len": 20,
+  "c_ratio": 0.231
+ },
+ {
+  "clue": 164725,
+  "key": "b8f50c10750c92f3e5087f2e3f2dc226",
+  "cust": "哈oney",
+  "staff": "邓成伟",
+  "date": "2026-10-30",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 24,
+  "n_staff": 17,
+  "n_cust": 7,
+  "staff_run": 6,
+  "s_len": 506,
+  "c_len": 21,
+  "c_ratio": 0.292
+ },
+ {
+  "clue": 165482,
+  "key": "13525a807ec1f5276953a0934adf05ee",
+  "cust": "南风",
+  "staff": "莫炼芳",
+  "date": "2026-11-02",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 24,
+  "n_staff": 13,
+  "n_cust": 11,
+  "staff_run": 8,
+  "s_len": 272,
+  "c_len": 57,
+  "c_ratio": 0.458
+ },
+ {
+  "clue": 164143,
+  "key": "fa889e28fc5d7ff06878bec1250dc6b4",
+  "cust": "七台河汽车4S店彦培基15561520000",
+  "staff": "邓成伟",
+  "date": "2026-10-27",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 31,
+  "n_staff": 24,
+  "n_cust": 7,
+  "staff_run": 7,
+  "s_len": 680,
+  "c_len": 92,
+  "c_ratio": 0.226
+ },
+ {
+  "clue": 165463,
+  "key": "ab38a553e2bd6f7d15a0584c15732789",
+  "cust": "大法仔",
+  "staff": "陈永林",
+  "date": "2026-11-02",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 15,
+  "n_staff": 12,
+  "n_cust": 3,
+  "staff_run": 7,
+  "s_len": 295,
+  "c_len": 22,
+  "c_ratio": 0.2
+ },
+ {
+  "clue": 150017,
+  "key": "10628bd9fc15d5c243ebc5c0c41a28aa",
+  "cust": "莫素岩 18276838678",
+  "staff": "张飞虎",
+  "date": "2026-11-02",
+  "level": "B",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 19,
+  "n_staff": 13,
+  "n_cust": 6,
+  "staff_run": 5,
+  "s_len": 212,
+  "c_len": 40,
+  "c_ratio": 0.316
+ },
+ {
+  "clue": 164410,
+  "key": "642a730bf14925350512e0439f353bac",
+  "cust": "中国人寿 宋春玲",
+  "staff": "何小威",
+  "date": "2026-10-28",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 28,
+  "n_staff": 22,
+  "n_cust": 6,
+  "staff_run": 9,
+  "s_len": 894,
+  "c_len": 28,
+  "c_ratio": 0.214
+ },
+ {
+  "clue": 164908,
+  "key": "561a04ddce65a24dc2d37c62e10987e1",
+  "cust": ".",
+  "staff": "何小威",
+  "date": "2026-10-30",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 11,
+  "n_staff": 7,
+  "n_cust": 4,
+  "staff_run": 5,
+  "s_len": 111,
+  "c_len": 38,
+  "c_ratio": 0.364
+ },
+ {
+  "clue": 165402,
+  "key": "644195f15570867297935a1286ec86cb",
+  "cust": "拾月凉",
+  "staff": "席睿",
+  "date": "2026-11-01",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 58,
+  "n_staff": 46,
+  "n_cust": 12,
+  "staff_run": 10,
+  "s_len": 1614,
+  "c_len": 163,
+  "c_ratio": 0.207
+ },
+ {
+  "clue": 165268,
+  "key": "59593d7a2e034e45e6a7a1b364c45a30",
+  "cust": "81SmartAV智能 影音 灯光 杨兵",
+  "staff": "邹振涵",
+  "date": "2026-11-01",
+  "level": "A",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 54,
+  "n_staff": 47,
+  "n_cust": 7,
+  "staff_run": 26,
+  "s_len": 2265,
+  "c_len": 37,
+  "c_ratio": 0.13
+ },
+ {
+  "clue": 165337,
+  "key": "43612a4bfb22146ca8a51cde04045235",
+  "cust": "pp",
+  "staff": "李聪",
+  "date": "2026-11-01",
+  "level": "C",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 11,
+  "n_staff": 7,
+  "n_cust": 4,
+  "staff_run": 4,
+  "s_len": 173,
+  "c_len": 15,
+  "c_ratio": 0.364
+ },
+ {
+  "clue": 165332,
+  "key": "75a0301dd3c120c6261d44852d080c89",
+  "cust": "。",
+  "staff": "邓成伟",
+  "date": "2026-11-01",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 40,
+  "n_staff": 29,
+  "n_cust": 11,
+  "staff_run": 10,
+  "s_len": 857,
+  "c_len": 63,
+  "c_ratio": 0.275
+ },
+ {
+  "clue": 165239,
+  "key": "f7c412ab4a33eaf81c28e2920cf1bf8c",
+  "cust": "雾眠",
+  "staff": "邓杰均",
+  "date": "2026-11-01",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 49,
+  "n_staff": 41,
+  "n_cust": 8,
+  "staff_run": 9,
+  "s_len": 1226,
+  "c_len": 27,
+  "c_ratio": 0.163
+ },
+ {
+  "clue": 164712,
+  "key": "d1efbb3760dd186e5f1aa484e602f90f",
+  "cust": "hi",
+  "staff": "邓成伟",
+  "date": "2026-10-30",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 38,
+  "n_staff": 18,
+  "n_cust": 20,
+  "staff_run": 3,
+  "s_len": 331,
+  "c_len": 159,
+  "c_ratio": 0.526
+ },
+ {
+  "clue": 165098,
+  "key": "a4a5d653203e81e969b6ca9c3da859d0",
+  "cust": "半个朋友",
+  "staff": "袁葳",
+  "date": "2026-10-31",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 46,
+  "n_staff": 26,
+  "n_cust": 20,
+  "staff_run": 6,
+  "s_len": 583,
+  "c_len": 331,
+  "c_ratio": 0.435
+ },
+ {
+  "clue": 165085,
+  "key": "0cab9e77a4aebdbb3443b5d461c37a1f",
+  "cust": "李白的开普敦",
+  "staff": "颜璜瑞",
+  "date": "2026-10-31",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 129,
+  "n_staff": 84,
+  "n_cust": 45,
+  "staff_run": 9,
+  "s_len": 1233,
+  "c_len": 518,
+  "c_ratio": 0.349
+ },
+ {
+  "clue": 165016,
+  "key": "fd549e0870d39196cbd5828f87d91da8",
+  "cust": "倒春寒",
+  "staff": "范江伟",
+  "date": "2026-10-31",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 21,
+  "n_staff": 18,
+  "n_cust": 3,
+  "staff_run": 15,
+  "s_len": 554,
+  "c_len": 31,
+  "c_ratio": 0.143
+ },
+ {
+  "clue": 164894,
+  "key": "2de3e8d4916176cdb465e7ecf4d4b8a7",
+  "cust": "加减法",
+  "staff": "李聪",
+  "date": "2026-10-30",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 55,
+  "n_staff": 39,
+  "n_cust": 16,
+  "staff_run": 8,
+  "s_len": 1537,
+  "c_len": 62,
+  "c_ratio": 0.291
+ },
+ {
+  "clue": 164848,
+  "key": "4a39867c56d45a001e59cc31a0c53b7b",
+  "cust": "Re.阿明",
+  "staff": "莫炼芳",
+  "date": "2026-10-30",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 25,
+  "n_staff": 15,
+  "n_cust": 10,
+  "staff_run": 4,
+  "s_len": 439,
+  "c_len": 108,
+  "c_ratio": 0.4
+ },
+ {
+  "clue": 164841,
+  "key": "ae50e08bb18b39e2326437efc6ae5e9a",
+  "cust": "注意憋气",
+  "staff": "李龙海",
+  "date": "2026-10-30",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 34,
+  "n_staff": 25,
+  "n_cust": 9,
+  "staff_run": 6,
+  "s_len": 733,
+  "c_len": 89,
+  "c_ratio": 0.265
+ },
+ {
+  "clue": 164637,
+  "key": "4933a077f22df362792be52c6207fbf2",
+  "cust": "Deoir",
+  "staff": "李龙海",
+  "date": "2026-10-29",
+  "level": "B",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 33,
+  "n_staff": 32,
+  "n_cust": 1,
+  "staff_run": 18,
+  "s_len": 1722,
+  "c_len": 19,
+  "c_ratio": 0.03
+ },
+ {
+  "clue": 164467,
+  "key": "d75ace5a0a25066237d4450f8abb4091",
+  "cust": "Jackie",
+  "staff": "李聪",
+  "date": "2026-10-29",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 8,
+  "n_staff": 7,
+  "n_cust": 1,
+  "staff_run": 5,
+  "s_len": 394,
+  "c_len": 10,
+  "c_ratio": 0.125
+ },
+ {
+  "clue": 164534,
+  "key": "59565ab4b4ae707cc002719865a0a7a6",
+  "cust": "N先森",
+  "staff": "汤子瑞",
+  "date": "2026-10-29",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 15,
+  "n_staff": 9,
+  "n_cust": 6,
+  "staff_run": 3,
+  "s_len": 134,
+  "c_len": 19,
+  "c_ratio": 0.4
+ },
+ {
+  "clue": 164522,
+  "key": "2b57462559b17732be0e564e4b605794",
+  "cust": "Xuanniiy",
+  "staff": "彭自扬",
+  "date": "2026-10-29",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 16,
+  "n_staff": 10,
+  "n_cust": 6,
+  "staff_run": 5,
+  "s_len": 161,
+  "c_len": 21,
+  "c_ratio": 0.375
+ },
+ {
+  "clue": 164510,
+  "key": "3192a73576399fcfb56e61e25e782043",
+  "cust": "电话大海我",
+  "staff": "袁葳",
+  "date": "2026-10-29",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 52,
+  "n_staff": 37,
+  "n_cust": 15,
+  "staff_run": 10,
+  "s_len": 952,
+  "c_len": 199,
+  "c_ratio": 0.288
+ },
+ {
+  "clue": 164342,
+  "key": "698b929bded6fe4c57f7658e4b6cca93",
+  "cust": "ꩵꦿ前ᩚ程似ᩚ锦ᩚꦿꦙ",
+  "staff": "袁葳",
+  "date": "2026-10-28",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 27,
+  "n_staff": 21,
+  "n_cust": 6,
+  "staff_run": 12,
+  "s_len": 380,
+  "c_len": 63,
+  "c_ratio": 0.222
+ },
+ {
+  "clue": 164404,
+  "key": "ecbd2ca4fa120245a6db6cfd7226e083",
+  "cust": "神秘野人",
+  "staff": "陈天明",
+  "date": "2026-10-28",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 41,
+  "n_staff": 23,
+  "n_cust": 18,
+  "staff_run": 6,
+  "s_len": 659,
+  "c_len": 201,
+  "c_ratio": 0.439
+ },
+ {
+  "clue": 164279,
+  "key": "42c9a29dd548e6b60811fc5388406a76",
+  "cust": "恒荣",
+  "staff": "何小威",
+  "date": "2026-10-28",
+  "level": "B",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 50,
+  "n_staff": 35,
+  "n_cust": 15,
+  "staff_run": 13,
+  "s_len": 947,
+  "c_len": 145,
+  "c_ratio": 0.3
+ },
+ {
+  "clue": 164264,
+  "key": "5fdc10ac8e083fafe58d87f397115b33",
+  "cust": "ꉂ ･ ･ ིྀฅ",
+  "staff": "刘振文",
+  "date": "2026-10-28",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 70,
+  "n_staff": 62,
+  "n_cust": 8,
+  "staff_run": 50,
+  "s_len": 1688,
+  "c_len": 79,
+  "c_ratio": 0.114
+ },
+ {
+  "clue": 135683,
+  "key": "aab4889ca979dec4ffae98fd61428a9c",
+  "cust": "Angel",
+  "staff": "刘振文",
+  "date": "2026-05-14",
+  "level": "A",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 8,
+  "n_staff": 7,
+  "n_cust": 1,
+  "staff_run": 5,
+  "s_len": 116,
+  "c_len": 4,
+  "c_ratio": 0.125
+ },
+ {
+  "clue": 164160,
+  "key": "031664d385aded8d0d32e9d7eed10034",
+  "cust": "@恨海",
+  "staff": "李龙海",
+  "date": "2026-10-28",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 47,
+  "n_staff": 40,
+  "n_cust": 7,
+  "staff_run": 12,
+  "s_len": 1822,
+  "c_len": 91,
+  "c_ratio": 0.149
+ },
+ {
+  "clue": 164098,
+  "key": "37b703afe8fdeec08f525f473efcb87c",
+  "cust": ".",
+  "staff": "刘振文",
+  "date": "2026-10-27",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 68,
+  "n_staff": 51,
+  "n_cust": 17,
+  "staff_run": 9,
+  "s_len": 1118,
+  "c_len": 118,
+  "c_ratio": 0.25
+ },
+ {
+  "clue": 163443,
+  "key": "56cae19b98960e632c9f9757f2d5e4a3",
+  "cust": "梵恩瑜伽 纹绣馆",
+  "staff": "刘振文",
+  "date": "2026-10-24",
+  "level": "C",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 39,
+  "n_staff": 31,
+  "n_cust": 8,
+  "staff_run": 9,
+  "s_len": 563,
+  "c_len": 34,
+  "c_ratio": 0.205
+ },
+ {
+  "clue": 163868,
+  "key": "52db8f54be953209655549480897cc10",
+  "cust": "谢伟杰",
+  "staff": "袁葳",
+  "date": "2026-10-26",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 8,
+  "n_staff": 7,
+  "n_cust": 1,
+  "staff_run": 4,
+  "s_len": 275,
+  "c_len": 3,
+  "c_ratio": 0.125
+ },
+ {
+  "clue": 163861,
+  "key": "957122625210e61a739fcda712eea1dd",
+  "cust": "Value youth",
+  "staff": "刘诗慧",
+  "date": "2026-10-26",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 52,
+  "n_staff": 37,
+  "n_cust": 15,
+  "staff_run": 7,
+  "s_len": 417,
+  "c_len": 93,
+  "c_ratio": 0.288
+ },
+ {
+  "clue": 163875,
+  "key": "cc4d213af01494eabf8b6ab2f4fb96e4",
+  "cust": "水脂大王",
+  "staff": "颜璜瑞",
+  "date": "2026-10-26",
+  "level": "B",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 17,
+  "n_staff": 10,
+  "n_cust": 7,
+  "staff_run": 4,
+  "s_len": 245,
+  "c_len": 42,
+  "c_ratio": 0.412
+ },
+ {
+  "clue": 163750,
+  "key": "60c27cf9e9c9960c24bacefe1fa4445f",
+  "cust": "HarutoYuki.",
+  "staff": "范江伟",
+  "date": "2026-10-26",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 39,
+  "n_staff": 22,
+  "n_cust": 17,
+  "staff_run": 7,
+  "s_len": 537,
+  "c_len": 65,
+  "c_ratio": 0.436
+ },
+ {
+  "clue": 163722,
+  "key": "ed1c8011d51cbf82811a97e9e723da05",
+  "cust": "猪猪侠💖你🐮🐴💃🕺😁",
+  "staff": "席睿",
+  "date": "2026-10-26",
+  "level": "C",
+  "hit": [
+   "职业状态"
+  ],
+  "n": 66,
+  "n_staff": 47,
+  "n_cust": 19,
+  "staff_run": 7,
+  "s_len": 917,
+  "c_len": 128,
+  "c_ratio": 0.288
+ },
+ {
+  "clue": 163327,
+  "key": "251c75c4a5e3c8a17ac6d1e78b12819d",
+  "cust": "Z",
+  "staff": "张梓龙",
+  "date": "2026-10-23",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 177,
+  "n_staff": 114,
+  "n_cust": 63,
+  "staff_run": 8,
+  "s_len": 3134,
+  "c_len": 543,
+  "c_ratio": 0.356
+ },
+ {
+  "clue": 162535,
+  "key": "47cd58b1344018b4d32cc0adc050f421",
+  "cust": "A-东辉-源头鳄鱼肉活体批发",
+  "staff": "邓成伟",
+  "date": "2026-10-19",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 35,
+  "n_staff": 24,
+  "n_cust": 11,
+  "staff_run": 7,
+  "s_len": 725,
+  "c_len": 62,
+  "c_ratio": 0.314
+ },
+ {
+  "clue": 145555,
+  "key": "4fdb647a80dc69361f95d6d69feea17b",
+  "cust": "黄政",
+  "staff": "李龙海",
+  "date": "2026-10-12",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 275,
+  "n_staff": 167,
+  "n_cust": 108,
+  "staff_run": 13,
+  "s_len": 3320,
+  "c_len": 1385,
+  "c_ratio": 0.393
+ },
+ {
+  "clue": 162868,
+  "key": "082dcc015f1be6f1adba2abb7c839749",
+  "cust": ".",
+  "staff": "刘振文",
+  "date": "2026-10-21",
+  "level": "A",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 199,
+  "n_staff": 140,
+  "n_cust": 59,
+  "staff_run": 19,
+  "s_len": 4132,
+  "c_len": 794,
+  "c_ratio": 0.296
+ },
+ {
+  "clue": 162863,
+  "key": "cec119480f523cf634f47a16e6b53bca",
+  "cust": "🌸",
+  "staff": "许富祥",
+  "date": "2026-10-21",
+  "level": "B",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 27,
+  "n_staff": 22,
+  "n_cust": 5,
+  "staff_run": 8,
+  "s_len": 346,
+  "c_len": 50,
+  "c_ratio": 0.185
+ },
+ {
+  "clue": 162130,
+  "key": "62bd1fc28cf4341d677bdd8abba28ffb",
+  "cust": "伊人醉山花",
+  "staff": "李聪",
+  "date": "2026-10-16",
+  "level": "C",
+  "hit": [
+   "想做教练"
+  ],
+  "n": 80,
+  "n_staff": 53,
+  "n_cust": 27,
+  "staff_run": 12,
+  "s_len": 1609,
+  "c_len": 179,
+  "c_ratio": 0.338
+ },
+ {
+  "clue": 162075,
+  "key": "a26fabc73d550cb71b6d67040407728f",
+  "cust": "孙锡斌",
+  "staff": "刘诗慧",
+  "date": "2026-10-16",
+  "level": "A",
+  "hit": [
+   "训练经历"
+  ],
+  "n": 62,
+  "n_staff": 50,
+  "n_cust": 12,
+  "staff_run": 27,
+  "s_len": 1094,
+  "c_len": 66,
+  "c_ratio": 0.194
+ },
+ {
+  "clue": 161486,
+  "key": "fa7ccdbd3fc8f31499bfdc4f48ded191",
+  "cust": "婷婷",
+  "staff": "刘振文",
+  "date": "2026-10-14",
+  "level": "B",
+  "hit": [
+   "接受线下"
+  ],
+  "n": 66,
+  "n_staff": 51,
+  "n_cust": 15,
+  "staff_run": 15,
+  "s_len": 1101,
+  "c_len": 92,
+  "c_ratio": 0.227
+ }
+]

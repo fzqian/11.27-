@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分享稿 · 定级探需 · 讲给老师听</title>
+<style>
+:root{
+  --bg:#F5F2EC; --paper:#FFFFFF; --ink:#16202C; --ink2:#5A6472; --ink3:#8C949F;
+  --navy:#1F3A5F; --navy2:#2C527F;
+  --red:#A33F31; --redbg:#FAF0ED;
+  --green:#17695F; --greenbg:#ECF4F1;
+  --amber:#8A6A1F; --amberbg:#FBF4E4;
+  --line:#E6E1D6; --line2:#EFEBE2;
+  --shadow:0 1px 2px rgba(22,32,44,.04),0 14px 34px -18px rgba(22,32,44,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+}
+::selection{background:#C9D8E8}
+.wrap{max-width:920px;margin:0 auto;padding:0 26px 90px}
+
+/* ---------- 头部 ---------- */
+.hero{padding:64px 0 34px;border-bottom:1px solid var(--line)}
+.hero .kick{font-size:12px;letter-spacing:.26em;color:var(--ink3);font-weight:700;margin-bottom:16px}
+.hero h1{font-size:40px;line-height:1.32;margin:0 0 14px;letter-spacing:-.01em;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--navy);background:linear-gradient(180deg,transparent 64%,#D8E3EF 64%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero .sub{font-size:17px;color:var(--ink2);margin:0 0 26px;max-width:700px}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.fact{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:13px;color:var(--ink2)}
+.fact b{color:var(--ink);font-weight:700}
+
+/* ---------- 目录 ---------- */
+.toc{margin:30px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 24px;box-shadow:var(--shadow)}
+.toc h4{margin:0 0 12px;font-size:12px;letter-spacing:.2em;color:var(--ink3);font-weight:700}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;counter-reset:toc}
+.toc li{font-size:14px;color:var(--ink2);counter-increment:toc;position:relative;padding-left:26px}
+.toc li::before{content:counter(toc,decimal-leading-zero);position:absolute;left:0;top:1px;font-size:11.5px;font-weight:800;color:#B9AE97;letter-spacing:.04em}
+.toc a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--line)}
+.toc a:hover{color:var(--navy);border-color:var(--navy)}
+.toc .t{color:var(--ink3);font-size:12px;margin-left:6px}
+
+/* ---------- 场景 ---------- */
+.scene{padding:52px 0 8px;border-bottom:1px solid var(--line2)}
+.scene:last-of-type{border-bottom:0}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+.sh .no{font-size:13px;font-weight:800;color:#fff;background:var(--navy);border-radius:6px;padding:2px 9px;letter-spacing:.06em}
+.sh h2{font-size:25px;margin:0;font-weight:800;letter-spacing:-.005em}
+.sh .min{margin-left:auto;font-size:12.5px;color:var(--ink3);border:1px solid var(--line);border-radius:20px;padding:2px 11px;white-space:nowrap}
+.goal{font-size:14px;color:var(--ink2);margin:0 0 22px;padding-left:2px}
+.goal b{color:var(--navy)}
+
+/* 投屏卡 */
+.screen{
+  background:linear-gradient(150deg,#1F3A5F,#2C527F);color:#fff;border-radius:14px;
+  padding:26px 30px;margin:0 0 26px;box-shadow:0 12px 30px -18px rgba(31,58,95,.9);
+  position:relative;overflow:hidden;
+}
+.screen::after{content:"屏幕";position:absolute;right:14px;top:10px;font-size:10.5px;letter-spacing:.2em;color:rgba(255,255,255,.34);font-weight:700}
+.screen p{margin:0;font-size:23px;line-height:1.62;font-weight:700;letter-spacing:.005em}
+.screen p+p{margin-top:8px;font-size:17px;font-weight:400;color:rgba(255,255,255,.78)}
+.screen b{color:#FFD98A}
+
+/* 口播 */
+.say{font-size:16.5px;line-height:2.05;color:#22303F}
+.say p{margin:0 0 17px}
+.say b{font-weight:700;color:#0B1420}
+.say .key{background:var(--amberbg);box-shadow:none;padding:0 3px;border-radius:3px}
+.beat{display:block;color:var(--ink3);font-size:13px;margin:-4px 0 14px;letter-spacing:.06em}
+.beat::before{content:"（";}
+.beat::after{content:"）"}
+
+/* 原话对照 */
+.quote{margin:0 0 22px;border-left:3px solid #DCD5C6;background:#FBFAF6;border-radius:0 10px 10px 0;padding:16px 20px 16px 18px}
+.quote .q{font-size:15.5px;margin:0 0 7px;color:var(--ink)}
+.quote .q .who{display:inline-block;min-width:34px;font-size:12px;font-weight:700;border-radius:4px;padding:1px 7px;margin-right:8px;vertical-align:2px}
+.quote .c .who{background:var(--redbg);color:var(--red)}
+.quote .s .who{background:#EEF1F5;color:var(--ink2)}
+.quote .fix{border-left:0;padding-left:0}
+.quote .fix .who{background:var(--greenbg);color:var(--green)}
+.quote .why{font-size:13.5px;color:var(--ink2);margin:8px 0 0}
+
+/* 数字 */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 24px}
+.num{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.num b{display:block;font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.num span{display:block;font-size:13px;color:var(--ink2);margin-top:6px;line-height:1.6}
+.num.hot b{color:var(--red)}
+
+/* 记住一句 */
+.take{margin:8px 0 0;background:var(--greenbg);border:1px solid #D3E6DF;border-radius:12px;padding:15px 20px}
+.take .k{font-size:11.5px;letter-spacing:.2em;color:var(--green);font-weight:800;display:block;margin-bottom:5px}
+.take p{margin:0;font-size:17px;font-weight:700;color:#12463F;line-height:1.7}
+.take.warn{background:var(--redbg);border-color:#EFD6CF}
+.take.warn .k{color:var(--red)}
+.take.warn p{color:#7A2A1F}
+
+/* 列表 */
+.list{margin:0 0 22px;padding:0;list-style:none}
+.list li{padding:9px 0 9px 26px;border-bottom:1px dashed var(--line2);position:relative;font-size:15.5px;line-height:1.85}
+.list li:last-child{border-bottom:0}
+.list li::before{content:"";position:absolute;left:6px;top:19px;width:6px;height:6px;border-radius:2px;background:var(--navy);opacity:.55}
+.list b{color:var(--navy)}
+
+/* 对照表 */
+.tbl{width:100%;border-collapse:collapse;margin:4px 0 24px;font-size:14.5px;background:var(--paper);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.tbl th{background:#EEF1F5;color:var(--ink2);font-size:12.5px;letter-spacing:.06em;text-align:left;padding:10px 14px;font-weight:700;border-bottom:1px solid var(--line)}
+.tbl td{padding:12px 14px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.75}
+.tbl tr:last-child td{border-bottom:0}
+.tbl .bad{color:var(--red)}
+.tbl .good{color:var(--green);font-weight:600}
+.tbl td:first-child,.tbl th:first-child{font-weight:700;color:var(--ink);white-space:nowrap;width:64px}
+.tbl th:first-child{color:var(--ink2);font-weight:700}
+.tbl td i{display:block;font-style:normal;font-size:13px;color:var(--ink3);margin-top:4px}
+.tbl td.good i{color:#4C8579}
+.tbl td.bad i{color:#B07C72}
+
+/* 随身卡 */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 28px;box-shadow:var(--shadow);margin-top:16px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card .hint{font-size:13px;color:var(--ink3);margin:0 0 18px}
+.card .row{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:11px 0;border-top:1px dashed var(--line2);align-items:start}
+.card .row:first-of-type{border-top:0}
+.card .row .t{font-size:12.5px;font-weight:800;color:var(--navy);letter-spacing:.04em;padding-top:2px}
+.card .row .d{font-size:15px;line-height:1.8}
+.card .row .d b{color:var(--ink)}
+
+/* 数据注 */
+.src{margin-top:34px;font-size:12.5px;color:var(--ink3);line-height:1.85;border-top:1px solid var(--line);padding-top:16px}
+.src b{color:var(--ink2)}
+.pgbreak{display:none}
+
+@media (max-width:760px){
+  .hero h1{font-size:29px}
+  .hero{padding-top:42px}
+  .nums{grid-template-columns:1fr}
+  .toc ol{grid-template-columns:1fr}
+  .screen p{font-size:19px}
+  .say{font-size:16px}
+  .sh h2{font-size:21px}
+  .sh .min{margin-left:0}
+  .tbl{font-size:13.5px}
+  .tbl{font-size:13px}
+  .tbl th,.tbl td{padding:9px 10px}
+  .tbl td:first-child{width:46px}
+}
+
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  .wrap{max-width:none;padding:0}
+  .toc{display:none}
+  .screen{box-shadow:none;background:#1F3A5F !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .scene{page-break-inside:avoid;padding-top:24px}
+  .pgbreak{display:block;page-break-after:always;height:0}
+  .take,.num,.tbl,.card{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kick">周一培训 · 定级探需</div>
+  <h1>不是让你们<em>按要点谈单</em><br>是让你们少丢一单</h1>
+  <p class="sub">三个要点，从老师的角度重讲一遍：不是要求，是这三个动作能帮你省掉什么、拿到什么。</p>
+  <div class="facts">
+    <div class="fact">对象 <b>招生老师（5 组 · 22 人）</b></div>
+    <div class="fact">时长 <b>约 30 分钟</b></div>
+    <div class="fact">用法 <b>可直接照念，加粗处放重音</b></div>
+    <div class="fact">配图 <b>定级探需（可用于案例分享）</b></div>
+  </div>
+
+  <div class="toc">
+    <h4>目录</h4>
+    <ol>
+      <li><a href="#s0">开场：我不是来查作业的</a><span class="t">4′</span></li>
+      <li><a href="#s1">先看一笔我们自己的账</a><span class="t">5′</span></li>
+      <li><a href="#s2">① 四问：问全了，你才知道卖什么</a><span class="t">6′</span></li>
+      <li><a href="#s3">② 门槛：接住那句，就不用降价</a><span class="t">8′</span></li>
+      <li><a href="#s4">③ 定级：这是你自己的排班表</a><span class="t">4′</span></li>
+      <li><a href="#s5">三个要点其实是一件事</a><span class="t">2′</span></li>
+      <li><a href="#s6">收尾：这周只做一件事</a><span class="t">2′</span></li>
+      <li><a href="#s7">随身卡（可单独打印）</a><span class="t">—</span></li>
+    </ol>
+  </div>
+</header>
+
+<!-- ============ 0 ============ -->
+<section class="scene" id="s0">
+  <div class="sh"><span class="no">00</span><h2>开场：我不是来查作业的</h2><span class="min">4 分钟</span></div>
+  <p class="goal">目的：<b>先把「这是来管我们」的防备卸掉</b>，让大家愿意往下听。</p>
+
+  <div class="screen">
+    <p>今天不讲「你应该怎么做」</p>
+    <p>讲「你这么做，能多拿什么」</p>
+  </div>
+
+  <div class="say">
+    <p>先说清楚我今天来干什么。</p>
+    <p><b>我不是来检查作业的。</b>这段时间我们把大家的聊天记录翻了一遍，一条一条看。看完之后我最想说的，不是「你们这没做到」，是「这里本来可以成一单」。</p>
+    <p>上次讲接通建联，我举过两个例子。</p>
+    <p>打招呼——不是为了礼貌。是因为一个陌生客户，你第一句叫对了他的名字，他会觉得「这个人在跟我说话」，不是群发。他觉得被当个人看，才愿意往下聊两句。</p>
+    <p>自我介绍——不是为了走流程。是因为他得先信你这个人。你干了七年、带过训、手上有什么证，他不是在听你炫耀，他是在判断「这个人能不能解决我的问题」。<b>信了，后面讲课程他才听得进去；不信，你讲什么他都当广告。</b></p>
+    <p>这两件事，都不写在合同里。但都决定他愿不愿意跟你聊下去。</p>
+    <p>今天这三条，是一模一样的东西。</p>
+    <p><b>它们不是三道关卡，是三扇门。</b>客户站在门口，你推一下，他就进来一点；你不推，他就在那儿站着，然后走掉。</p>
+    <p class="beat">停一下</p>
+    <p>所以今天我不讲考核，不讲标准。我只讲一件事：<b class="key">这三个动作，能帮你少费多少劲、多拿几单。</b></p>
+  </div>
+
+  <div class="take">
+    <span class="k">这一节要落下的</span>
+    <p>我不是来给你们加流程的，是来帮你们把已经快成的那几单捞回来。</p>
+  </div>
+</section>
+
+<div class="pgbreak"></div>
+
+<!-- ============ 1 ============ -->
+<section class="scene" id="s1">
+  <div class="sh"><span class="no">01</span><h2>先看一笔我们自己的账</h2><span class="min">5 分钟</span></div>
+  <p class="goal">目的：<b>把「为什么要改」从我的要求，变成你们自己的损失</b>。</p>
+
+  <div class="screen">
+    <p>110 组进来，7 组出去</p>
+    <p>掉得最狠的地方，不在接通，在报价</p>
+  </div>
+
+  <div class="say">
+    <p>先看一笔账。</p>
+    <p>我们一个月大概 110 组咨询进来。接通 36，加上微信 36，聊到需求 35，聊到方案 28，走到报价 11，最后成 7。</p>
+    <p>大家看这条线——<b>前面几乎不掉。</b>接通不掉，加微信不掉，聊需求也不怎么掉。掉得最狠的，是从方案到报价这一段。<b>一半多的人，是听完价格之后走的。</b></p>
+    <p>我不想简单说这是「价格贵」。我更愿意说：<b>我们大多数时候，是在客户还没准备好掏钱的时候，就把价格说出去了。</b></p>
+  </div>
+
+  <div class="nums">
+    <div class="num"><b>48</b><span>已经成交的会话<br>（不是失败的，是成了的）</span></div>
+    <div class="num"><b>123</b><span>客户主动把门槛递过来的次数</span></div>
+    <div class="num hot"><b>7</b><span>我们接住、并往下问了一句的次数</span></div>
+  </div>
+
+  <div class="say">
+    <p>再看一个数。我们把 48 个<b>已经成交</b>的会话翻了一遍，5376 条客户消息。</p>
+    <p>客户主动把门槛递过来的次数——说贵、说要跟家里商量、说时间不行、说再想想——<b>123 次</b>。</p>
+    <p>我们接住、并且往下问了一句的，<b>7 次</b>。</p>
+    <p class="beat">停两秒，让他们自己算</p>
+    <p>不到百分之六。</p>
+    <p>注意，<b>这 48 个是成了的。</b>成了的客户，递了 123 次，我们接住 7 次。那没成的呢？</p>
+    <p>我不是想说大家不会谈。我想说的是——<b>我们太急着解释了。</b>客户说一句「有点贵」，我们下一句就是「我们包含什么、有什么、送什么」。这句话没错，但它是防守。防守十次，不如问一句。</p>
+  </div>
+
+  <div class="take warn">
+    <span class="k">这一节要落下的</span>
+    <p>不是客户不说，是他说了，我们忙着解释，没接。</p>
+  </div>
+</section>
+
+<div class="pgbreak"></div>
+
+<!-- ============ 2 ============ -->
+<section class="scene" id="s2">
+  <div class="sh"><span class="no">02</span><h2>① 四问：问全了，你才知道卖什么</h2><span class="min">6 分钟</span></div>
+  <p class="goal">目的：<b>把「填表」翻译成「报价的底气」</b>。</p>
+
+  <div class="screen">
+    <p>四个抽屉，空一个<br>客户一问，你就得现编</p>
+  </div>
+
+  <div class="say">
+    <p>第一件事，四问。</p>
+    <p>我知道很多老师心里想：这不就是填表吗，问这些有什么用。</p>
+    <p>它不是表。<b>这四项，是你报价时的四个抽屉。</b>抽屉里装着东西，客户问什么你伸手就拿出来；抽屉是空的，你就得现编。现编的话，客户听得出来。</p>
+    <p>我们一个一个说，这四项对你到底有什么用。</p>
+  </div>
+
+  <ul class="list">
+    <li><b>他想不想做教练</b>——决定你敢不敢讲就业。他要是不想干这行，你讲一堆包推荐、包就业，他心里想的是「我又不干这个」，你说得越多，他越觉得你在推销。</li>
+    <li><b>他练过没有</b>——决定你从哪儿讲起。零基础的，你讲进阶他听不懂；练过三年的，你还讲零基础，他觉得你不了解他。同样一套课，讲法不一样，专业感差很远。</li>
+    <li><b>他现在在上学还是在工作</b>——决定你报哪个班型。全日制还是周末，报错了，后面就是请假、延期、退费。这一项问错，前面全白做。</li>
+    <li><b>他能不能来线下</b>——最容易被跳过，也最要命。他来不了，你前面讲得再好，这单也落不了地。而且这一项，客户往往自己会说，只是我们没当回事。</li>
+  </ul>
+
+  <div class="say">
+    <p>我举个真的。169769 这个客户，28 条消息。他其实答了三项：大二在读、练过、毕业能来。</p>
+    <p>老师只把「在读」当成了一条信息，定成了 C。</p>
+    <p><b>这个客户在系统里排到了最后面。</b>等他被跟到的时候，可能已经在别家报了名、交了钱。你翻记录才看到：他什么都说了。</p>
+    <p class="beat">放慢，这里是全场最容易被记住的细节</p>
+    <p>再说细一点。<b>客户说「想增肌」。</b></p>
+    <p>你问「想练成什么样」，这是身材目标——问得没错，但它进不了定级。</p>
+    <p>你问「以后想不想做教练」，这是职业目标——这一句才进定级。</p>
+    <p><b>差一个字，这个客户在系统里差两级，在你手上差一单。</b></p>
+  </div>
+
+  <div class="take">
+    <span class="k">这一节要落下的</span>
+    <p>四问不是问给系统的，是问给你自己的——问全了，报价才不用猜。</p>
+  </div>
+</section>
+
+<div class="pgbreak"></div>
+
+<!-- ============ 3 ============ -->
+<section class="scene" id="s3">
+  <div class="sh"><span class="no">03</span><h2>② 门槛：接住那句，就不用降价</h2><span class="min">8 分钟</span></div>
+  <p class="goal">目的：全场核心。<b>让大家相信「门槛不用问，客户会自己递」，而接住比解释划算</b>。</p>
+
+  <div class="screen">
+    <p>动机决定他愿不愿意付<br>门槛决定他能不能付</p>
+    <p>门槛从来不用问，客户会自己递上来</p>
+  </div>
+
+  <div class="say">
+    <p>第二件事，动机和门槛。这是今天我最想讲的一段。</p>
+    <p>一句话：<b>动机决定他愿不愿意付，门槛决定他能不能付。</b></p>
+    <p>动机你得问，因为他不说。门槛你不用问，<b>因为他一定会说。</b></p>
+    <p>他会用各种方式说。「有点贵」「我跟我妈商量一下」「我最近走不开」「我再想想」。</p>
+    <p>这些话，很多老师听到就当成了句号。其实它是逗号。</p>
+    <p class="beat">停一下，下面两句是原话，慢慢念</p>
+    <p>我给大家看两句真的。</p>
+  </div>
+
+  <div class="quote">
+    <p class="q c"><span class="who">客户</span>我妈最多顾虑一下健身教练是青春饭。</p>
+    <p class="q s"><span class="who">老师</span>哈哈，青春饭倒是不存在的，除非是混日子，没有真本事的那种。</p>
+    <p class="q fix"><span class="who">换一句</span>你妈是担心干几年就没人要了？她自己做什么工作的？</p>
+    <p class="why">没接住：客户递的是「我妈」的顾虑，老师回的是道理。</p>
+  </div>
+
+  <div class="say">
+    <p>这句话有错吗？没错。<b>但它把天聊死了。</b></p>
+    <p>客户说的不是他自己的顾虑，是他妈的。你跟他讲道理，讲得再对，他妈也听不见。</p>
+    <p>如果当时多问一句：「你妈是担心干几年就没人要了？她自己做什么工作的？」</p>
+    <p>这一句问出去，<b>「我妈」就进到对话里了。</b>后面你说什么，他都能带回去转述。这一单的阻力，就从「客户不信」变成了「客户帮你说服他妈」。</p>
+    <p>你们想想，这两种局面，哪个好谈？</p>
+  </div>
+
+  <div class="quote">
+    <p class="q c"><span class="who">客户</span>这么贵的吗？我记得我之前去白云区看过，没有这么贵。</p>
+    <p class="q s"><span class="who">老师</span>咱们白云区没有校区的呀，你看的是哪家机构呢？</p>
+    <p class="q fix"><span class="who">换一句</span>那家给你报多少？含不含证书和住宿？</p>
+    <p class="why">也没接住：客户问「贵不贵」，老师答的是「你去过哪」。</p>
+  </div>
+
+  <div class="say">
+    <p>第二句，客户说：「这么贵的吗？我记得我之前去白云区看过，没有这么贵。」</p>
+    <p>老师回：「咱们白云区没有校区的呀，你看的是哪家机构呢？」</p>
+    <p>这句也没错，是在纠错。<b>错纠对了，方向纠跑了</b>——客户关心的是贵不贵，你关心的是他去过哪儿。他一听你不接他的话，就不说了。</p>
+    <p>如果问一句：「那家给你报多少？含不含证书和住宿？」——比价一拆，贵不贵才有答案。</p>
+    <p><b>很多「贵」，是拿别人的裸课价，跟我们的全包价比。</b>你不问，这个账永远算不清；一算清，贵不贵他自己就有数了。</p>
+    <p class="beat">停一下，转到「这对你有什么好处」</p>
+    <p>那接住这一句，对你到底有什么好处？我说三条，都是很实在的。</p>
+  </div>
+
+  <ul class="list">
+    <li><b>第一，你不用一上来就放价。</b>放价是最贵的成交方式——你放过一次，他下次还敢要，而且他会觉得你这个价本来就有水分。</li>
+    <li><b>第二，你知道该找谁。</b>「我妈」「我对象」「我自己攒的」——这三种答案，谈法完全不一样。找错人，你说一百句也白说。</li>
+    <li><b>第三，你知道什么时候跟。</b>「下个月发工资」「放寒假」「年后辞职」——这些都是具体日子，不是感觉。有了日子，你的跟进就有由头，不用天天问「考虑得怎么样了」。</li>
+  </ul>
+
+  <div class="say">
+    <p>最后给大家一个动作，30 秒能学会。</p>
+    <p><b>客户说贵，你先别解释，问一句：「你是跟什么比觉得贵？」</b></p>
+    <p>三种答案，三种谈法：</p>
+    <p>跟别的机构比——那就拆包含项；跟自己预算比——那就谈分期、谈时间；跟值不值比——那就讲就业、讲他能拿到什么。</p>
+    <p><b>你要的不是把价格讲赢，是知道他卡在哪一格。</b></p>
+  </div>
+
+  <div class="take">
+    <span class="k">这一节要落下的</span>
+    <p>门槛是他递过来的话头，不是他拒绝你的信号。接一句，比你解释十句划算。</p>
+  </div>
+</section>
+
+<div class="pgbreak"></div>
+
+<!-- ============ 4 ============ -->
+<section class="scene" id="s4">
+  <div class="sh"><span class="no">04</span><h2>③ 定级：这是你自己的排班表</h2><span class="min">4 分钟</span></div>
+  <p class="goal">目的：<b>把 CRM 从「给主管填的」变成「给自己排时间的」</b>。</p>
+
+  <div class="screen">
+    <p>定级不是评价客户<br>是排你自己的时间</p>
+  </div>
+
+  <div class="say">
+    <p>第三件事，定级。</p>
+    <p>我知道很多人把定级当成填给主管看的。真不是。<b>CRM 是你明天的待办列表。</b></p>
+    <p>你一天能跟几个人？十个？二十个？你总得有个顺序。</p>
+    <p><b>填低了会怎样？</b>一个 A 级的客户，被你放在 C 里。你按顺序跟，跟到他的时候，他已经在别家交完钱了。你翻记录一看——他什么都说了，是你没当回事。</p>
+    <p><b>填高了会怎样？</b>你把三天时间花在一个根本来不了的人身上。那三天，本来可以跟三个能成的。</p>
+    <p>所以定级不是在评价客户，<b>是在排你自己的时间。</b></p>
+    <p class="beat">停一下，下面这条最实用</p>
+    <p>给你一条最简单的判断：<b>别看态度，看说了几项。</b></p>
+    <p>有的客户特别热情，「老师你说得太对了」「我就是想学」，但四项一项没答。这是 C。</p>
+    <p>有的客户冷冷的，「嗯」「行」「可以」，但四项全答了。这是 A。</p>
+    <p><b>热情不等于意向。说出来的才算。</b></p>
+    <p>164120 这个客户，531 条消息，原话里三项都成立，系统只认了两项，老师填了 C。这不是客户的问题，是记录的问题。记录少了，你在系统里就看不见他。</p>
+  </div>
+
+  <div class="take">
+    <span class="k">这一节要落下的</span>
+    <p>定级定准了，你每天只需要盯三五个真 A，而不是三十个「看起来都行」。</p>
+  </div>
+</section>
+
+<div class="pgbreak"></div>
+
+<!-- ============ 5 ============ -->
+<section class="scene" id="s5">
+  <div class="sh"><span class="no">05</span><h2>三个要点其实是一件事</h2><span class="min">2 分钟</span></div>
+  <p class="goal">目的：<b>收成一个六字口诀，方便大家带走</b>。</p>
+
+  <div class="screen">
+    <p>问全 → 问透 → 排对</p>
+    <p>手里有牌、知道卡在哪、知道先打谁</p>
+  </div>
+
+  <div class="say">
+    <p>三件事，其实是一件事。</p>
+    <p><b>四问，是让你手里有牌。</b>你知道他什么情况，你才知道能卖什么、能讲什么。</p>
+    <p><b>动机和门槛，是让你知道对方卡在哪。</b>知道卡在哪，你才知道往哪儿使劲。</p>
+    <p><b>定级，是让你知道先打谁。</b>时间有限，你得先给最可能成的人。</p>
+    <p>问全、问透、排对。就这六个字。</p>
+    <p>还有一句我想说在前头：<b>这三条不限制你怎么谈。</b>它只在你不知道下一句说什么的时候，给你一个下一步。</p>
+  </div>
+
+  <table class="tbl">
+    <tr><th>要点</th><th>习惯这么讲 · 老师听到的是</th><th>换成这么讲 · 老师听到的是</th></tr>
+    <tr>
+      <td>四问</td>
+      <td class="bad">必须问满四项<i>→ 又来加流程</i></td>
+      <td class="good">问全了，报价才不用猜<i>→ 我能少返工</i></td>
+    </tr>
+    <tr>
+      <td>门槛</td>
+      <td class="bad">要会挖需求<i>→ 我不会那套话术</i></td>
+      <td class="good">他说贵的那一秒，别急着解释<i>→ 我少降一次价</i></td>
+    </tr>
+    <tr>
+      <td>定级</td>
+      <td class="bad">别乱填等级<i>→ 填错要挨说</i></td>
+      <td class="good">这是你明天的跟单顺序<i>→ 我知道先打谁</i></td>
+    </tr>
+  </table>
+</section>
+
+<div class="pgbreak"></div>
+
+<!-- ============ 6 ============ -->
+<section class="scene" id="s6">
+  <div class="sh"><span class="no">06</span><h2>收尾：这周只做一件事</h2><span class="min">2 分钟</span></div>
+  <p class="goal">目的：<b>给一个立刻能做、当天见效的小动作</b>，别让人听完就散。</p>
+
+  <div class="screen">
+    <p>不是给你加活的<br>是给你减活的</p>
+  </div>
+
+  <div class="say">
+    <p>最后说一句。</p>
+    <p>这些要点，<b>不是给你加活的，是给你减活的。</b></p>
+    <p>以前你跟客户，靠感觉。感觉这个东西，顺的时候很准，累的时候就不准了。一天跟到第十个人，你连他刚才说了什么都要往上翻。这三个动作，是你在累的时候还能用的一套办法。</p>
+    <p class="beat">停一下</p>
+    <p>这周我不要求大家全做到。就一件事：</p>
+    <p><b>把你手上 C 级的客户翻一遍，看有没有答到两项以上的。有，就重新定。</b></p>
+    <p>你会发现，你的 A 级客户，比你想象的多。</p>
+    <p>我们要的不是一份合格的记录。</p>
+    <p><b>是那一单。</b></p>
+  </div>
+
+  <div class="take">
+    <span class="k">结束语（可原话讲）</span>
+    <p>这些不是用来要求大家的，是用来帮大家的。下周我们不看谁填得漂亮，就看谁多成了一单。</p>
+  </div>
+</section>
+
+<!-- ============ 7 ============ -->
+<section class="scene" id="s7">
+  <div class="sh"><span class="no">07</span><h2>随身卡</h2><span class="min">单独打印一页</span></div>
+  <p class="goal">贴在工位上那一张。<b>不讲，只发</b>。</p>
+
+  <div class="card">
+    <h3>谈单前看一眼，谈单后对一遍</h3>
+    <p class="hint">不需要背术语，记住「问什么、接哪句、排给谁」就行。</p>
+
+    <div class="row"><div class="t">四问</div><div class="d">
+      <b>做教练吗 · 练过吗 · 在上学还是在工作 · 能来线下吗</b><br>
+      四项问够两项才算跑起来。问不全，报价就是猜。
+    </div></div>
+
+    <div class="row"><div class="t">接门槛</div><div class="d">
+      客户说<b>贵</b> → 先问「你跟什么比觉得贵？」<br>
+      客户说<b>要商量</b> → 问「跟谁商量？他主要担心什么？」<br>
+      客户说<b>没时间</b> → 问「大概什么时候能腾出来？」<br>
+      客户说<b>再想想</b> → 问「是哪里还没底？」
+    </div></div>
+
+    <div class="row"><div class="t">定级</div><div class="d">
+      <b>别看态度，看说了几项。</b>一项 C，两项 B，三项以上 A。<br>
+      热情但什么都没说的，是 C；冷淡但四项都答的，是 A。
+    </div></div>
+
+    <div class="row"><div class="t">一句话</div><div class="d">
+      动机决定他愿不愿意付，门槛决定他能不能付。<b>门槛不用问，他会自己递；你要做的是接住。</b>
+    </div></div>
+  </div>
+
+  <p class="src">
+    <b>数据出处</b>：48 个已成交会话（`成交 优秀案例聊天记录` + `邓老师成交聊天记录`），共 5376 条客户消息；
+    「门槛」按阻力型表达计（贵 / 差钱 / 要商量 / 再想想 / 没时间 / 值不值），共 123 次；
+    「接住」指客户说完后 1–2 句内老师提出追问（问跟谁比、问预算、问拍板人、问时间点），共 7 次。
+    定级两条案例来自 `定级探需（可用于案例分享）.html` 的 P24（169769）/ P25（164120），原话逐字取自鲁班接口。
+    漏斗 36/36/35/28/11/7 为团队 11 月口径。<br>
+    <b>口径说明</b>：这里统计的是「已成交」会话，用来说明「连成了的客户，门槛也大多没被接住」，不代表未成交会话的比例。
+  </p>
+</section>
+
+</div>
+</body>
+</html>

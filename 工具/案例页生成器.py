@@ -389,21 +389,24 @@ def case_html(case, cfg, idx):
                  '<button type="button" class="lcb" data-lcsel="chat%d">全选</button>' % (idx, idx))
 
     hint = (case.get("shot") or {}).get("hint", "")
+    # 标题默认「原文 · 整段聊天记录」；只截了探需那一段的卡片可以在配置里改（shot.title），
+    # 免得标题写「整段」、下面却只有几十条，老师以为被掐了。
+    sbt = (case.get("shot") or {}).get("title") or "原文 · 整段聊天记录"
     html = ('<article id="%s" class="%s">\n\n<figure class="mcase-shot cclive" id="live%d">\n'
             '<input type="checkbox" id="sw%d" class="swchk">\n'
-            '<div class="shotbar"><span class="sbt">原文 · 整段聊天记录</span><span class="sbd">%s</span>\n'
+            '<div class="shotbar"><span class="sbt">%s</span><span class="sbd">%s</span>\n'
             '<div class="cl-tools">%s'
             '<label class="swtoggle" for="sw%d"><span class="t1">展开全部 ↓</span><span class="t2">收起 ↑</span></label>\n'
             '</div></div>\n%s\n</figure>\n</article>'
-            % (art_id, art_cls, idx, idx, esc(hint), tools, idx, panes))
+            % (art_id, art_cls, idx, idx, esc(sbt), esc(hint), tools, idx, panes))
     bg = case.get("badge")
     if bg:
         tone = {"ok": "#0E9F6E", "read": "#2563EB", "no": "#8B93A1"}.get(bg.get("tone"), "#0E9F6E")
         tag = ('<span class="sbb" style="display:inline-block;padding:2px 8px;border-radius:999px;'
                'background:%s;color:#fff;font-size:11px;font-weight:700;margin-right:8px;'
                'line-height:18px;vertical-align:1px">%s</span>' % (tone, esc(bg.get("text", ""))))
-        html = html.replace('<span class="sbt">原文 · 整段聊天记录</span>',
-                            tag + '<span class="sbt">原文 · 整段聊天记录</span>', 1)
+        html = html.replace('<span class="sbt">%s</span>' % esc(sbt),
+                            tag + '<span class="sbt">%s</span>' % esc(sbt), 1)
     return html
 
 

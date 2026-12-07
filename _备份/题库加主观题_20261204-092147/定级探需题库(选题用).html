@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>定级探需 · 培训题库（42 题，选题用）</title>
+<style>
+  :root{
+    --ink:#0F172A; --ink2:#334155; --mut:#64748B; --line:#E2E8F0; --bg:#F6F8FB;
+    --g:#0E9F6E; --g-l:#E7F6F0; --b:#2563EB; --b-l:#EAF0FE;
+    --i:#4F46E5; --i-l:#EEEDFD; --a:#B45309; --a-l:#FDF3E3; --k:#475569; --k-l:#EEF2F7;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* 头部 */
+  header{background:linear-gradient(160deg,#0F172A 0%,#1E293B 60%,#243044 100%);color:#fff;
+    padding:38px 0 30px;border-radius:0 0 26px 26px}
+  header .kick{font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#7DD3B0;text-transform:uppercase}
+  header h1{margin:10px 0 8px;font-size:30px;line-height:1.3;letter-spacing:-.01em}
+  header p{margin:0;color:#C7D2DE;font-size:14.5px;max-width:760px}
+  .hstat{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .hstat div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+    border-radius:10px;padding:7px 12px;font-size:13px;color:#E2E8F0}
+  .hstat b{color:#7DD3B0;font-size:15px;margin-right:4px}
+
+  /* 三条标准切口 */
+  .cuts{margin:26px 0 8px}
+  .cut{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:14px;
+    position:relative;overflow:hidden}
+  .cut:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--g)}
+  .cut.c2:before{background:var(--i)} .cut.c3:before{background:var(--a)}
+  .cut h3{margin:0 0 4px;font-size:17px;display:flex;align-items:center;gap:9px}
+  .cut h3 i{font-style:normal;font:700 12px/1 ui-monospace,monospace;background:var(--ink);color:#fff;
+    border-radius:6px;padding:5px 7px}
+  .cut .one{margin:8px 0 12px;font-size:15.5px;color:var(--ink);background:var(--g-l);
+    border-radius:10px;padding:11px 14px;line-height:1.65}
+  .cut.c2 .one{background:var(--i-l)} .cut.c3 .one{background:var(--a-l)}
+  .cut .one b{color:#065F46} .cut.c2 .one b{color:#3730A3} .cut.c3 .one b{color:#92400E}
+  .cut ul{margin:0;padding-left:0;list-style:none}
+  .cut li{position:relative;padding-left:20px;margin:7px 0;font-size:14.5px;color:var(--ink2);line-height:1.7}
+  .cut li:before{content:"";position:absolute;left:4px;top:10px;width:6px;height:6px;border-radius:2px;
+    background:var(--g)}
+  .cut.c2 li:before{background:var(--i)} .cut.c3 li:before{background:var(--a)}
+  .cut li em{font-style:normal;font-weight:600;color:var(--ink);background:#FFF7CC;
+    border-radius:3px;padding:0 3px}
+  .dt{display:inline-block;font:600 11.5px/1 ui-monospace,monospace;color:var(--mut);
+    background:var(--k-l);border-radius:5px;padding:3px 6px;margin-right:6px;vertical-align:1px}
+
+  /* 分组标题 */
+  h2.sec{font-size:20px;margin:34px 0 6px;display:flex;align-items:baseline;gap:10px}
+  h2.sec span{font:600 12px/1 ui-monospace,monospace;color:var(--mut);letter-spacing:.06em}
+  .sechint{margin:0 0 16px;color:var(--mut);font-size:13.5px}
+
+  /* 题目卡 */
+  .q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px 14px;margin-bottom:12px;
+    border-left:4px solid transparent;transition:border-color .15s,box-shadow .15s}
+  .q:hover{box-shadow:0 2px 10px rgba(15,23,42,.05)}
+  .q.on{border-left-color:var(--g);background:#FCFEFD}
+  .qh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .no{font:700 12.5px/1 ui-monospace,Menlo,monospace;background:var(--ink);color:#fff;
+    border-radius:6px;padding:5px 7px;letter-spacing:.03em}
+  .chip{font:600 11.5px/1 -apple-system,"PingFang SC",sans-serif;border-radius:20px;padding:4px 9px}
+  .t1{color:#065F46;background:var(--g-l)} .t2{color:#3730A3;background:var(--i-l)}
+  .t3{color:#92400E;background:var(--a-l)} .t4{color:#334155;background:var(--k-l)}
+  .lv{font:600 11px/1 ui-monospace,monospace;color:var(--mut);border:1px solid var(--line);
+    border-radius:5px;padding:3px 5px}
+  .lv.h{color:#9A3412;border-color:#FED7AA;background:#FFF7ED}
+  .pick{margin-left:auto;display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none;
+    font-size:12.5px;color:var(--mut)}
+  .pick input{width:16px;height:16px;accent-color:#0E9F6E;cursor:pointer}
+  .q.on .pick{color:var(--g);font-weight:600}
+  .stem{margin:10px 0 8px;font-size:15.5px;line-height:1.72;color:var(--ink)}
+  .stem q{quotes:"「" "」"}
+  .opts{margin:0;padding:0;list-style:none;display:grid;gap:5px}
+  .opts li{font-size:14.5px;color:var(--ink2);padding:6px 10px;border-radius:8px;background:#FAFBFD;
+    border:1px solid #EFF3F8}
+  .opts li b{color:var(--ink);font-family:ui-monospace,monospace;margin-right:7px;font-size:13px}
+  details{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+  summary{cursor:pointer;font-size:13px;color:var(--mut);list-style:none;outline:none}
+  summary::-webkit-details-marker{display:none}
+  summary:before{content:"▸ ";color:var(--g);font-weight:700}
+  details[open] summary:before{content:"▾ "}
+  .ans{margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--ink2);
+    background:#F8FBF9;border-radius:9px;padding:11px 13px}
+  .ans b{color:#065F46}
+  .ans .key{display:inline-block;font:700 12px/1 ui-monospace,monospace;background:var(--g);
+    color:#fff;border-radius:5px;padding:4px 7px;margin-right:8px}
+  .ans .warn{display:block;margin-top:7px;color:#92400E;background:#FFFBEB;border-radius:7px;
+    padding:7px 10px;font-size:13.8px}
+  .ans .sam{margin-top:8px;padding:9px 12px;background:#fff;border:1px solid var(--line);border-radius:8px;
+    font-size:14px;color:var(--ink);line-height:1.7}
+
+  /* 浮动计数 */
+  .bar{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9;
+    background:var(--ink);color:#fff;border-radius:999px;padding:9px 10px 9px 16px;
+    display:flex;align-items:center;gap:10px;box-shadow:0 8px 24px rgba(15,23,42,.28);
+    font-size:13.5px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+  .bar.show{opacity:1;pointer-events:auto}
+  .bar b{color:#7DD3B0;font-size:15px}
+  .bar button{border:0;cursor:pointer;font:600 12.5px/1 -apple-system,"PingFang SC",sans-serif;
+    padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff}
+  .bar button:hover{background:rgba(255,255,255,.24)}
+  .bar .go{background:#0E9F6E;color:#fff}
+
+  footer{margin:34px 0 90px;color:var(--mut);font-size:13px;line-height:1.8}
+  footer b{color:var(--ink2)}
+  @media (max-width:640px){
+    .wrap{padding:0 14px}
+    header{padding:28px 0 22px;border-radius:0 0 18px 18px}
+    header h1{font-size:23px}
+    .cut{padding:16px 16px 14px}
+    .q{padding:14px 14px 12px}
+    .stem{font-size:15px}
+    .opts li{font-size:14px}
+    .bar{bottom:12px;left:14px;right:14px;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kick">Stage 2 · 定级探需 · 培训题库</div>
+    <h1>42 道题，按编号挑</h1>
+    <p>单选 16、多选 8、判断 10、主观 8。每题独立，答案默认折叠；勾右上角就是选中，底部会列出编号，直接复制发我。题干全部取自页面上的真实对话，不编造。</p>
+    <div class="hstat">
+      <div><b>①</b>4 问</div>
+      <div><b>②</b>动机与顾虑</div>
+      <div><b>③</b>系统定级与对话一致</div>
+      <div><b>42</b>题</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ 三条标准的切口 ============ -->
+  <section class="cuts">
+    <h2 class="sec">先把三条标准拆成可数的事 <span>WHY · WHAT COUNTS</span></h2>
+    <p class="sechint">三条都在判「销售做了什么」，不判「客户条件好不好」。所以每条都必须能落到一个能指着说的动作上，否则就会变成印象分。</p>
+
+    <article class="cut">
+      <h3><i>①</i>4 问 · 判「这个人现在能不能来学」</h3>
+      <div class="one">四问不是问卷，是四个必要条件。它唯一可数的地方是<b>「客户嘴里出现过几项」</b>——不是老师问了几次，也不是客户答得多热情。</div>
+      <ul>
+        <li><span class="dt">数据</span>1311 条未达标会话里，训练经历覆盖 69.0%、职业状态 61.4%、想做教练 67.0%、<em>接受线下只有 34.6%</em>。前三项客户自己会说，第四项必须老师问出口，三分之二漏在这里。</li>
+        <li><span class="dt">切口 1</span><em>第 4 问是分水岭</em>。它是唯一一个客户不会主动交代、并且答出来常常带着真实门槛（得等毕业 / 得辞职 / 家里）。漏了它，前面三项全对也判不到 A。</li>
+        <li><span class="dt">切口 2</span><em>客户先说的也算一项</em>。老师最容易犯的错是「我自己问出来的才算」。169769 就是：客户说了「手臂围度起不来」「得等毕业才去」，老师只数了自己问的「在读大二」，判了 C。</li>
+        <li><span class="dt">切口 3</span><em>可数的问句要落到数字或时间</em>。「练了多久」「现在多少」「哪天能到」算问到；「还有别的问题吗」不算。王先生每句只有几个字（「无业游民」「不读了」），四项照样全拿到。</li>
+      </ul>
+    </article>
+
+    <article class="cut c2">
+      <h3><i>②</i>动机与顾虑 · 判「他愿不愿意付、能不能付」</h3>
+      <div class="one"><b>动机决定他愿不愿意付，顾虑决定他能不能付。</b>顾虑里最实在的是钱、时间、家里人同不同意——这些从来不需要老师去「问」，客户会主动递上来。老师真正要做的，是<b>接住那句话，并往下确认它</b>。</div>
+      <ul>
+        <li><span class="dt">分清</span>顾虑分两层：一层是他<b>「怕什么」</b>（行业没前景、青春饭、学不会），一层是他<b>「卡在哪」</b>（钱够不够、家里人同不同意、时间行不行）——后面这层，我们平时直接叫<b>门槛</b>。下面题目里说「门槛句」，指的都是这一层，不是另一个要点。</li>
+        <li><span class="dt">数据</span>48 个成交会话、5376 条客户消息里，客户主动把顾虑递到老师手上 <em>123 次</em>；老师下一句在追问的只有 <em>7 次</em>（5.7%）。剩下 116 次，老师在做三件事：安慰（「这个想法挺好的」）、转话题（介绍产品）、直接报价。</li>
+        <li><span class="dt">切口 1</span><em>信号句之后，老师下一句在干什么</em>。「我考虑一下」「跟家里商量」「有点贵」「先不定，我安排下时间」——这四句出现后，下一句是追问还是转产品，一眼可判。</li>
+        <li><span class="dt">切口 2</span><em>顾虑有没有落到数字和日期</em>。「贵」→ 手上能拿出多少、差哪一截、每月还多少；「时间不合适」→ 哪天能到、哪个班次赶得上年前毕业。</li>
+        <li><span class="dt">切口 3</span><em>付款人和决策人在不在场</em>。「我姐给我交钱，她怕我被骗」——钱不是他出、决定也不是他做，老师却全程只在说服他本人。</li>
+        <li><span class="dt">别混</span>「我想转行」是动机；「我姐不放心」「存款只够交学费」「得等毕业」是门槛。动机可以夸，门槛只能确认。</li>
+      </ul>
+    </article>
+
+    <article class="cut c3">
+      <h3><i>③</i>系统定级与对话一致 · 判「这个数有没有如实写进系统」</h3>
+      <div class="one">定级不是印象分，是计数：<b>一项 C、两项 B、三项及以上 A</b>。可数的只有一件事——<b>客户嘴里那几项，有没有一项不差地写进 CRM</b>。</div>
+      <ul>
+        <li><span class="dt">数据</span>本批 55 条做了定级核对，<em>24 条跟对话对不上</em>（43.6%）。其中 CRM 填低 <em>19 条</em>（C→B 14、B→A 4、C→A 1），填高只有 5 条。老师的问题不是虚高，是<em>习惯性低估</em>。</li>
+        <li><span class="dt">切口 1</span><em>数的是客户的话，不是老师的问句</em>。169769：客户嘴里三项，老师只数一项，判 C。</li>
+        <li><span class="dt">切口 2</span><em>系统也会错，要拿原话复核</em>。164120：系统只认 2 项（B），其中「接受线下」认的还是 11-11 一句玩笑；真正该算的训练经历、想做教练反倒没认。按客户原话是 A。CRM 又填 C——三个数字，三种算法。</li>
+        <li><span class="dt">切口 3</span><em>判低之后动作也跟着降级</em>。A 级线索按 C 级跟，7 天就凉了。这一条贵在它把前两条的结果固定下来。</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ 单选 ============ -->
+  <h2 class="sec">一、单选 16 题 <span>SINGLE CHOICE</span></h2>
+  <p class="sechint">每题只有一个最合适的答案。Q01–Q07 考 ①，Q08–Q15 考 ②③，Q16 考三条的关系。</p>
+
+  <article class="q" data-no="Q01" data-tag="①4问" data-lv="易">
+    <div class="qh"><b class="no">Q01</b><span class="chip t1">① 4 问</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">页面上的「4 问」指的是哪四项？</p>
+      <ul class="opts">
+        <li><b>A</b>身高体重、训练年限、预算、能来线下的时间</li>
+        <li><b>B</b>想做教练、训练经历、待业离职或在读、能不能接受线下学习</li>
+        <li><b>C</b>训练目标、饮食、作息、伤病史</li>
+        <li><b>D</b>为什么想学、最怕什么、钱够不够、时间够不够</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p><b>D 是第②条</b>（动机与顾虑）的内容，不是 4 问。两条标准最容易在这里混：4 问问的是「现状」，动机与顾虑问的是「为什么」和「卡在哪」。</p>
+          <span class="warn">A 里的「预算」和「能来线下的时间」也不是 4 问；4 问的第四项只问「能不能接受线下学习」，不问你哪天来——哪天来属于门槛，是第②条。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q02" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q02</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">刘先生那一段，老师只问了一句「有训练基础不」，客户回了四句：「四年」「最胖 250 斤减到 180」「净身高 178」「三项最好成绩都过 100 公斤」。按四问算，这一问答到了几项？</p>
+      <ul class="opts">
+        <li><b>A</b>4 项，四个信息就是四项</li>
+        <li><b>B</b>3 项，年龄、体重、成绩各算一项</li>
+        <li><b>C</b>1 项，全在「训练经历」里</li>
+        <li><b>D</b>0 项，客户没说「我想练成什么样」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">C</span>
+          <p>四项是按「维度」算的，不是按「句数」算的。这四句全在训练经历里——练了四年、减了 70 斤、有具体围度和成绩。<b>它的价值不是凑项数，是能算出「他还差多少、还要练多久」。</b></p>
+          <span class="warn">反过来也成立：客户说十句「我真的很想学」，一项也不算。计数的单位是「客户交代了几个维度」，不是「说了多少」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q03" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q03</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">王先生那一段，客户每句只有几个字：「考证吧其实我也没想好」「断断续续的吧有几年了」「178 80」「不读了」「无业游民」。老师最后四项全拿到了。关键动作是什么？</p>
+      <ul class="opts">
+        <li><b>A</b>客户答得短就跳过，先讲课程，回头再补</li>
+        <li><b>B</b>一句接一句问，短答也接，问句落到具体数字和地点</li>
+        <li><b>C</b>让客户照模板填「身高/体重/上学或工作/训练基础」</li>
+        <li><b>D</b>把同一个问题反复问，直到客户答长一点</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>客户话少，不等于问不出来。老师顺着「考证」问到目的、顺着「断断续续」问到练了多久、顺着「178 80」问到身高体重、顺着「不读了」问到现状，最后落到「长沙吧」——校区也出来了。</p>
+          <span class="warn">C 是客户自己填表，四项被压成一行，看不出哪项没问，<b>不算老师问出来</b>。这也是为什么有的会话看起来「信息齐全」，判级还是 C。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q04" data-tag="①4问" data-lv="难">
+    <div class="qh"><b class="no">Q04</b><span class="chip t1">① 4 问</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">1311 条未达标会话里，四项的覆盖率分别是：训练经历 69.0%、职业状态 61.4%、想做教练 67.0%、接受线下 34.6%。这个分布说明什么？</p>
+      <ul class="opts">
+        <li><b>A</b>客户普遍不想来线下，所以问不出来</li>
+        <li><b>B</b>前三项客户会自己交代，第四项必须老师问出口，漏得最多</li>
+        <li><b>C</b>训练经历最不重要，所以覆盖率高</li>
+        <li><b>D</b>四项覆盖率应该一样，差这么多是统计误差</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>四项里只有「能不能接受线下」是<b>必须由老师主动发起</b>的——客户不会一上来就说「我能来线下」。所以它成了分水岭：覆盖 34.6%，意味着三分之二的会话在这一项上是空白，而空白直接卡住定级。</p>
+          <span class="warn">这一项还有个副作用：它答出来常常带着真实门槛（「得等毕业」「得先辞职」「家里不同意」），正好是第②条要接的东西。漏了它，两条标准一起丢。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q05" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q05</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户在聊到训练周期时说：「那我得等毕业才可以去呢」。按四问，这句最该记在哪一项？</p>
+      <ul class="opts">
+        <li><b>A</b>没答，算缺项</li>
+        <li><b>B</b>接受线下——愿意来，只是时间在后</li>
+        <li><b>C</b>职业状态——说明他还是学生</li>
+        <li><b>D</b>训练经历——说明他一直在练</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>这句话是「愿意来 + 时间不在现在」，不是拒绝。它同时顺带交代了在读（职业状态），所以老师真正该做的是接着问「毕业是哪一年」，把时间落到月份。</p>
+          <span class="warn">最容易出的错：把「等毕业」听成「来不了」，第四项直接判没答——这正是 169769 判 C 的一部分原因。愿意但时间在后，和不愿意，是两件事。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q06" data-tag="①4问" data-lv="易">
+    <div class="qh"><b class="no">Q06</b><span class="chip t1">① 4 问</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户说「我先了解一下」「随便看看」。这一项算不算答到了？</p>
+      <ul class="opts">
+        <li><b>A</b>算，说明他有兴趣</li>
+        <li><b>B</b>不算，没有具体的事</li>
+        <li><b>C</b>算「想做教练」</li>
+        <li><b>D</b>算「训练经历」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>页面上的口径是「客户说出具体的事，不是『想了解一下』」。四个维度都要有具体内容：练了多久、现在做什么、为什么想学、能不能来。</p>
+          <span class="warn">「想了解一下」是开场，不是答案。它的正确用法是当成追问的入口——「想了解哪一块？是想自己练，还是想干这一行？」</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q07" data-tag="①4问" data-lv="难">
+    <div class="qh"><b class="no">Q07</b><span class="chip t1">① 4 问</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">169769 这条（28 条，20 分钟），客户全程说了「想增肌」「手臂围度一直起不来」「充血才 34 35 左右」「在读大二」「那我得等毕业才可以去呢」，CRM 填了 C。老师错在哪？</p>
+      <ul class="opts">
+        <li><b>A</b>客户答得太少，确实不够两项</li>
+        <li><b>B</b>只把「自己主动问出来的」算成一项，客户递上来的没数</li>
+        <li><b>C</b>系统没给提示，老师不知道规则</li>
+        <li><b>D</b>客户隐瞒了真实情况</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>客户嘴里已经有三项：训练经历（在练、有围度数据）、职业状态（大二在读）、接受线下（等毕业才能来，愿意但时间在后）。老师只数了自己问出来的「在读大二」→ 一项 → C。</p>
+          <span class="warn">更贵的一步在后面：客户说「想增肌」，老师直接跳到「那你是想练到 40 以上」——问的是身材目标，不是职业目的，「想做教练」这一项从头到尾没碰。这一项不补，永远判不到 A，也认不出这是不是教练苗子。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q08" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q08</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">曾先生那一段，客户说「我考虑一下」。老师上一句刚问过「离职是计划近期还是年后呀」，接着就转去讲「做教练以后的收入」。这一转的问题在哪？</p>
+      <ul class="opts">
+        <li><b>A</b>不该讲收入，收入是敏感话题</li>
+        <li><b>B</b>门槛还悬着（钱、家里、工作没辞），老师已经转到产品</li>
+        <li><b>C</b>应该直接报价，让客户自己判断</li>
+        <li><b>D</b>应该让客户回去慢慢考虑</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>「我考虑一下」不是答案，是门槛正在冒头。老师上一句「计划近期还是年后」其实问得很好，<b>只差半句</b>——「你主要考虑哪一块」。补上这半句，这单才有下文。</p>
+          <span class="warn">讲收入不是错，错在时机：客户还没说清顾虑，老师先替他回答了「你担心的是赚不到钱」。这就是替客户补话。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q09" data-tag="②动机与顾虑" data-lv="易">
+    <div class="qh"><b class="no">Q09</b><span class="chip t2">② 动机与顾虑</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户说「额有点贵」。下面哪一句最该接？</p>
+      <ul class="opts">
+        <li><b>A</b>「我们支持分期，一个月也就几千」</li>
+        <li><b>B</b>「其实你分成一个月来算，这个价格也不贵」</li>
+        <li><b>C</b>「你现在手上能拿出多少？差的是哪一截，走分期还是家里补？」</li>
+        <li><b>D</b>「一分钱一分货，我们是系统学理论和实操」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">C</span>
+          <p>「贵」是一个感受，不是数字。C 把它变成三个可算的数：手上有多少、差多少、怎么补。</p>
+          <span class="warn">B 就是阿鑫那单的原话——客户说完「额有点贵」，老师回「分成一个月来算也不贵」，会话停在这里，36 条，没成交。A、D 同理：都在解释，没有确认。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q10" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q10</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户问「学费还能再减免一些吗」。老师没讲优惠，先问「你现在是不是存款不够来体德学习的」「是不是存款不够，所以才纠结的」。这两句为什么有效？</p>
+      <ul class="opts">
+        <li><b>A</b>因为直接点破了客户的窘境</li>
+        <li><b>B</b>因为把老师的猜测挑明、让客户确认，门槛才落到具体数字上</li>
+        <li><b>C</b>因为给了客户一个台阶</li>
+        <li><b>D</b>因为提到了「存款」这个词</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>客户当场答「是的」，后面三句全是底牌：没找到好工作、投资了一些项目失败、存款只够交学费。门槛露出来之后，老师给的就不是折扣，是路径。</p>
+          <span class="warn">注意老师问的是「是不是」，不是「你存款多少」——先确认判断，再谈数字。直接问余额会让客户防御。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q11" data-tag="②动机与顾虑" data-lv="难">
+    <div class="qh"><b class="no">Q11</b><span class="chip t2">② 动机与顾虑</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">48 个成交会话、5376 条客户消息里，客户主动把顾虑递到老师手上 <b>123 次</b>；老师下一句在追问的只有 <b>7 次</b>。这组数字最准确的解读是？</p>
+      <ul class="opts">
+        <li><b>A</b>客户很少提门槛，素材稀缺</li>
+        <li><b>B</b>老师不会提问，问句太少</li>
+        <li><b>C</b>门槛不缺，缺的是「接住」——客户递上来的那句没被当成信号</li>
+        <li><b>D</b>成交跟门槛没关系，所以老师不用管</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">C</span>
+          <p>123 次说明客户很愿意说；7 次说明老师听到了，但没接。剩下 116 次老师在做三件事：安慰、转话题、直接报价。</p>
+          <span class="warn">这组数字也解释了为什么这个要点难教：<b>它不缺案例，缺的是「老师以为自己在问」</b>。所以培训要比对「客户那句」和「老师下一句」，而不是统计老师问了几个问题。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q12" data-tag="②动机与顾虑" data-lv="易">
+    <div class="qh"><b class="no">Q12</b><span class="chip t2">② 动机与顾虑</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">下面哪一句是「门槛」，不是「动机」？</p>
+      <ul class="opts">
+        <li><b>A</b>「我想转行做教练」</li>
+        <li><b>B</b>「我姐给我交钱，她怕我被骗」</li>
+        <li><b>C</b>「我练了三年了」</li>
+        <li><b>D</b>「我今年 24」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>钱不是他出、决定也不是他做，两个关键人都不在场——这是典型门槛。A 是动机，C 是训练经历，D 是背景信息。</p>
+          <span class="warn">这类门槛最容易漏，因为客户本人聊得很热。老师越聊越顺，越不会想到「说话的人不付钱」。七顿那单就是这样：姐出钱、姐怕被骗，老师全程在说服客户本人，最后客户回「商量了一下，还是算了」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q13" data-tag="③定级核对" data-lv="易">
+    <div class="qh"><b class="no">Q13</b><span class="chip t3">③ 定级核对</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">按页面写的规则，四项里中 <b>2 项</b>，对应哪个级别？</p>
+      <ul class="opts">
+        <li><b>A</b>C 级</li>
+        <li><b>B</b>B 级</li>
+        <li><b>C</b>A 级</li>
+        <li><b>D</b>D 级</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>一项 C、两项 B、三项及以上 A。这个规则是硬的，不掺印象。</p>
+          <span class="warn">这条规则反过来用也很重要：<b>判到 B 就说明有一项是空的，必须知道空的是哪一项</b>。不知道空哪项，下一通电话还是补不上。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q14" data-tag="③定级核对" data-lv="难">
+    <div class="qh"><b class="no">Q14</b><span class="chip t3">③ 定级核对</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">164120 这条，同一个客户出现三个数字：CRM 填 <b>C</b>、系统按证据算出 <b>B</b>、按客户原话应该是 <b>A</b>。这组数字说明什么？</p>
+      <ul class="opts">
+        <li><b>A</b>客户答得不够，三个算法都只能给低</li>
+        <li><b>B</b>三套算法各算各的，问题不在客户，在「数」的人</li>
+        <li><b>C</b>系统最准，应以 B 为准</li>
+        <li><b>D</b>应以 CRM 为准，那才是老师填的</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>客户原话里三项都在：训练经历（「确实是一年多吧」）、职业状态（「我是大一新生」「幼教」）、想做教练（「教练应该是个副业吧」「我现在也在招人」）。系统只认了两项，其中「接受线下」认的还是 11-11 一句玩笑（「那我肯定要来学啊」紧跟「来跟你贴贴」），真正该算的 ①③ 反倒没认。</p>
+          <span class="warn">这一条的价值在于：<b>「系统判的」也不能当标准答案</b>。要拿客户原话复核，而复核的成本只是一句一句指着看。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q15" data-tag="③定级核对" data-lv="中">
+    <div class="qh"><b class="no">Q15</b><span class="chip t3">③ 定级核对</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">本批 55 条做了定级核对，24 条跟对话对不上。其中 CRM 填低 19 条（C→B 14、B→A 4、C→A 1），填高 5 条。这个比例说明老师的习惯是？</p>
+      <ul class="opts">
+        <li><b>A</b>普遍高估客户，把 B 写成 A</li>
+        <li><b>B</b>普遍低估客户，把 A 写成 C</li>
+        <li><b>C</b>随机出错，没有方向</li>
+        <li><b>D</b>只有个别老师会错</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>19 比 5，方向很明确：<b>把够格的写成不够格</b>。原因也一致——只数自己问出来的那一两项，客户递上来的没数。</p>
+          <span class="warn">这个偏差的代价比填高更大：填高会被后面的流程筛掉，填低是直接放弃。A 级线索按 C 级跟，7 天就凉了。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q16" data-tag="综合" data-lv="难">
+    <div class="qh"><b class="no">Q16</b><span class="chip t4">综合</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">三条标准之间的关系，最准确的说法是？</p>
+      <ul class="opts">
+        <li><b>A</b>三条合成一个总分，分数够了就合格</li>
+        <li><b>B</b>① 数「有没有问」 ② 判「问出来的是不是真的」 ③ 查「这个数有没有如实写进系统」，三条独立算</li>
+        <li><b>C</b>① 最重要，②③ 只是补充</li>
+        <li><b>D</b>③ 是系统自动判的，跟老师无关</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">B</span>
+          <p>页面明确写「三条独立算，不合并成一个分数」。它们是一条链：① 拿到现状 → ② 确认这些现状背后的动机和顾虑 → ③ 把结果如实写进系统。</p>
+          <span class="warn">为什么不能合分：合分之后可以拿一条的高分补另一条的低分，比如「四项问得很全」就把「门槛一句没接」盖过去——这恰好是现在最大的问题。<b>三条都是判销售的动作，不是判客户资质。</b></span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <!-- ============ 多选 ============ -->
+  <h2 class="sec">二、多选 8 题 <span>MULTIPLE CHOICE</span></h2>
+  <p class="sechint">每题 2 个及以上正确。这类题用来测「边界」——分得清什么是问到了、什么是接住了。</p>
+
+  <article class="q" data-no="Q17" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q17</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">下面哪些信息，客户常常在开场几句里自己就说出来了，不需要老师专门问？</p>
+      <ul class="opts">
+        <li><b>A</b>训练经历（「断断续续练了几年」）</li>
+        <li><b>B</b>职业状态（「我在做电商」「大二」）</li>
+        <li><b>C</b>能不能接受线下学习</li>
+        <li><b>D</b>想做教练（「想转行」「想干这一行」）</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B D</span>
+          <p>这三项覆盖率都在 60% 以上，多数是客户开场顺手交代的。C 只有 34.6%，因为它必须老师发起。</p>
+          <span class="warn">A/B/D 常被漏记——客户自己说的，老师没当回事，最后只数自己问出来的那项。这就是「普遍低估」的起点。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q18" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q18</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">哪些做法算「这一问真的问到了」？</p>
+      <ul class="opts">
+        <li><b>A</b>追问落到数字：「现在多少」「练了多久」「哪天能到」</li>
+        <li><b>B</b>客户答得短也接着问下一句，不跳过</li>
+        <li><b>C</b>客户主动说的，记下来算一项</li>
+        <li><b>D</b>发一段课程介绍让客户自己看</li>
+        <li><b>E</b>让客户照模板填「身高/体重/上学或工作/训练基础」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B C</span>
+          <p>D 是转产品，不是问；E 是客户自填——四项被压成一行，看不出哪项没问，也不算老师问出来。</p>
+          <span class="warn">C 是最反直觉的一条：这一项要考核的是「客户嘴里有没有」，不是「谁先开口」。不认这条，客户越主动、老师越吃亏。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q19" data-tag="②动机与顾虑" data-lv="易">
+    <div class="qh"><b class="no">Q19</b><span class="chip t2">② 动机与顾虑</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">下面哪些句子是「门槛正在冒头」的信号？</p>
+      <ul class="opts">
+        <li><b>A</b>「我考虑一下」</li>
+        <li><b>B</b>「我跟家里人商量一下」</li>
+        <li><b>C</b>「额有点贵」</li>
+        <li><b>D</b>「先不定，我安排一下时间」</li>
+        <li><b>E</b>「你们在哪个校区」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B C D</span>
+          <p>四句分别对应：决策没做、决策人不在场、钱、时间。E 是信息询问，是兴趣信号，不是门槛。</p>
+          <span class="warn">这四句的共同点是<b>都像「结束语」，其实是「入口」</b>。培训时可以让老师把这四句抄下来，听到就停住，先问一句「主要卡在哪」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q20" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q20</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户递上门槛之后，哪些是「接住」的动作？</p>
+      <ul class="opts">
+        <li><b>A</b>问「你主要考虑哪一块」</li>
+        <li><b>B</b>把顾虑落到数字：「手上能拿出多少，差的是哪一截」</li>
+        <li><b>C</b>把决策人拉进来：「你姐主要担心哪块？我拉个群，合同和往届就业记录直接发她」</li>
+        <li><b>D</b>「这个想法挺好的，你先考虑考虑」</li>
+        <li><b>E</b>把时间落到日期：「10.28 是最近能在年前毕业的，赶不上就延期到 11.11」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B C E</span>
+          <p>四个动作对应四种门槛：不确定（A）、钱（B）、人（C）、时间（E）。D 是安慰，门槛一点没动。</p>
+          <span class="warn">E 是很多人忽略的一条：客户说「时间不好安排」，不是要你安慰「没关系慢慢来」，是让你把日历摊开，给他两个能选的日子。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q21" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q21</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">哪些属于「安慰式回应」——听起来没错，但门槛一点没动？</p>
+      <ul class="opts">
+        <li><b>A</b>「有这个顾虑很正常」</li>
+        <li><b>B</b>「你可以参考这几个学生三个月的身材变化」（附视频）</li>
+        <li><b>C</b>「其实你分成一个月来算也不贵」</li>
+        <li><b>D</b>「是不是存款不够，所以才纠结的」</li>
+        <li><b>E</b>「嗯嗯，确实这个想法还是挺好的」</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B C E</span>
+          <p>这四句都在回答客户「没问出口的那个问题」，但都没有确认。B 尤其典型：客户说「我很瘦，三个月怕不够」，老师发别人增重的视频——视频回答的是「别人可以」，回答不了「我可不可以」。</p>
+          <span class="warn">这类回应最难自查，因为客户会回「好的」「谢谢」，看起来聊得挺顺。<b>判断标准不是客户有没有不爽，是那句话之后客户有没有多说一句自己的事。</b></span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q22" data-tag="③定级核对" data-lv="难">
+    <div class="qh"><b class="no">Q22</b><span class="chip t3">③ 定级核对</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">要把一条线索判成 A，需要同时满足什么？</p>
+      <ul class="opts">
+        <li><b>A</b>四项里至少三项在客户嘴里出现过</li>
+        <li><b>B</b>每一项都能指到具体那句原话</li>
+        <li><b>C</b>必须是老师自己问出来的才算</li>
+        <li><b>D</b>客户说「等毕业才能去」，也算接受线下</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B D</span>
+          <p>C 正好反了。计数的对象是「客户嘴里有没有」，不是「谁先开口」。</p>
+          <span class="warn">B 是这条标准的抓手：<b>指不到原话的项一律不算</b>。这样定级就从「我觉得他还挺想学」变成「你把这句找出来给我看」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q23" data-tag="③定级核对" data-lv="中">
+    <div class="qh"><b class="no">Q23</b><span class="chip t3">③ 定级核对</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">老师把定级判低，常见的原因有哪些？</p>
+      <ul class="opts">
+        <li><b>A</b>只数自己问出来的，客户主动说的不算</li>
+        <li><b>B</b>客户说「得等毕业」，就当他不能来线下</li>
+        <li><b>C</b>把「想增肌」当成「想做教练」</li>
+        <li><b>D</b>按印象给级别，没有逐项数</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B C D</span>
+          <p>四条都能在页面两条实案里找到：A/B 是 169769，C 是 169769 少的那一问（把身材目标当职业目的，反过来说也认不出教练苗子），D 是最普遍的一种。</p>
+          <span class="warn">C 要特别说清：这不是「判错」，是把两个维度混成一个。<b>「想增肌」是训练目的，「想做教练」是职业目的</b>。前者问到能判训练经历，后者问到才叫第四问里的「想做教练」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q24" data-tag="综合" data-lv="中">
+    <div class="qh"><b class="no">Q24</b><span class="chip t4">综合</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">页面反复强调「三条标准都判销售的行动」，意思是？</p>
+      <ul class="opts">
+        <li><b>A</b>不判客户资质好坏</li>
+        <li><b>B</b>只看老师做没做那件事、做到哪一步</li>
+        <li><b>C</b>客户条件差就不合格</li>
+        <li><b>D</b>三条独立算，不合并成一个分数</li>
+      </ul>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">A B D</span>
+          <p>同一个客户，碰到会问的老师是 A，碰到不会问的老师是 C——变的不是客户，是老师。所以这三条才能拿来当质量管理指标。</p>
+          <span class="warn">这条口径也决定了复盘怎么说：<b>不说「这个客户不好」，说「这一项没拿到，下一通补哪句」</b>。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <!-- ============ 判断 ============ -->
+  <h2 class="sec">三、判断 10 题 <span>TRUE / FALSE</span></h2>
+  <p class="sechint">适合做课前测或抢答。每题一句，答完立刻能讲。</p>
+
+  <article class="q" data-no="Q25" data-tag="①4问" data-lv="易">
+    <div class="qh"><b class="no">Q25</b><span class="chip t1">① 4 问</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">四项里，客户一段话信息量大，就可以算多项。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>计数的单位是「维度」，不是「句数」。刘先生一句「有训练基础不」回了四个数字，还是只算训练经历一项。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q26" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q26</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户主动说出来的信息不算，必须老师问出来才算一项。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>这是判低级别最常见的原因。169769 客户说了三项，老师只数自己问的那一项，判了 C。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q27" data-tag="①4问" data-lv="中">
+    <div class="qh"><b class="no">Q27</b><span class="chip t1">① 4 问</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户说「那我得等毕业才可以去呢」，等于拒绝线下学习。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>是「愿意来，时间在后」。这一项要记「接受线下」，同时把「毕业是哪一年」问出来，落到月份。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q28" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q28</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">门槛必须老师主动问，客户一般不会自己说。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>正好相反：48 个成交会话里客户主动递上顾虑 123 次，老师追问 7 次。<b>门槛不缺，缺的是接住。</b></p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q29" data-tag="②动机与顾虑" data-lv="易">
+    <div class="qh"><b class="no">Q29</b><span class="chip t2">② 动机与顾虑</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户说「有点贵」，老师解释「一分钱一分货，我们是系统学理论和实操」，这是有效回应。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>这是反驳，不是确认。有效回应是把它变成数字：手上能拿出多少、差哪一截、每月还多少。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q30" data-tag="②动机与顾虑" data-lv="易">
+    <div class="qh"><b class="no">Q30</b><span class="chip t2">② 动机与顾虑</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户说「我考虑一下」，老师先问「你主要考虑哪一块」，比先讲教练收入更有用。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">对</span>
+          <p>「考虑一下」是门槛冒头的信号，先问出来，再决定讲什么。讲收入常常是在替客户猜顾虑。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q31" data-tag="③定级核对" data-lv="易">
+    <div class="qh"><b class="no">Q31</b><span class="chip t3">③ 定级核对</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">四项里中两项是 B，中三项及以上是 A。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">对</span>
+          <p>一项 C、两项 B、三项及以上 A。这是页面写的硬规则。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q32" data-tag="③定级核对" data-lv="易">
+    <div class="qh"><b class="no">Q32</b><span class="chip t3">③ 定级核对</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">定级只看老师在 CRM 里填的级别，跟聊天记录无关。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>第③条就是拿聊天记录去核 CRM。本批 55 条里 24 条对不上。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q33" data-tag="③定级核对" data-lv="中">
+    <div class="qh"><b class="no">Q33</b><span class="chip t3">③ 定级核对</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">系统自动判出来的级别一定是准的，照着填就行。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>164120：系统只认 2 项判 B，其中「接受线下」认的是一句玩笑，真正该算的训练经历、想做教练反倒没认。按原话是 A。</p>
+          <span class="warn">正确用法是：系统给一个初判，老师拿原话复核——不是照抄，也不是全不信。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q34" data-tag="综合" data-lv="中">
+    <div class="qh"><b class="no">Q34</b><span class="chip t4">综合</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">三条标准可以加权合成一个总分，用来排老师名次。</p>
+      <details><summary>答案与解析</summary>
+        <div class="ans"><span class="key">错</span>
+          <p>页面写的是「三条独立算，不合并成一个分数」。合分之后，一条的高分能盖住另一条的低分——恰好盖掉现在最大的问题。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <!-- ============ 主观 ============ -->
+  <h2 class="sec">四、主观 8 题 <span>OPEN ENDED</span></h2>
+  <p class="sechint">每题都有「必须写到什么」的评分点，方便组长批。建议限时 5–8 分钟。</p>
+
+  <article class="q" data-no="Q35" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q35</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户：「我考虑一下」。你上一句已经问过「离职是计划近期还是年后」。写出你的下一句，并说明你要确认的是哪一类门槛。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>参考：</b>「行，你考虑是应该的。我想问一句——你主要考虑的是哪一块？是钱这边、家里那边，还是现在这份工作还没辞下来？你说哪一块，我这边好帮你算清楚。」</p>
+          <p><b>必须写到：</b>① 明确问「考虑哪一块」；② 把三类门槛点出来（钱 / 家里 / 工作），让客户挑一个；③ 不问「要不要再想想」。</p>
+          <span class="warn">扣分点：直接讲教练收入、直接报价、直接说「那你考虑好联系我」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q36" data-tag="②动机与顾虑" data-lv="难">
+    <div class="qh"><b class="no">Q36</b><span class="chip t2">② 动机与顾虑</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户：「额有点贵」。按顺序写出三个追问，并写明每个追问要拿到什么信息。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>参考：</b>①「你现在手上大概能拿出多少？」→ 拿到首付能力；②「差的是哪一截，是差几千还是差一半？」→ 拿到缺口大小；③「差的部分走分期，还是家里能补一点？」→ 拿到补缺口的方式和决策人。</p>
+          <p><b>必须写到：</b>三问里至少两个落到数字；第三问要触及「谁补这个缺口」，因为那往往就是真正的决策人。</p>
+          <span class="warn">扣分点：第一句就解释「其实不贵」「支持分期」，或者问「你预算多少」——「预算」是让他自己报，客户会报一个更低的心理价。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q37" data-tag="③定级核对" data-lv="难">
+    <div class="qh"><b class="no">Q37</b><span class="chip t3">③ 定级核对</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">已知这段对话：客户「想增肌」→ 客户「175 66」→ 客户「感觉手臂围度一直起不来」→ 客户「充血才 34 35 左右」→ 客户「那我得等毕业才可以去呢」→ 老师「现在在读大学呀」→ 客户「对呀」→ 老师「在读大几呀」→ 客户「2」→ 客户「价格呢」。请标出四项分别落在哪一句，判级别，并写老师漏了哪一步。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>四项：</b>训练经历 =「手臂围度一直起不来」「充血才 34 35」；职业状态 =「对呀」「2」（大二）；接受线下 =「得等毕业才可以去呢」；想做教练 = <b>没有</b>。</p>
+          <p><b>级别：</b>三项 → A。CRM 填 C 是错的。</p>
+          <p><b>漏的那一步：</b>客户说「想增肌」，老师接着问「那你是想练到 40 以上」——问的是身材目标。少一句「练这个是想自己练，还是想干这一行」，第四项和教练苗子一起丢了。</p>
+          <span class="warn">必须写到「客户主动说的也算」，否则会重复犯同一个错。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q38" data-tag="③定级核对" data-lv="难">
+    <div class="qh"><b class="no">Q38</b><span class="chip t3">③ 定级核对</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">某个客户系统只认了 2 项（判 B），老师填了 C，但你能从原话里找到 3 项。写：① 你怀疑系统认错的那一项是哪项、为什么会认错；② 下一通电话你怎么把这一项坐实（给具体问句）。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>① 常错在「接受线下」：</b>客户可能只说了「那我肯定要来学啊」这类玩笑话，或者反过来说了「最近是不可能」——系统容易把玩笑算成肯定、把时间困难算成否定。</p>
+          <p><b>② 坐实的问句：</b>「如果时间你这边能安排开，你是愿意来长沙这边上三个月的线下，还是只想线上看看？」——把它变成二选一，客户必须明确表态；再补一句「大概什么时候能安排开」落到月份。</p>
+          <span class="warn">评分点：必须承认「系统也会错」但不主张「全不信系统」；必须给出能落到具体日期的问句。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q39" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q39</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">客户：「我父母说想二十多号一起去看看。」写出你的回复（3 句以内），并说明你在降低哪一种风险。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>参考：</b>「那太好了，父母愿意一起来看是最好的。你们来之前先把定金定上——不合适可以退，也可以延期改期，来了看完再决定。日子我帮你排：10.28 是最近能在年前毕业的，二十多号来有点赶，就往后延到 11.11。」</p>
+          <p><b>降低的风险：</b>① 父母临时有事、答复拖延 → 用「可退可延期」把决定变成低风险动作；② 时间来不及 → 替他把日历算好，直接给两个可选班期。</p>
+          <span class="warn">扣分点：只回「欢迎来看看」「好的，随时联系」——把主动权全交回去，父母那一关就变成「要不要同意」。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q40" data-tag="②动机与顾虑" data-lv="中">
+    <div class="qh"><b class="no">Q40</b><span class="chip t2">② 动机与顾虑</span><span class="lv">中</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">把「学费 21800」翻译成客户能自己算的三句话（不许用「其实不贵」「一分钱一分货」）。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>参考：</b>①「三个月 21800，摊到每个月是 7200 左右」；②「学完去面健萌这类连锁，五险一金加课时费，第一个月的收入大概能覆盖多少，我给你算一笔」；③「你现在手上如果只有一万出头，差的那一万走分期，每个月还多少，你扛不扛得住？」</p>
+          <p><b>评分点：</b>三句里必须有一句是「客户自己的现金流」（现在有多少、每月还多少），不能全是机构的账。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q41" data-tag="综合" data-lv="难">
+    <div class="qh"><b class="no">Q41</b><span class="chip t4">综合</span><span class="lv h">难</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">拿你自己最近一段真实会话（截图或原话），按三条标准各给一个结论：① 四项分别落在哪句、中几项；② 客户递过顾虑没有、你接没接；③ 你填的 CRM 级别和实际中几项是否一致。最后写一句「我下次会改的那句话」。</p>
+      <details><summary>评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>评分点：</b>① 四项必须指到原话，指不到算没拿到；② 顾虑要引用客户那一句，不能只写「我问了顾虑」；③ 数字要对得上（几项 → 什么级别）；④ 那句「会改的话」必须具体到能照着说，不能写「多问一句」。</p>
+          <span class="warn">这题是这套题里唯一没法给标准答案的，也最能看出一个人是不是真听懂了。</span>
+        </div>
+      </details>
+    </div>
+  </article>
+
+  <article class="q" data-no="Q42" data-tag="②动机与顾虑" data-lv="易">
+    <div class="qh"><b class="no">Q42</b><span class="chip t2">② 动机与顾虑</span><span class="lv">易</span>
+      <label class="pick"><input type="checkbox"><span>选中</span></label></div>
+    <div class="qb">
+      <p class="stem">列 5 句你在真实会话里听过的「门槛原话」，每句后面配一句你的接法。要求：原话不许改写，接法里必须有一个追问。</p>
+      <details><summary>参考答案与评分点</summary>
+        <div class="ans"><span class="key">见下</span>
+          <p><b>样例：</b></p>
+          <div class="sam">「我考虑一下」→「你主要考虑哪一块？钱、家里，还是现在的工作？」<br>
+          「我跟家里人商量一下」→「家里是谁帮你拿主意？他主要担心哪块，我直接跟他说清楚。」<br>
+          「额有点贵」→「你手上现在能拿出多少？差的是哪一截？」<br>
+          「先不定，我安排一下时间」→「你大概哪个时间段能空出来？我看看哪个班期赶得上年前毕业。」<br>
+          「我妈说是青春饭」→「你妈担心的除了这个，还有别的吗？比如钱、离家远？」</div>
+          <p><b>评分点：</b>原话必须是客户说的（不是老师复述的）；接法必须带问号；不许出现「这个想法挺好的」。这题做完可以直接收上来当话术库。</p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+</main>
+
+<div class="bar" id="bar">
+  <span>已选 <b id="cnt">0</b> 题</span>
+  <button class="go" id="copy">复制编号</button>
+  <button id="clr">清空</button>
+</div>
+
+<footer class="wrap">
+  <p><b>用法：</b>勾选右上角「选中」，底部会累计；点「复制编号」得到一串 Q 号，直接发我。答案默认折叠，讲的时候再点开。</p>
+  <p><b>出处：</b>① 4 问的数据取自本批 Q_S2 未达标会话 1311 条；② 取自 48 个成交会话 5376 条客户消息；③ 取自本批 55 条定级核对记录。题干里的对话均来自页面上的四组案例与两条定级核对案例，未改写。</p>
+</footer>
+
+<script>
+(function(){
+  var KEY='td_quiz_pick_v1';
+  var bar=document.getElementById('bar'),cnt=document.getElementById('cnt');
+  var boxes=[].slice.call(document.querySelectorAll('.pick input'));
+  var state={};
+  try{ state=JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){ state={}; }
+  function sync(){
+    var n=0;
+    boxes.forEach(function(b){
+      var card=b.closest('.q'), no=card.getAttribute('data-no');
+      if(b.checked){ card.classList.add('on'); state[no]=1; n++; }
+      else { card.classList.remove('on'); delete state[no]; }
+    });
+    cnt.textContent=n;
+    bar.classList.toggle('show', n>0);
+    try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){}
+  }
+  boxes.forEach(function(b){
+    var no=b.closest('.q').getAttribute('data-no');
+    if(state[no]) b.checked=true;
+    b.addEventListener('change', sync);
+  });
+  document.getElementById('copy').addEventListener('click',function(){
+    var list=[].slice.call(document.querySelectorAll('.q.on')).map(function(c){
+      return c.getAttribute('data-no');
+    });
+    var txt=list.join(' ');
+    var done=function(){ this.textContent='已复制'; var t=this; setTimeout(function(){t.textContent='复制编号';},1200); }.bind(this);
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done.bind(this)).catch(function(){ prompt('复制这串编号：',txt); });
+    } else { prompt('复制这串编号：',txt); }
+  });
+  document.getElementById('clr').addEventListener('click',function(){
+    boxes.forEach(function(b){ b.checked=false; }); sync();
+  });
+  sync();
+})();
+</script>
+</body>
+</html>

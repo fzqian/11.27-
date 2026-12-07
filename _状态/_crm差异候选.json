@@ -1,0 +1,2573 @@
+[
+ {
+  "staff": "师梓毅",
+  "cust": "还旧痕",
+  "key": "d2fac2b1141e4cdb0b4b04def4bb3af4",
+  "clue": 161856,
+  "gb": [
+   "B",
+   "D"
+  ],
+  "n": 98,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mAK_vFfyafigi6T1sz9Gu2dXFQA_njzYagvExC9fglh7i"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjUwIahJ5uD8BaGCPeQqHei8",
+     "mAMfLfn19HqyRH0cT31ROMjW3G1OQqaWBUKO66dfuCgwX",
+     "mAK_vFfyafigi6T1sz9Gu2dXXKS-OEh_SfxD-Qs6f_ek_"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjW6_fUsWmD8Gj-MmPqfYnDk"
+    ],
+    "question_msgids": []
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjUJuYdlcoQeUEjIm4nBgage"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjVFDPK-tYkkWZq9UjbFyxNO",
+     "mAMfLfn19HqyRH0cT31ROMjVOnQcSJt2YqaBS82IZ4nEz"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjXBo4Jsp-0owP1G7gbfLdhs"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjUwIahJ5uD8BaGCPeQqHei8"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": false,
+     "msgids": [
+      "mAK_vFfyafigi6T1sz9Gu2dXFQA_njzYagvExC9fglh7i"
+     ],
+     "context_msgids": [
+      "mAK_vFfyafigi6T1sz9Gu2dXXKS-OEh_SfxD-Qs6f_ek_"
+     ]
+    },
+    "接受线下": {
+     "value": false,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjW6_fUsWmD8Gj-MmPqfYnDk"
+     ],
+     "context_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjXNeOakRM9aK50Xql3ieYvc"
+     ]
+    },
+    "职业状态": {
+     "value": false,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUJuYdlcoQeUEjIm4nBgage"
+     ],
+     "context_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjVOnQcSJt2YqaBS82IZ4nEz"
+     ]
+    },
+    "训练经历": {
+     "value": false,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjXBo4Jsp-0owP1G7gbfLdhs"
+     ],
+     "context_msgids": []
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 4,
+   "crm_grade": "B",
+   "yes_count": 0,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 0,
+   "dialogue_grade": "D",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": false
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": false
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-10-15T17:16:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-10-25",
+   "period_key": "previous",
+   "crm_clue_id": 161856,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": false,
+      "msgids": [
+       "mAK_vFfyafigi6T1sz9Gu2dXFQA_njzYagvExC9fglh7i"
+      ],
+      "context_msgids": [
+       "mAK_vFfyafigi6T1sz9Gu2dXXKS-OEh_SfxD-Qs6f_ek_"
+      ]
+     },
+     "接受线下": {
+      "value": false,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjW6_fUsWmD8Gj-MmPqfYnDk"
+      ],
+      "context_msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjXNeOakRM9aK50Xql3ieYvc"
+      ]
+     },
+     "职业状态": {
+      "value": false,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjUJuYdlcoQeUEjIm4nBgage"
+      ],
+      "context_msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjVOnQcSJt2YqaBS82IZ4nEz"
+      ]
+     },
+     "训练经历": {
+      "value": false,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjXBo4Jsp-0owP1G7gbfLdhs"
+      ],
+      "context_msgids": []
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 4,
+    "crm_grade": "B",
+    "yes_count": 0,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 0,
+    "dialogue_grade": "D",
+    "verification_pending": false
+   },
+   "period_start": "2026-09-28",
+   "anchor_msgids": [
+    "mAMfLfn19HqyRH0cT31ROMjXUrSbvOLC-63hnbRpOVS96",
+    "mAMfLfn19HqyRH0cT31ROMjUwIahJ5uD8BaGCPeQqHei8",
+    "mAMfLfn19HqyRH0cT31ROMjXBo4Jsp-0owP1G7gbfLdhs",
+    "mAMfLfn19HqyRH0cT31ROMjW3G1OQqaWBUKO66dfuCgwX",
+    "mAMfLfn19HqyRH0cT31ROMjVFDPK-tYkkWZq9UjbFyxNO",
+    "mAMfLfn19HqyRH0cT31ROMjXNeOakRM9aK50Xql3ieYvc",
+    "mAMfLfn19HqyRH0cT31ROMjVOnQcSJt2YqaBS82IZ4nEz",
+    "mAMfLfn19HqyRH0cT31ROMjUJuYdlcoQeUEjIm4nBgage",
+    "mAMfLfn19HqyRH0cT31ROMjW6_fUsWmD8Gj-MmPqfYnDk",
+    "mAMfLfn19HqyRH0cT31ROMjVuEGnq66DNVwfKe2-KCj3I",
+    "mAK_vFfyafigi6T1sz9Gu2dXXKS-OEh_SfxD-Qs6f_ek_",
+    "mAK_vFfyafigi6T1sz9Gu2dXFQA_njzYagvExC9fglh7i"
+   ],
+   "problem_types": [
+    "未问清学习动机",
+    "未问清顾虑或门槛",
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "B",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAMfLfn19HqyRH0cT31ROMjXfdeSK8nMlfLS7k7QGAj_s",
+    "mAMfLfn19HqyRH0cT31ROMjX2CyyduoqIw0rcGXDyc2Pm",
+    "mAMfLfn19HqyRH0cT31ROMjWaKJBItjKviY3yLdudGYcY",
+    "mAMfLfn19HqyRH0cT31ROMjXUrSbvOLC-63hnbRpOVS96",
+    "mAMfLfn19HqyRH0cT31ROMjW_on_iuXUwp9Pr6jcbsBQd",
+    "mAMfLfn19HqyRH0cT31ROMjXdsm-hPdsAo8EGLWFPEI69",
+    "mAMfLfn19HqyRH0cT31ROMjWNLMDPjOXyh-_-y-MCW4dr",
+    "mAMfLfn19HqyRH0cT31ROMjUwIahJ5uD8BaGCPeQqHei8"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mAK_vFfyafigi6T1sz9Gu2dXFQA_njzYagvExC9fglh7i"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUwIahJ5uD8BaGCPeQqHei8",
+      "mAMfLfn19HqyRH0cT31ROMjW3G1OQqaWBUKO66dfuCgwX",
+      "mAK_vFfyafigi6T1sz9Gu2dXXKS-OEh_SfxD-Qs6f_ek_"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjW6_fUsWmD8Gj-MmPqfYnDk"
+     ],
+     "question_msgids": []
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUJuYdlcoQeUEjIm4nBgage"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjVFDPK-tYkkWZq9UjbFyxNO",
+      "mAMfLfn19HqyRH0cT31ROMjVOnQcSJt2YqaBS82IZ4nEz"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjXBo4Jsp-0owP1G7gbfLdhs"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUwIahJ5uD8BaGCPeQqHei8"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "席睿",
+  "cust": "蓝蓝的海",
+  "key": "ec7e45c8e094b89f4648c21a4fc82c99",
+  "clue": 162260,
+  "gb": [
+   "B",
+   "A"
+  ],
+  "n": 367,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjUWbUdna7_ErDNRD7WZ8ANn"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjUFZxgbUVB5d5i7yipfDGLh",
+     "mAMfLfn19HqyRH0cT31ROMjXc7E_Yja7_f6XKmcECyJbd",
+     "mAMfLfn19HqyRH0cT31ROMjU-gWuKnPv6pBHZFJYOujZh",
+     "mAGaFYlKQSKfoe0eyIiGsLtYi01OqrXRPK6KcIL4Rf6BU"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjXqS25rmKNk5oZAGziEcFUL",
+     "mAMfLfn19HqyRH0cT31ROMjW2UBVXSQEukq6eeDTHryvT",
+     "mAGaFYlKQSKfoe0eyIiGsLtZCMvMFgHP2Pmd8R8ICdMp0"
+    ]
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtYYHv6OyVBPKlmXQuwK4bSL"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbqT19-CTMXuyf7o20HQld9"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjWZy91EeJmsTLPkeXspZ-7c"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjVO51Mnv4MeWNBA2QcqkQSI",
+     "mAMfLfn19HqyRH0cT31ROMjWHOix9eBKyEWhEndsZucUV",
+     "mAMfLfn19HqyRH0cT31ROMjW8HyNMHRqTsC_NCiycg2UW"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": true,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUWbUdna7_ErDNRD7WZ8ANn"
+     ],
+     "context_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjXc7E_Yja7_f6XKmcECyJbd"
+     ]
+    },
+    "接受线下": {
+     "value": null,
+     "msgids": []
+    },
+    "职业状态": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYYHv6OyVBPKlmXQuwK4bSL"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": true,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjWZy91EeJmsTLPkeXspZ-7c"
+     ],
+     "context_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjX-gn3JflFjIKs4KgbQezG_"
+     ]
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 0,
+   "crm_grade": "B",
+   "yes_count": 3,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 1,
+   "dialogue_grade": "A",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-10-17T19:24:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 162260,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": true,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjUWbUdna7_ErDNRD7WZ8ANn"
+      ],
+      "context_msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjXc7E_Yja7_f6XKmcECyJbd"
+      ]
+     },
+     "接受线下": {
+      "value": null,
+      "msgids": []
+     },
+     "职业状态": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtYYHv6OyVBPKlmXQuwK4bSL"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": true,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjWZy91EeJmsTLPkeXspZ-7c"
+      ],
+      "context_msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjX-gn3JflFjIKs4KgbQezG_"
+      ]
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 0,
+    "crm_grade": "B",
+    "yes_count": 3,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 1,
+    "dialogue_grade": "A",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAMfLfn19HqyRH0cT31ROMjUFZxgbUVB5d5i7yipfDGLh",
+    "mAMfLfn19HqyRH0cT31ROMjXc7E_Yja7_f6XKmcECyJbd",
+    "mAMfLfn19HqyRH0cT31ROMjUWbUdna7_ErDNRD7WZ8ANn",
+    "mAMfLfn19HqyRH0cT31ROMjVO51Mnv4MeWNBA2QcqkQSI",
+    "mAMfLfn19HqyRH0cT31ROMjXqS25rmKNk5oZAGziEcFUL",
+    "mAMfLfn19HqyRH0cT31ROMjWHOix9eBKyEWhEndsZucUV",
+    "mAMfLfn19HqyRH0cT31ROMjW2UBVXSQEukq6eeDTHryvT",
+    "mAMfLfn19HqyRH0cT31ROMjW8HyNMHRqTsC_NCiycg2UW",
+    "mAMfLfn19HqyRH0cT31ROMjU-gWuKnPv6pBHZFJYOujZh",
+    "mAMfLfn19HqyRH0cT31ROMjX-gn3JflFjIKs4KgbQezG_",
+    "mAMfLfn19HqyRH0cT31ROMjWZy91EeJmsTLPkeXspZ-7c",
+    "mAC6JUtHFmIkbH6bQnqjbBggBYJ9nRSHEDX5VMXI_pB2G",
+    "mAGaFYlKQSKfoe0eyIiGsLtbqT19-CTMXuyf7o20HQld9",
+    "mAGaFYlKQSKfoe0eyIiGsLtYi01OqrXRPK6KcIL4Rf6BU",
+    "mAGaFYlKQSKfoe0eyIiGsLtYShk_IuOK_dR8jYBYUy8Zj",
+    "mAGaFYlKQSKfoe0eyIiGsLtZCMvMFgHP2Pmd8R8ICdMp0",
+    "mAGaFYlKQSKfoe0eyIiGsLtYYHv6OyVBPKlmXQuwK4bSL"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "B",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAMfLfn19HqyRH0cT31ROMjUH96BAM4P7_GWN97NJbH-N",
+    "mAMfLfn19HqyRH0cT31ROMjXuWuwSPXiDKvDzF0_rSZTG",
+    "mAMfLfn19HqyRH0cT31ROMjWtj3qoprymlfEhxp7M3pB4",
+    "mAMfLfn19HqyRH0cT31ROMjVsQpcVb1ZbNtuOf13jc_Y4",
+    "mAMfLfn19HqyRH0cT31ROMjUFZxgbUVB5d5i7yipfDGLh",
+    "mAMfLfn19HqyRH0cT31ROMjV3tZJllp8KIFgHVnWxA52d",
+    "mAMfLfn19HqyRH0cT31ROMjV8SYBCKpJBWDokPftgX-rf",
+    "mAMfLfn19HqyRH0cT31ROMjU6cxj271ci1EQ9GWOW1dhX"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUWbUdna7_ErDNRD7WZ8ANn"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUFZxgbUVB5d5i7yipfDGLh",
+      "mAMfLfn19HqyRH0cT31ROMjXc7E_Yja7_f6XKmcECyJbd",
+      "mAMfLfn19HqyRH0cT31ROMjU-gWuKnPv6pBHZFJYOujZh",
+      "mAGaFYlKQSKfoe0eyIiGsLtYi01OqrXRPK6KcIL4Rf6BU"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjXqS25rmKNk5oZAGziEcFUL",
+      "mAMfLfn19HqyRH0cT31ROMjW2UBVXSQEukq6eeDTHryvT",
+      "mAGaFYlKQSKfoe0eyIiGsLtZCMvMFgHP2Pmd8R8ICdMp0"
+     ]
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYYHv6OyVBPKlmXQuwK4bSL"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbqT19-CTMXuyf7o20HQld9"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjWZy91EeJmsTLPkeXspZ-7c"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjVO51Mnv4MeWNBA2QcqkQSI",
+      "mAMfLfn19HqyRH0cT31ROMjWHOix9eBKyEWhEndsZucUV",
+      "mAMfLfn19HqyRH0cT31ROMjW8HyNMHRqTsC_NCiycg2UW"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "席睿",
+  "cust": "梦",
+  "key": "59fd47e240d8de81c196afafc12cc895",
+  "clue": 161332,
+  "gb": [
+   "C",
+   "B"
+  ],
+  "n": 150,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjUJi2wyte1T7PG3sVuxco4T"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjWKh2n4C93NorsSBnnoDeKC"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjX9xo2bQfAHd5J9F7wEbBon"
+    ]
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjU5Vf-8N6Vm-pXxRX5P2ag2"
+    ],
+    "question_msgids": []
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjU17JJCascUIz5hVtNoc0aT"
+    ],
+    "question_msgids": [
+     "mAMfLfn19HqyRH0cT31ROMjWbvXAeuU2MIo1TlvW-gTGh"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": null,
+     "msgids": []
+    },
+    "接受线下": {
+     "value": true,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjWKh2n4C93NorsSBnnoDeKC"
+     ],
+     "context_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjW4FXzUqfuxlmJPsptO-kk7"
+     ]
+    },
+    "职业状态": {
+     "value": false,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjU5Vf-8N6Vm-pXxRX5P2ag2"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": true,
+     "msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjU17JJCascUIz5hVtNoc0aT"
+     ],
+     "context_msgids": []
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 1,
+   "crm_grade": "C",
+   "yes_count": 2,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 1,
+   "dialogue_grade": "B",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-10-13T16:26:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-10-25",
+   "period_key": "previous",
+   "crm_clue_id": 161332,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": null,
+      "msgids": []
+     },
+     "接受线下": {
+      "value": true,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjWKh2n4C93NorsSBnnoDeKC"
+      ],
+      "context_msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjW4FXzUqfuxlmJPsptO-kk7"
+      ]
+     },
+     "职业状态": {
+      "value": false,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjU5Vf-8N6Vm-pXxRX5P2ag2"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": true,
+      "msgids": [
+       "mAMfLfn19HqyRH0cT31ROMjU17JJCascUIz5hVtNoc0aT"
+      ],
+      "context_msgids": []
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 1,
+    "crm_grade": "C",
+    "yes_count": 2,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 1,
+    "dialogue_grade": "B",
+    "verification_pending": false
+   },
+   "period_start": "2026-09-28",
+   "anchor_msgids": [
+    "mAMfLfn19HqyRH0cT31ROMjUV1A-anjgljX_zoRcP9jOq",
+    "mAMfLfn19HqyRH0cT31ROMjUJi2wyte1T7PG3sVuxco4T",
+    "mAMfLfn19HqyRH0cT31ROMjWuU-WJ9nPNWdZKTOl5cE_Q",
+    "mAMfLfn19HqyRH0cT31ROMjUcczAlrnH_czpwlpcRnt6D",
+    "mAMfLfn19HqyRH0cT31ROMjWbvXAeuU2MIo1TlvW-gTGh",
+    "mAMfLfn19HqyRH0cT31ROMjX9xo2bQfAHd5J9F7wEbBon",
+    "mAMfLfn19HqyRH0cT31ROMjXTtlkVvggYML-Q01BY_KUG",
+    "mAMfLfn19HqyRH0cT31ROMjU5Vf-8N6Vm-pXxRX5P2ag2",
+    "mAMfLfn19HqyRH0cT31ROMjW4FXzUqfuxlmJPsptO-kk7",
+    "mAMfLfn19HqyRH0cT31ROMjWKh2n4C93NorsSBnnoDeKC",
+    "mAMfLfn19HqyRH0cT31ROMjU17JJCascUIz5hVtNoc0aT",
+    "mAMfLfn19HqyRH0cT31ROMjUnTmSKsqga0KMm7hcELGnq"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "C",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAMfLfn19HqyRH0cT31ROMjVeYWVJ0N_Ax2YdfW5TZGA-",
+    "mAMfLfn19HqyRH0cT31ROMjWBXAPp5_V5S5k6UpO9-epb",
+    "mAMfLfn19HqyRH0cT31ROMjXEbCNd-7hu7oguYf6r3U-p",
+    "mAMfLfn19HqyRH0cT31ROMjXxITPd0LXRTANBiEwrfuzj",
+    "mAMfLfn19HqyRH0cT31ROMjVbWN8k5v5WoeOP25lrEknH",
+    "mAMfLfn19HqyRH0cT31ROMjXaDVxP-rOglfXk_9zfZ2Vi",
+    "mAMfLfn19HqyRH0cT31ROMjWxmqbUH0lPS2pfCOkGlBy3",
+    "mAMfLfn19HqyRH0cT31ROMjVp4VEHmqRR94-BrHh-cwEU"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjUJi2wyte1T7PG3sVuxco4T"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjWKh2n4C93NorsSBnnoDeKC"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjX9xo2bQfAHd5J9F7wEbBon"
+     ]
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjU5Vf-8N6Vm-pXxRX5P2ag2"
+     ],
+     "question_msgids": []
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjU17JJCascUIz5hVtNoc0aT"
+     ],
+     "question_msgids": [
+      "mAMfLfn19HqyRH0cT31ROMjWbvXAeuU2MIo1TlvW-gTGh"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "张梓龙",
+  "cust": "豆包",
+  "key": "75deebf1a1e6f1566fd9c78332153894",
+  "clue": 167683,
+  "gb": [
+   "B",
+   "A"
+  ],
+  "n": 144,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mAL7xPnTVdxseIzbnDMF7kZT1OOJ2vCymVVnMRVen6oJG"
+    ],
+    "question_msgids": [
+     "mAL7xPnTVdxseIzbnDMF7kZRZC2Bog-3PqWxh4vPr_vNY",
+     "mAL7xPnTVdxseIzbnDMF7kZSIJ1GAzSv2iFb1mPKcYK9R"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mAL7xPnTVdxseIzbnDMF7kZSQYa0kFwT7-UxwRSDSB4Fh"
+    ],
+    "question_msgids": []
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAL7xPnTVdxseIzbnDMF7kZTIIix_P_q0eMDMNQwM41Ro"
+    ],
+    "question_msgids": [
+     "mAL7xPnTVdxseIzbnDMF7kZT5MK-AZ42DkgAMWrprMXLK"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAL7xPnTVdxseIzbnDMF7kZRZC2Bog-3PqWxh4vPr_vNY"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": true,
+     "msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZT1OOJ2vCymVVnMRVen6oJG"
+     ],
+     "context_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZSIJ1GAzSv2iFb1mPKcYK9R"
+     ]
+    },
+    "接受线下": {
+     "value": true,
+     "msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZSQYa0kFwT7-UxwRSDSB4Fh"
+     ],
+     "context_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZT5MK-AZ42DkgAMWrprMXLK"
+     ]
+    },
+    "职业状态": {
+     "value": true,
+     "msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZTIIix_P_q0eMDMNQwM41Ro"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": null,
+     "msgids": []
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 0,
+   "crm_grade": "B",
+   "yes_count": 3,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 1,
+   "dialogue_grade": "A",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-11-14T00:00:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 167683,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": true,
+      "msgids": [
+       "mAL7xPnTVdxseIzbnDMF7kZT1OOJ2vCymVVnMRVen6oJG"
+      ],
+      "context_msgids": [
+       "mAL7xPnTVdxseIzbnDMF7kZSIJ1GAzSv2iFb1mPKcYK9R"
+      ]
+     },
+     "接受线下": {
+      "value": true,
+      "msgids": [
+       "mAL7xPnTVdxseIzbnDMF7kZSQYa0kFwT7-UxwRSDSB4Fh"
+      ],
+      "context_msgids": [
+       "mAL7xPnTVdxseIzbnDMF7kZT5MK-AZ42DkgAMWrprMXLK"
+      ]
+     },
+     "职业状态": {
+      "value": true,
+      "msgids": [
+       "mAL7xPnTVdxseIzbnDMF7kZTIIix_P_q0eMDMNQwM41Ro"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": null,
+      "msgids": []
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 0,
+    "crm_grade": "B",
+    "yes_count": 3,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 1,
+    "dialogue_grade": "A",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAL7xPnTVdxseIzbnDMF7kZRZC2Bog-3PqWxh4vPr_vNY",
+    "mAL7xPnTVdxseIzbnDMF7kZR-lxQTAjqbOQebMvoFS03X",
+    "mAL7xPnTVdxseIzbnDMF7kZTIIix_P_q0eMDMNQwM41Ro",
+    "mAL7xPnTVdxseIzbnDMF7kZT5MK-AZ42DkgAMWrprMXLK",
+    "mAL7xPnTVdxseIzbnDMF7kZSQYa0kFwT7-UxwRSDSB4Fh",
+    "mAL7xPnTVdxseIzbnDMF7kZQWv3K5qZE11nwBtz7iimKr",
+    "mAL7xPnTVdxseIzbnDMF7kZSIJ1GAzSv2iFb1mPKcYK9R",
+    "mAL7xPnTVdxseIzbnDMF7kZT1OOJ2vCymVVnMRVen6oJG"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "B",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAL7xPnTVdxseIzbnDMF7kZSD35AQn8SA-QzokH1V_jou",
+    "mAL7xPnTVdxseIzbnDMF7kZQOYvNe3_XagKO1YrSk5sLL",
+    "mAL7xPnTVdxseIzbnDMF7kZQo93cFd2gQaPqilkfgMPVT",
+    "mAL7xPnTVdxseIzbnDMF7kZSmOJkMUl0MS7JrgYpUla7m",
+    "mAL7xPnTVdxseIzbnDMF7kZSeLIujIxn3CxF-jTINp34v",
+    "mAL7xPnTVdxseIzbnDMF7kZRZC2Bog-3PqWxh4vPr_vNY",
+    "mAL7xPnTVdxseIzbnDMF7kZSN5biLMvb5ODaN0ksbvpJF",
+    "mAL7xPnTVdxseIzbnDMF7kZT5Z0L1MlAlPuNJsLpbIj2E"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZT1OOJ2vCymVVnMRVen6oJG"
+     ],
+     "question_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZRZC2Bog-3PqWxh4vPr_vNY",
+      "mAL7xPnTVdxseIzbnDMF7kZSIJ1GAzSv2iFb1mPKcYK9R"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZSQYa0kFwT7-UxwRSDSB4Fh"
+     ],
+     "question_msgids": []
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZTIIix_P_q0eMDMNQwM41Ro"
+     ],
+     "question_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZT5MK-AZ42DkgAMWrprMXLK"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAL7xPnTVdxseIzbnDMF7kZRZC2Bog-3PqWxh4vPr_vNY"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "张谭烨",
+  "cust": "强",
+  "key": "57d80ea0b55abd01be634c1fc12ce6d6",
+  "clue": 166285,
+  "gb": [
+   "A",
+   "C"
+  ],
+  "n": 63,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtZGqOL8SyL7wxkEJkcgIQRL",
+     "mAGaFYlKQSKfoe0eyIiGsLtZYQwfoyFJYkI3heIFSPtrW",
+     "mAGaFYlKQSKfoe0eyIiGsLtbWcZDFQMtMF4JRYLo1RYi7"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtYgDold8y4_Qaisindm12lp"
+    ],
+    "question_msgids": []
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtayDWclkd2KhrxAg2NRdHOn"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtazEwWr6ER5ww1mNlp9-P7w",
+     "mAL7xPnTVdxseIzbnDMF7kZQKGoz6OajfwncxJgX9IyLE"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaZICDcjMurKgK7t1GHNBM1"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtackItL1MXkH6wsLJTO7KUj"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": null,
+     "msgids": []
+    },
+    "接受线下": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYgDold8y4_Qaisindm12lp"
+     ],
+     "context_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZvq70u2UKycNsT890i-7BB"
+     ]
+    },
+    "职业状态": {
+     "value": false,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtayDWclkd2KhrxAg2NRdHOn"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": false,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaZICDcjMurKgK7t1GHNBM1"
+     ],
+     "context_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtackItL1MXkH6wsLJTO7KUj"
+     ]
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 2,
+   "crm_grade": "A",
+   "yes_count": 1,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 1,
+   "dialogue_grade": "C",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": false
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-11-06T19:51:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 166285,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": null,
+      "msgids": []
+     },
+     "接受线下": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtYgDold8y4_Qaisindm12lp"
+      ],
+      "context_msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtZvq70u2UKycNsT890i-7BB"
+      ]
+     },
+     "职业状态": {
+      "value": false,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtayDWclkd2KhrxAg2NRdHOn"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": false,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaZICDcjMurKgK7t1GHNBM1"
+      ],
+      "context_msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtackItL1MXkH6wsLJTO7KUj"
+      ]
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 2,
+    "crm_grade": "A",
+    "yes_count": 1,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 1,
+    "dialogue_grade": "C",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtackItL1MXkH6wsLJTO7KUj",
+    "mAGaFYlKQSKfoe0eyIiGsLtZGqOL8SyL7wxkEJkcgIQRL",
+    "mAGaFYlKQSKfoe0eyIiGsLtaZICDcjMurKgK7t1GHNBM1",
+    "mAGaFYlKQSKfoe0eyIiGsLtZYQwfoyFJYkI3heIFSPtrW",
+    "mAGaFYlKQSKfoe0eyIiGsLtbWcZDFQMtMF4JRYLo1RYi7",
+    "mAGaFYlKQSKfoe0eyIiGsLtazEwWr6ER5ww1mNlp9-P7w",
+    "mAGaFYlKQSKfoe0eyIiGsLtZvq70u2UKycNsT890i-7BB",
+    "mAGaFYlKQSKfoe0eyIiGsLtayDWclkd2KhrxAg2NRdHOn",
+    "mAGaFYlKQSKfoe0eyIiGsLtYgDold8y4_Qaisindm12lp",
+    "mAL7xPnTVdxseIzbnDMF7kZQKGoz6OajfwncxJgX9IyLE"
+   ],
+   "problem_types": [
+    "未问清顾虑或门槛",
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "A",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtYPgrRjSOSQ7fR0WEF1NVF9",
+    "mAGaFYlKQSKfoe0eyIiGsLtYevkpuNUoOUraRbCdDXfA4",
+    "mAGaFYlKQSKfoe0eyIiGsLtbjlV1HAu8y0ra2k9dOzqTp",
+    "mAGaFYlKQSKfoe0eyIiGsLtYmS3Ars2-SGD6A3UOmVtwm",
+    "mAGaFYlKQSKfoe0eyIiGsLtackItL1MXkH6wsLJTO7KUj",
+    "mAGaFYlKQSKfoe0eyIiGsLtZGqOL8SyL7wxkEJkcgIQRL",
+    "mAGaFYlKQSKfoe0eyIiGsLtaZICDcjMurKgK7t1GHNBM1",
+    "mAGaFYlKQSKfoe0eyIiGsLtZYQwfoyFJYkI3heIFSPtrW"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZGqOL8SyL7wxkEJkcgIQRL",
+      "mAGaFYlKQSKfoe0eyIiGsLtZYQwfoyFJYkI3heIFSPtrW",
+      "mAGaFYlKQSKfoe0eyIiGsLtbWcZDFQMtMF4JRYLo1RYi7"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYgDold8y4_Qaisindm12lp"
+     ],
+     "question_msgids": []
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtayDWclkd2KhrxAg2NRdHOn"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtazEwWr6ER5ww1mNlp9-P7w",
+      "mAL7xPnTVdxseIzbnDMF7kZQKGoz6OajfwncxJgX9IyLE"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaZICDcjMurKgK7t1GHNBM1"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtackItL1MXkH6wsLJTO7KUj"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "张谭烨",
+  "cust": "A 黄金铁馆阿康",
+  "key": "ee68af901a9bc00adad4b82fdcd67390",
+  "clue": 160785,
+  "gb": [
+   "A",
+   "B"
+  ],
+  "n": 84,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh2z2A6FWopIL6yWAH0fwkc0"
+    ],
+    "question_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh26VLlTWRsldezn-Yi5U-Zo"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh2lje4OnGSc8LUTG2AxexlU"
+    ],
+    "question_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh07AspywFlt4NRq1S3rPxTH"
+    ]
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh3hEHG6X4hhan9FmIid0HQP"
+    ],
+    "question_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh0ocP7_07okinGgwKcpTRSd",
+     "mADuy1w-VnPatwlSVQJtQHh2RXyICyNxUV4E_a9C-RKP9",
+     "mAK_vFfyafigi6T1sz9Gu2dXU_cKgfuGXBMBGT7pND_uM"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh1VEOqYvbEtflzXDCq97gM4"
+    ],
+    "question_msgids": [
+     "mADuy1w-VnPatwlSVQJtQHh1OFmTIqUDKOZbG4EVdwISQ",
+     "mADuy1w-VnPatwlSVQJtQHh2P4714GQRdXxDGRB8-IhvM"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": true,
+     "msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh2z2A6FWopIL6yWAH0fwkc0"
+     ],
+     "context_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh26VLlTWRsldezn-Yi5U-Zo"
+     ]
+    },
+    "接受线下": {
+     "value": false,
+     "msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh2lje4OnGSc8LUTG2AxexlU"
+     ],
+     "context_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh07AspywFlt4NRq1S3rPxTH"
+     ]
+    },
+    "职业状态": {
+     "value": false,
+     "msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh3hEHG6X4hhan9FmIid0HQP"
+     ],
+     "context_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh0ocP7_07okinGgwKcpTRSd"
+     ]
+    },
+    "训练经历": {
+     "value": true,
+     "msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh1VEOqYvbEtflzXDCq97gM4"
+     ],
+     "context_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh2P4714GQRdXxDGRB8-IhvM"
+     ]
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 2,
+   "crm_grade": "A",
+   "yes_count": 2,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 0,
+   "dialogue_grade": "B",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": false
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-10-11T19:08:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-10-25",
+   "period_key": "previous",
+   "crm_clue_id": 160785,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": true,
+      "msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh2z2A6FWopIL6yWAH0fwkc0"
+      ],
+      "context_msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh26VLlTWRsldezn-Yi5U-Zo"
+      ]
+     },
+     "接受线下": {
+      "value": false,
+      "msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh2lje4OnGSc8LUTG2AxexlU"
+      ],
+      "context_msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh07AspywFlt4NRq1S3rPxTH"
+      ]
+     },
+     "职业状态": {
+      "value": false,
+      "msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh3hEHG6X4hhan9FmIid0HQP"
+      ],
+      "context_msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh0ocP7_07okinGgwKcpTRSd"
+      ]
+     },
+     "训练经历": {
+      "value": true,
+      "msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh1VEOqYvbEtflzXDCq97gM4"
+      ],
+      "context_msgids": [
+       "mADuy1w-VnPatwlSVQJtQHh2P4714GQRdXxDGRB8-IhvM"
+      ]
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 2,
+    "crm_grade": "A",
+    "yes_count": 2,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 0,
+    "dialogue_grade": "B",
+    "verification_pending": false
+   },
+   "period_start": "2026-09-28",
+   "anchor_msgids": [
+    "mADuy1w-VnPatwlSVQJtQHh26VLlTWRsldezn-Yi5U-Zo",
+    "mADuy1w-VnPatwlSVQJtQHh2z2A6FWopIL6yWAH0fwkc0",
+    "mADuy1w-VnPatwlSVQJtQHh1OFmTIqUDKOZbG4EVdwISQ",
+    "mADuy1w-VnPatwlSVQJtQHh2P4714GQRdXxDGRB8-IhvM",
+    "mADuy1w-VnPatwlSVQJtQHh1VEOqYvbEtflzXDCq97gM4",
+    "mADuy1w-VnPatwlSVQJtQHh07AspywFlt4NRq1S3rPxTH",
+    "mADuy1w-VnPatwlSVQJtQHh2lje4OnGSc8LUTG2AxexlU",
+    "mADuy1w-VnPatwlSVQJtQHh0ocP7_07okinGgwKcpTRSd",
+    "mADuy1w-VnPatwlSVQJtQHh3hEHG6X4hhan9FmIid0HQP",
+    "mADuy1w-VnPatwlSVQJtQHh2RXyICyNxUV4E_a9C-RKP9",
+    "mAK_vFfyafigi6T1sz9Gu2dXU_cKgfuGXBMBGT7pND_uM"
+   ],
+   "problem_types": [
+    "未问清学习动机",
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "A",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mADuy1w-VnPatwlSVQJtQHh3kfvwoxNMOUfZ5Jz18uwJu",
+    "mADuy1w-VnPatwlSVQJtQHh1UtNpdiu6WpN0aPjLIMA-i",
+    "mADuy1w-VnPatwlSVQJtQHh1-6HBaCV0cdg2Z7wa8NQEb",
+    "mADuy1w-VnPatwlSVQJtQHh3zvZQ1AytGWdoS6Geh6LPR",
+    "mADuy1w-VnPatwlSVQJtQHh04_6HUxWGKaME12GIPGkxM",
+    "mADuy1w-VnPatwlSVQJtQHh1LBQOP0kgs-PFIaLvAqEKe",
+    "mADuy1w-VnPatwlSVQJtQHh3IzV99WLLxYvyRILgRZja8",
+    "mADuy1w-VnPatwlSVQJtQHh26VLlTWRsldezn-Yi5U-Zo"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh2z2A6FWopIL6yWAH0fwkc0"
+     ],
+     "question_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh26VLlTWRsldezn-Yi5U-Zo"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh2lje4OnGSc8LUTG2AxexlU"
+     ],
+     "question_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh07AspywFlt4NRq1S3rPxTH"
+     ]
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh3hEHG6X4hhan9FmIid0HQP"
+     ],
+     "question_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh0ocP7_07okinGgwKcpTRSd",
+      "mADuy1w-VnPatwlSVQJtQHh2RXyICyNxUV4E_a9C-RKP9",
+      "mAK_vFfyafigi6T1sz9Gu2dXU_cKgfuGXBMBGT7pND_uM"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh1VEOqYvbEtflzXDCq97gM4"
+     ],
+     "question_msgids": [
+      "mADuy1w-VnPatwlSVQJtQHh1OFmTIqUDKOZbG4EVdwISQ",
+      "mADuy1w-VnPatwlSVQJtQHh2P4714GQRdXxDGRB8-IhvM"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "彭自扬",
+  "cust": "🐬 HAPPY.张奎武",
+  "key": "fa403e001be894224aca5c9afc80a52e",
+  "clue": 166710,
+  "gb": [
+   "A",
+   "C"
+  ],
+  "n": 182,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtZbdInHRlUVdkftsHO_YjCp"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtZlskZPiUsx8Qu_Qa1kPZNi"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtZlskZPiUsx8Qu_Qa1kPZNi"
+    ]
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtYXg8cYHMhbxJXHEKmGMojG"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbYB7McVnjtAhpsphtPJU3Y",
+     "mAGaFYlKQSKfoe0eyIiGsLtb5iLsXTvP56s8p83GK41ud",
+     "mAGaFYlKQSKfoe0eyIiGsLtbkzDMfRzaPeUZzF67viUsQ"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbKwv_UJAtPlUiLwrQZv_Lv"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtb6Ib8Wi0tf51Vt1RFkAedO",
+     "mAGaFYlKQSKfoe0eyIiGsLtYhHDkFv4OZ3sg-LISMWSjS"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZbdInHRlUVdkftsHO_YjCp"
+     ],
+     "context_msgids": []
+    },
+    "接受线下": {
+     "value": null,
+     "msgids": []
+    },
+    "职业状态": {
+     "value": false,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYXg8cYHMhbxJXHEKmGMojG"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": false,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbKwv_UJAtPlUiLwrQZv_Lv"
+     ],
+     "context_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtb6Ib8Wi0tf51Vt1RFkAedO"
+     ]
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 2,
+   "crm_grade": "A",
+   "yes_count": 1,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 1,
+   "dialogue_grade": "C",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-11-08T22:52:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 166710,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtZbdInHRlUVdkftsHO_YjCp"
+      ],
+      "context_msgids": []
+     },
+     "接受线下": {
+      "value": null,
+      "msgids": []
+     },
+     "职业状态": {
+      "value": false,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtYXg8cYHMhbxJXHEKmGMojG"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": false,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtbKwv_UJAtPlUiLwrQZv_Lv"
+      ],
+      "context_msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtb6Ib8Wi0tf51Vt1RFkAedO"
+      ]
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 2,
+    "crm_grade": "A",
+    "yes_count": 1,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 1,
+    "dialogue_grade": "C",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtZlskZPiUsx8Qu_Qa1kPZNi",
+    "mAGaFYlKQSKfoe0eyIiGsLtZbdInHRlUVdkftsHO_YjCp",
+    "mAGaFYlKQSKfoe0eyIiGsLtb6Ib8Wi0tf51Vt1RFkAedO",
+    "mAGaFYlKQSKfoe0eyIiGsLtbKwv_UJAtPlUiLwrQZv_Lv",
+    "mAGaFYlKQSKfoe0eyIiGsLtbYB7McVnjtAhpsphtPJU3Y",
+    "mAGaFYlKQSKfoe0eyIiGsLtb5iLsXTvP56s8p83GK41ud",
+    "mAGaFYlKQSKfoe0eyIiGsLtYhHDkFv4OZ3sg-LISMWSjS",
+    "mAGaFYlKQSKfoe0eyIiGsLtYXg8cYHMhbxJXHEKmGMojG",
+    "mAGaFYlKQSKfoe0eyIiGsLtbkzDMfRzaPeUZzF67viUsQ"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "A",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [
+    {
+     "msgid": "mAGaFYlKQSKfoe0eyIiGsLtYXg8cYHMhbxJXHEKmGMojG",
+     "method": "faster_whisper_small_cpu_int8",
+     "source_hash": "67bc6edfc2e8d05165cfe19068db2594040df986c13f32b16b31323533503f6a"
+    }
+   ],
+   "wecom_opening_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtaI9Gthdi6t3QdjejcutbF5",
+    "mAGaFYlKQSKfoe0eyIiGsLtZlskZPiUsx8Qu_Qa1kPZNi",
+    "mAGaFYlKQSKfoe0eyIiGsLtZbdInHRlUVdkftsHO_YjCp",
+    "mAGaFYlKQSKfoe0eyIiGsLtYkr6cHm447zoiYhI92GlA1",
+    "mAGaFYlKQSKfoe0eyIiGsLtZPluQwf4oM2YJFwP8me1Jn",
+    "mAGaFYlKQSKfoe0eyIiGsLtZu-jtQKh5Pws3qEUYl3I0u",
+    "mAGaFYlKQSKfoe0eyIiGsLtb6Ib8Wi0tf51Vt1RFkAedO",
+    "mAGaFYlKQSKfoe0eyIiGsLtbKwv_UJAtPlUiLwrQZv_Lv"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZbdInHRlUVdkftsHO_YjCp"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZlskZPiUsx8Qu_Qa1kPZNi"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZlskZPiUsx8Qu_Qa1kPZNi"
+     ]
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYXg8cYHMhbxJXHEKmGMojG"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbYB7McVnjtAhpsphtPJU3Y",
+      "mAGaFYlKQSKfoe0eyIiGsLtb5iLsXTvP56s8p83GK41ud",
+      "mAGaFYlKQSKfoe0eyIiGsLtbkzDMfRzaPeUZzF67viUsQ"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbKwv_UJAtPlUiLwrQZv_Lv"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtb6Ib8Wi0tf51Vt1RFkAedO",
+      "mAGaFYlKQSKfoe0eyIiGsLtYhHDkFv4OZ3sg-LISMWSjS"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "李龙海",
+  "cust": "池鱼",
+  "key": "2543c46a1096f502fcde34166dee7d39",
+  "clue": 165477,
+  "gb": [
+   "C",
+   "B"
+  ],
+  "n": 319,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgjzX1fulVpG9aaukNr-XFhH",
+     "mAC6JUtHFmIkbH6bQnqjbBgiDmz6ONis2LVMdT0E0oZ_n",
+     "mAC6JUtHFmIkbH6bQnqjbBgiaXlzlSVgSf15tXwe4LlJ2",
+     "mAGaFYlKQSKfoe0eyIiGsLtbYElNugTctOEQ_V-JfC3yh"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtYPcwokn8wmIwiJJxGGEnS5"
+    ],
+    "question_msgids": []
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgiDFOzegCFUEeUPgjj_zqMO"
+    ],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgjV_WJ9r9dXd7c5CTbpA4Gh",
+     "mAC6JUtHFmIkbH6bQnqjbBgg8D2VabnOd8cJB51beboBJ",
+     "mAC6JUtHFmIkbH6bQnqjbBghGfBEveXCoIt2Orl2bJvyE"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBghR4s0fuJ-dSyeBv-0gl51f",
+     "mAC6JUtHFmIkbH6bQnqjbBggucKiHIbsZAkXAtEYXvETt",
+     "mAC6JUtHFmIkbH6bQnqjbBgjSGwCRwuvTJHbd_Fq_rkgd"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": null,
+     "msgids": []
+    },
+    "接受线下": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYPcwokn8wmIwiJJxGGEnS5"
+     ],
+     "context_msgids": []
+    },
+    "职业状态": {
+     "value": true,
+     "msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgiDFOzegCFUEeUPgjj_zqMO"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": null,
+     "msgids": []
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 0,
+   "crm_grade": "C",
+   "yes_count": 2,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 2,
+   "dialogue_grade": "B",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-11-02T14:39:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 165477,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": null,
+      "msgids": []
+     },
+     "接受线下": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtYPcwokn8wmIwiJJxGGEnS5"
+      ],
+      "context_msgids": []
+     },
+     "职业状态": {
+      "value": true,
+      "msgids": [
+       "mAC6JUtHFmIkbH6bQnqjbBgiDFOzegCFUEeUPgjj_zqMO"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": null,
+      "msgids": []
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 0,
+    "crm_grade": "C",
+    "yes_count": 2,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 2,
+    "dialogue_grade": "B",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAC6JUtHFmIkbH6bQnqjbBgjzX1fulVpG9aaukNr-XFhH",
+    "mAC6JUtHFmIkbH6bQnqjbBggdyeY4iixqBJ305cxam7KX",
+    "mAC6JUtHFmIkbH6bQnqjbBgiDmz6ONis2LVMdT0E0oZ_n",
+    "mAC6JUtHFmIkbH6bQnqjbBgjV_WJ9r9dXd7c5CTbpA4Gh",
+    "mAC6JUtHFmIkbH6bQnqjbBggCan1izuv56UVFRiunVXXS",
+    "mAC6JUtHFmIkbH6bQnqjbBgg8D2VabnOd8cJB51beboBJ",
+    "mAC6JUtHFmIkbH6bQnqjbBghGfBEveXCoIt2Orl2bJvyE",
+    "mAC6JUtHFmIkbH6bQnqjbBgiDFOzegCFUEeUPgjj_zqMO",
+    "mAC6JUtHFmIkbH6bQnqjbBghR4s0fuJ-dSyeBv-0gl51f",
+    "mAC6JUtHFmIkbH6bQnqjbBggucKiHIbsZAkXAtEYXvETt",
+    "mAC6JUtHFmIkbH6bQnqjbBgjSGwCRwuvTJHbd_Fq_rkgd",
+    "mAC6JUtHFmIkbH6bQnqjbBghWee1Xyj2d87KpaWF0yVgN",
+    "mAC6JUtHFmIkbH6bQnqjbBgiaXlzlSVgSf15tXwe4LlJ2",
+    "mAGaFYlKQSKfoe0eyIiGsLtYPcwokn8wmIwiJJxGGEnS5",
+    "mAGaFYlKQSKfoe0eyIiGsLtbYElNugTctOEQ_V-JfC3yh"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "C",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAC6JUtHFmIkbH6bQnqjbBgjar-PFJwMbrocpGwG7sNo_",
+    "mAC6JUtHFmIkbH6bQnqjbBgjzX1fulVpG9aaukNr-XFhH",
+    "mAC6JUtHFmIkbH6bQnqjbBggKXpEk6mDhiknFUAxnmFRB",
+    "mAC6JUtHFmIkbH6bQnqjbBggdyeY4iixqBJ305cxam7KX",
+    "mAC6JUtHFmIkbH6bQnqjbBggWbK72u-KWt379SJZ_hZbU",
+    "mAC6JUtHFmIkbH6bQnqjbBgi3rMq8Ifm6nGaBhW_b-7GW",
+    "mAC6JUtHFmIkbH6bQnqjbBgiDmz6ONis2LVMdT0E0oZ_n",
+    "mAC6JUtHFmIkbH6bQnqjbBgiv4DH_ZEdnj40MWn44uhAC"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgjzX1fulVpG9aaukNr-XFhH",
+      "mAC6JUtHFmIkbH6bQnqjbBgiDmz6ONis2LVMdT0E0oZ_n",
+      "mAC6JUtHFmIkbH6bQnqjbBgiaXlzlSVgSf15tXwe4LlJ2",
+      "mAGaFYlKQSKfoe0eyIiGsLtbYElNugTctOEQ_V-JfC3yh"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtYPcwokn8wmIwiJJxGGEnS5"
+     ],
+     "question_msgids": []
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgiDFOzegCFUEeUPgjj_zqMO"
+     ],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgjV_WJ9r9dXd7c5CTbpA4Gh",
+      "mAC6JUtHFmIkbH6bQnqjbBgg8D2VabnOd8cJB51beboBJ",
+      "mAC6JUtHFmIkbH6bQnqjbBghGfBEveXCoIt2Orl2bJvyE"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBghR4s0fuJ-dSyeBv-0gl51f",
+      "mAC6JUtHFmIkbH6bQnqjbBggucKiHIbsZAkXAtEYXvETt",
+      "mAC6JUtHFmIkbH6bQnqjbBgjSGwCRwuvTJHbd_Fq_rkgd"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "莫炼芳",
+  "cust": "C.嘉",
+  "key": "37c9a6bf290ea20bec412b9dcabcf218",
+  "clue": 164581,
+  "gb": [
+   "C",
+   "B"
+  ],
+  "n": 30,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBggc6ZWxICNs70rcZdhm8ngv"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgjJHW9ZRGwauFFvzCRidV3Q"
+    ]
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgjVaTHRj1LvrIqqGJIzKKY0"
+    ],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgjPb34-KTVIGkqBx9T1hH7-"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBgi1bXj8XwNr7kkB-tT6e4Rj"
+    ],
+    "question_msgids": [
+     "mAC6JUtHFmIkbH6bQnqjbBghV3M739QfE2hHb2e0VrbNs"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": null,
+     "msgids": []
+    },
+    "接受线下": {
+     "value": null,
+     "msgids": []
+    },
+    "职业状态": {
+     "value": true,
+     "msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgjVaTHRj1LvrIqqGJIzKKY0"
+     ],
+     "context_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgiqpg7sJi4LeZga07hRXE0H"
+     ]
+    },
+    "训练经历": {
+     "value": true,
+     "msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgi1bXj8XwNr7kkB-tT6e4Rj"
+     ],
+     "context_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBghV3M739QfE2hHb2e0VrbNs"
+     ]
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 0,
+   "crm_grade": "C",
+   "yes_count": 2,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 2,
+   "dialogue_grade": "B",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": false
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": false
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-10-29T15:44:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 164581,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": null,
+      "msgids": []
+     },
+     "接受线下": {
+      "value": null,
+      "msgids": []
+     },
+     "职业状态": {
+      "value": true,
+      "msgids": [
+       "mAC6JUtHFmIkbH6bQnqjbBgjVaTHRj1LvrIqqGJIzKKY0"
+      ],
+      "context_msgids": [
+       "mAC6JUtHFmIkbH6bQnqjbBgiqpg7sJi4LeZga07hRXE0H"
+      ]
+     },
+     "训练经历": {
+      "value": true,
+      "msgids": [
+       "mAC6JUtHFmIkbH6bQnqjbBgi1bXj8XwNr7kkB-tT6e4Rj"
+      ],
+      "context_msgids": [
+       "mAC6JUtHFmIkbH6bQnqjbBghV3M739QfE2hHb2e0VrbNs"
+      ]
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 0,
+    "crm_grade": "C",
+    "yes_count": 2,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 2,
+    "dialogue_grade": "B",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAC6JUtHFmIkbH6bQnqjbBggc6ZWxICNs70rcZdhm8ngv",
+    "mAC6JUtHFmIkbH6bQnqjbBghV3M739QfE2hHb2e0VrbNs",
+    "mAC6JUtHFmIkbH6bQnqjbBgi1bXj8XwNr7kkB-tT6e4Rj",
+    "mAC6JUtHFmIkbH6bQnqjbBgjJHW9ZRGwauFFvzCRidV3Q",
+    "mAC6JUtHFmIkbH6bQnqjbBgjPb34-KTVIGkqBx9T1hH7-",
+    "mAC6JUtHFmIkbH6bQnqjbBgiqpg7sJi4LeZga07hRXE0H",
+    "mAC6JUtHFmIkbH6bQnqjbBgjVaTHRj1LvrIqqGJIzKKY0"
+   ],
+   "problem_types": [
+    "未问清学习动机",
+    "未问清顾虑或门槛",
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "C",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAC6JUtHFmIkbH6bQnqjbBggc6ZWxICNs70rcZdhm8ngv",
+    "mAC6JUtHFmIkbH6bQnqjbBgghtp1Fz8VMhGA8_TuvO6Av",
+    "mAC6JUtHFmIkbH6bQnqjbBgg9FFSCtx9VD2ewxGJU6Z5C",
+    "mAC6JUtHFmIkbH6bQnqjbBggbKjI42WKSX2a0qwO0xiwT",
+    "mAC6JUtHFmIkbH6bQnqjbBghWS8RDFMNcsbc62J0oKA93",
+    "mAC6JUtHFmIkbH6bQnqjbBghV3M739QfE2hHb2e0VrbNs",
+    "mAC6JUtHFmIkbH6bQnqjbBgh4e_zAMeLWdEg_wBM7u0zg",
+    "mAC6JUtHFmIkbH6bQnqjbBgjLuLsJ7AHgd6tYIYav9XKP"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBggc6ZWxICNs70rcZdhm8ngv"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgjJHW9ZRGwauFFvzCRidV3Q"
+     ]
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgjVaTHRj1LvrIqqGJIzKKY0"
+     ],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgjPb34-KTVIGkqBx9T1hH7-"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBgi1bXj8XwNr7kkB-tT6e4Rj"
+     ],
+     "question_msgids": [
+      "mAC6JUtHFmIkbH6bQnqjbBghV3M739QfE2hHb2e0VrbNs"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "staff": "邓成伟",
+  "cust": "太阳刚兴起",
+  "key": "e9a9bb65a2a2bb18236955b10dfca787",
+  "clue": 166848,
+  "gb": [
+   "B",
+   "A"
+  ],
+  "n": 114,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaS2xmPPr1CZ9AVBgtldakE"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbWzNQsOq0U6e6U4SrFi1zX"
+    ]
+   },
+   "接受线下": {
+    "answer_msgids": [],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtab5D5e5Ri3fokYN1lLRJNK",
+     "mAGaFYlKQSKfoe0eyIiGsLtaVPPP7j81eVzVT3Pm3XUM6"
+    ]
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbcNT_PNRZmMZGD82NRo3sK"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+    ],
+    "question_msgids": []
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaS2xmPPr1CZ9AVBgtldakE"
+     ],
+     "context_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbWzNQsOq0U6e6U4SrFi1zX"
+     ]
+    },
+    "接受线下": {
+     "value": null,
+     "msgids": []
+    },
+    "职业状态": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+     ],
+     "context_msgids": []
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 0,
+   "crm_grade": "B",
+   "yes_count": 3,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 1,
+   "dialogue_grade": "A",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-11-09T22:30:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 166848,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaS2xmPPr1CZ9AVBgtldakE"
+      ],
+      "context_msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtbWzNQsOq0U6e6U4SrFi1zX"
+      ]
+     },
+     "接受线下": {
+      "value": null,
+      "msgids": []
+     },
+     "职业状态": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+      ],
+      "context_msgids": []
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 0,
+    "crm_grade": "B",
+    "yes_count": 3,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 1,
+    "dialogue_grade": "A",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtbWzNQsOq0U6e6U4SrFi1zX",
+    "mAGaFYlKQSKfoe0eyIiGsLtaS2xmPPr1CZ9AVBgtldakE",
+    "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi",
+    "mAGaFYlKQSKfoe0eyIiGsLtab5D5e5Ri3fokYN1lLRJNK",
+    "mAGaFYlKQSKfoe0eyIiGsLtaVPPP7j81eVzVT3Pm3XUM6",
+    "mAGaFYlKQSKfoe0eyIiGsLtYxV3V-UvU57mtzw6EvO0qf",
+    "mAGaFYlKQSKfoe0eyIiGsLtbcNT_PNRZmMZGD82NRo3sK"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "B",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtattB4XErlwhfUEqsk9m1WR",
+    "mAGaFYlKQSKfoe0eyIiGsLtZ26Ec_0Vx9Yxt_sufgLcOa",
+    "mAGaFYlKQSKfoe0eyIiGsLtYHpQxZSA8rFXy-NHcXTTAG",
+    "mAGaFYlKQSKfoe0eyIiGsLtbJRXg9cu0a7wdTOuFLnVMg",
+    "mAGaFYlKQSKfoe0eyIiGsLtbWzNQsOq0U6e6U4SrFi1zX",
+    "mAGaFYlKQSKfoe0eyIiGsLtaS2xmPPr1CZ9AVBgtldakE",
+    "mAGaFYlKQSKfoe0eyIiGsLtZeSruLBJcugxvmRzHYBnSP",
+    "mAGaFYlKQSKfoe0eyIiGsLtYntue6PRwEs4-004wmfYd3"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaS2xmPPr1CZ9AVBgtldakE"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbWzNQsOq0U6e6U4SrFi1zX"
+     ]
+    },
+    "接受线下": {
+     "answer_msgids": [],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtab5D5e5Ri3fokYN1lLRJNK",
+      "mAGaFYlKQSKfoe0eyIiGsLtaVPPP7j81eVzVT3Pm3XUM6"
+     ]
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbcNT_PNRZmMZGD82NRo3sK"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaFneN8EnuDqkMqv4nWWRHi"
+     ],
+     "question_msgids": []
+    }
+   }
+  }
+ },
+ {
+  "staff": "邓杰均",
+  "cust": "网不红",
+  "key": "fe62d75020643b0bcbd238ea6288ee4c",
+  "clue": 165838,
+  "gb": [
+   "C",
+   "B"
+  ],
+  "n": 84,
+  "qe": {
+   "想做教练": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaDRFBBd37q16zxtjC1QxcQ"
+    ],
+    "question_msgids": []
+   },
+   "接受线下": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbbmFrwz3w7YQ8F2wIZRk8V"
+    ],
+    "question_msgids": []
+   },
+   "职业状态": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaCgzLfW1elvm4RyuFCwJMc"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtZBG55EgWSqEBfCmBEZijYw",
+     "mAGaFYlKQSKfoe0eyIiGsLta3wiLZ4k9YASSdDlWxa92J"
+    ]
+   },
+   "训练经历": {
+    "answer_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtaoNzaf22umm3ubZTZaqYUM"
+    ],
+    "question_msgids": [
+     "mAGaFYlKQSKfoe0eyIiGsLtbmv6Q-XqWcI5Sii9Uhky_h",
+     "mAGaFYlKQSKfoe0eyIiGsLtZKkKeZWyPxE-QiO58cBPOx"
+    ]
+   }
+  },
+  "gc": {
+   "facts": {
+    "想做教练": {
+     "value": false,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaDRFBBd37q16zxtjC1QxcQ"
+     ],
+     "context_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbb9moIk8sqO2yqF-nUwL9y"
+     ]
+    },
+    "接受线下": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbbmFrwz3w7YQ8F2wIZRk8V"
+     ],
+     "context_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZfyWu0Q6vLmC8sKEdZn4oL"
+     ]
+    },
+    "职业状态": {
+     "value": false,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaCgzLfW1elvm4RyuFCwJMc"
+     ],
+     "context_msgids": []
+    },
+    "训练经历": {
+     "value": true,
+     "msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaoNzaf22umm3ubZTZaqYUM"
+     ],
+     "context_msgids": []
+    }
+   },
+   "direct_d": "",
+   "mismatch": true,
+   "no_count": 2,
+   "crm_grade": "C",
+   "yes_count": 2,
+   "comparable": true,
+   "consistent": false,
+   "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+   "provisional_c": false,
+   "unknown_count": 0,
+   "dialogue_grade": "B",
+   "verification_pending": false
+  },
+  "detail": {
+   "checks": [
+    {
+     "name": "探需不足两问",
+     "passed": true
+    },
+    {
+     "name": "未问清学习动机",
+     "passed": true
+    },
+    {
+     "name": "未问清顾虑或门槛",
+     "passed": true
+    },
+    {
+     "name": "会话与CRM定级不一致",
+     "passed": false
+    }
+   ],
+   "passed": false,
+   "eligible": true,
+   "standard": "四问至少覆盖2项，了解学习动机与顾虑。仅在已确认的答案足以核对 CRM 等级时判定定级一致或不一致。",
+   "clue_date": "2026-11-04T00:00:00+08:00",
+   "metric_id": "Q_S2",
+   "report_id": "2026-11-22_weekly-quality-20261124-contact-stop-v33",
+   "period_end": "2026-11-22",
+   "period_key": "current",
+   "crm_clue_id": 165838,
+   "grade_check": {
+    "facts": {
+     "想做教练": {
+      "value": false,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaDRFBBd37q16zxtjC1QxcQ"
+      ],
+      "context_msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtbb9moIk8sqO2yqF-nUwL9y"
+      ]
+     },
+     "接受线下": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtbbmFrwz3w7YQ8F2wIZRk8V"
+      ],
+      "context_msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtZfyWu0Q6vLmC8sKEdZn4oL"
+      ]
+     },
+     "职业状态": {
+      "value": false,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaCgzLfW1elvm4RyuFCwJMc"
+      ],
+      "context_msgids": []
+     },
+     "训练经历": {
+      "value": true,
+      "msgids": [
+       "mAGaFYlKQSKfoe0eyIiGsLtaoNzaf22umm3ubZTZaqYUM"
+      ],
+      "context_msgids": []
+     }
+    },
+    "direct_d": "",
+    "mismatch": true,
+    "no_count": 2,
+    "crm_grade": "C",
+    "yes_count": 2,
+    "comparable": true,
+    "consistent": false,
+    "rule_version": "chat-crm-grade-20261120-course-scope-v31",
+    "provisional_c": false,
+    "unknown_count": 0,
+    "dialogue_grade": "B",
+    "verification_pending": false
+   },
+   "period_start": "2026-10-26",
+   "anchor_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLtZfyWu0Q6vLmC8sKEdZn4oL",
+    "mAGaFYlKQSKfoe0eyIiGsLtbbmFrwz3w7YQ8F2wIZRk8V",
+    "mAGaFYlKQSKfoe0eyIiGsLtasaExUaIM_NWHEIXiqRUWA",
+    "mAGaFYlKQSKfoe0eyIiGsLtZBG55EgWSqEBfCmBEZijYw",
+    "mAGaFYlKQSKfoe0eyIiGsLtbmv6Q-XqWcI5Sii9Uhky_h",
+    "mAGaFYlKQSKfoe0eyIiGsLtYngG34quvdX43GqH1jMZ3x",
+    "mAGaFYlKQSKfoe0eyIiGsLtbb9moIk8sqO2yqF-nUwL9y",
+    "mAGaFYlKQSKfoe0eyIiGsLtaDRFBBd37q16zxtjC1QxcQ",
+    "mAGaFYlKQSKfoe0eyIiGsLtZKkKeZWyPxE-QiO58cBPOx",
+    "mAGaFYlKQSKfoe0eyIiGsLtaoNzaf22umm3ubZTZaqYUM",
+    "mAGaFYlKQSKfoe0eyIiGsLta3wiLZ4k9YASSdDlWxa92J",
+    "mAGaFYlKQSKfoe0eyIiGsLtaCgzLfW1elvm4RyuFCwJMc"
+   ],
+   "problem_types": [
+    "会话与CRM定级不一致"
+   ],
+   "intention_level": "C",
+   "denominator_rule": "可核实在企微正式建联、当期有实质探需交流的A/B/C线索。其他渠道仅获客仍纳入，福利迁移及已在其他渠道建联的续聊不纳入。",
+   "question_coverage": {
+    "想做教练": true,
+    "接受线下": true,
+    "职业状态": true,
+    "训练经历": true
+   },
+   "attachment_sources": [],
+   "wecom_opening_msgids": [
+    "mAGaFYlKQSKfoe0eyIiGsLta1tseqmWWbIO-7JBlHEG2E",
+    "mAGaFYlKQSKfoe0eyIiGsLtbFXUbEqQZaIrObSBMkBt-p",
+    "mAGaFYlKQSKfoe0eyIiGsLtZD6n8zXfEBVliGgZRKHpdz",
+    "mAGaFYlKQSKfoe0eyIiGsLtai2-9yx5IAkc__F3VZyW2U",
+    "mAGaFYlKQSKfoe0eyIiGsLtYVfgaXuKWJNqmu1F-6Y2H-",
+    "mAGaFYlKQSKfoe0eyIiGsLtbhEiog4Hw_KChvbIx1oVbS",
+    "mAGaFYlKQSKfoe0eyIiGsLtaPr7iG-21HGoLMYiNpAmkb",
+    "mAGaFYlKQSKfoe0eyIiGsLtZc9M6Pvxy53QYGensTedZL"
+   ],
+   "question_coverage_evidence": {
+    "想做教练": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaDRFBBd37q16zxtjC1QxcQ"
+     ],
+     "question_msgids": []
+    },
+    "接受线下": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbbmFrwz3w7YQ8F2wIZRk8V"
+     ],
+     "question_msgids": []
+    },
+    "职业状态": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaCgzLfW1elvm4RyuFCwJMc"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtZBG55EgWSqEBfCmBEZijYw",
+      "mAGaFYlKQSKfoe0eyIiGsLta3wiLZ4k9YASSdDlWxa92J"
+     ]
+    },
+    "训练经历": {
+     "answer_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtaoNzaf22umm3ubZTZaqYUM"
+     ],
+     "question_msgids": [
+      "mAGaFYlKQSKfoe0eyIiGsLtbmv6Q-XqWcI5Sii9Uhky_h",
+      "mAGaFYlKQSKfoe0eyIiGsLtZKkKeZWyPxE-QiO58cBPOx"
+     ]
+    }
+   }
+  }
+ }
+]

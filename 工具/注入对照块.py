@@ -35,6 +35,7 @@ XF_CSS = """
 
 /* ---------- 完整版：两栏并排，各自滚动 ---------- */
 .xfcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.xfcols.one{grid-template-columns:1fr}
 .xfcol{border:1px solid var(--line);border-radius:12px;padding:12px 13px 13px;background:#FCFBF8;
   display:flex;flex-direction:column;min-width:0}
 .xfcol.bad{background:#FDF8F6;border-color:#F0DAD3}
@@ -179,7 +180,8 @@ CSS = """
   background:#FAF0ED;border:1px solid #F0DAD3;border-radius:999px;padding:2px 9px;line-height:17px}
 .xref-hd .xtt{font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:.01em}
 .xref-hd .xtt em{font-style:normal;color:#A33F31;font-family:var(--mono);font-size:14px}
-.xref-hd .xn{margin-left:auto;font-size:11.5px;color:var(--ink3);line-height:1.5;text-align:right}
+.xref-hd .xn{margin-left:auto;font-size:11.5px;color:var(--ink3);line-height:1.5;text-align:right;
+  max-width:58%;flex:0 1 auto}
 .xref-body{margin-top:16px}
 
 /* ---------- 单组：一张白卡 ---------- */
@@ -203,6 +205,8 @@ CSS = """
 
 /* ---------- 两栏 ---------- */
 .xr-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* 单栏时别铺满：气泡是左右分开排的，一栏拉到 1100px 中间全是空 */
+.xr-cols.only{grid-template-columns:1fr;max-width:720px;margin:0 auto}
 .xr-col{border:1px solid var(--line);border-radius:12px;padding:15px 16px 16px;
   background:#FCFBF8;display:flex;flex-direction:column;min-width:0}
 .xr-col.bad{background:#FDF8F6;border-color:#F0DAD3}
@@ -212,6 +216,11 @@ CSS = """
 .xr-col.bad h3{color:#A33F31}
 .xr-col.good h3{color:#0E9F6E}
 .xr-col h3 span{font-weight:400;letter-spacing:0;color:var(--ink3);font-size:12.5px}
+/* 「✓ 已成交」：正例是不是真成交，决定了老师敢不敢照着讲。
+   目录名不作数（里面混着退单的），所以每一组都按原文核过再标，鼠标悬停给出依据。 */
+.xr-col h3 .xr-deal{background:#E6F9F1;color:#0B7A55;border:1px solid #7FC4AE;border-radius:999px;
+  padding:1px 8px 2px;font-size:11.5px;font-weight:700;letter-spacing:.02em;cursor:help;
+  font-weight:700;white-space:nowrap}
 
 /* ---------- 气泡（微信观感） ---------- */
 .xr-ms{margin-top:12px;display:flex;flex-direction:column;gap:10px}
@@ -266,6 +275,25 @@ CSS = """
 
 STAGE = {1: ("①形态", "#2563EB"), 2: ("②出口", "#0E9F6E"), 3: ("③落点", "#D97706")}
 STAGE_TXT = {1: "形态", 2: "出口", 3: "落点"}
+
+
+def stage_from_tags(defs, circ=None):
+    """组卡头的阶段 chip（「①形态」那种）也要跟着 tags_def 走。
+
+    定级探需的三个要点是「4 问 / 动机与顾虑 / 时间与资金门槛」，沿用价值传递
+    写死的「形态/出口/落点」就串味了——老师会以为这页也在讲形态。配置里写了
+    tags_def 就用它重建，没写（接通页四要件）还按原样。
+    """
+    out = {}
+    for k, val in (defs or {}).items():
+        try:
+            i = int(k)
+        except (TypeError, ValueError):
+            continue
+        name = str(val[0]) if val else ""
+        color = str(val[1]) if len(val) > 1 else "#8C949F"
+        out[i] = ((circ or {}).get(k, "") + name, color)
+    return out or dict(STAGE)
 
 
 def esc(s):
@@ -354,7 +382,7 @@ def modes_html(c, nmap):
     nb, ng = (nmap or {}).get(c.get("no", ""), (0, 0))
     if not nb and not ng:
         return ""
-    slim = len(c["bad"]["msgs"]) + len(c["good"]["msgs"])
+    slim = len((c.get("bad") or {}).get("msgs") or []) + len(c["good"]["msgs"])
     return ('<div class="xrmodes">'
             '<button type="button" class="xrmode on" data-xmode="slim">要点版<b>%d</b>条</button>'
             '<button type="button" class="xrmode" data-xmode="full">完整版<b>%d</b>条</button>'
@@ -365,6 +393,20 @@ def modes_html(c, nmap):
 TAG_DEF = {"1": ("自我介绍", "#2563EB", "#E8EFFF"), "2": ("称呼客户", "#0E9F6E", "#E6F9F1"),
            "3": ("说明来意", "#D97706", "#FFF4DF"), "4": ("客户回应", "#7C3AED", "#F2EBFE")}
 CIRC = {"1": "①", "2": "②", "3": "③", "4": "④"}
+# 完整版右栏的来源说明：各页说的不是同一份材料，配置里 src_note 可改
+SRC_NOTE = "《价值传递》案例原文"
+
+
+def js_tag_lines():
+    """按当前 TAG_DEF / CIRC 生成 JS 里的 TG、TN 两行。
+
+    这样「4 问 / 动机与顾虑 / 门槛」这类别的阶段口径，也能正确显示在
+    完整版那一栏的标签上，不用另抄一份 JS。默认（四要件）生成结果与原字面量一致。
+    """
+    tg = ", ".join("'%s': ['%s', '%s', '%s']" % (k, TAG_DEF[k][1], CIRC.get(k, ""), TAG_DEF[k][2])
+                   for k in sorted(TAG_DEF))
+    tn = ", ".join("'%s': '%s'" % (k, TAG_DEF[k][0]) for k in sorted(TAG_DEF))
+    return "  var TG = { %s };" % tg, "  var TN = { %s };" % tn
 
 
 def band_html(nt):
@@ -417,6 +459,27 @@ def full_html(c, nmap):
     if not nb and not ng:
         return ""
     g = c["good"]
+    if not nb:
+        # 只放正例的组：完整版只有右栏，铺满整个宽度。
+        # 不画空的左栏 —— 会让人以为数据没取到
+        return (
+            '<div class="xfwrap" data-xmode-pane="full" hidden>\n'
+            '<div class="xfcols one">\n'
+            '<div class="xfcol good">\n'
+            '<div class="xfchd"><b>做对的样子</b><span>%s · 完整 %d 条</span>%s'
+            '<button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>\n'
+            '%s'
+            '<div class="xfchat" data-xside="good"></div>\n'
+            '<p class="xffoot">来源：%s · 与本页上方卡片同源</p>\n'
+            '<p class="xfnote"><b>好在　</b>%s</p>\n'
+            '</div>\n'
+            '</div>\n'
+            '<p class="xflegend"><i class="l1"></i>黄框＝卡里用到的原话'
+            '<i class="l2"></i>红／绿粗框＝卡里标出的那句</p>\n'
+            '</div>'
+            % (esc(g.get("case", "")), ng, deal_badge(g), tags_legend(c), esc(SRC_NOTE),
+               esc(g.get("point", "")))
+        )
     return (
         '<div class="xfwrap" data-xmode-pane="full" hidden>\n'
         '<div class="xfcols">\n'
@@ -429,11 +492,11 @@ def full_html(c, nmap):
         '<p class="xfvd">%s</p>\n'
         '</div>\n'
         '<div class="xfcol good">\n'
-        '<div class="xfchd"><b>做对的样子</b><span>%s · 完整 %d 条</span>'
+        '<div class="xfchd"><b>做对的样子</b><span>%s · 完整 %d 条</span>%s'
         '<button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>\n'
         '%s'
         '<div class="xfchat" data-xside="good"></div>\n'
-        '<p class="xffoot">来源：《价值传递》案例原文 · 与本页上方卡片同源</p>\n'
+        '<p class="xffoot">来源：%s · 与本页上方卡片同源</p>\n'
         '<p class="xfnote"><b>好在　</b>%s</p>\n'
         '</div>\n'
         '</div>\n'
@@ -442,8 +505,19 @@ def full_html(c, nmap):
         '</div>'
         % (nb, esc(c["bad"].get("point", "")),
            verdict_html(c["bad"].get("verdict", "")),
-           esc(g.get("case", "")), ng, tags_legend(c), esc(g.get("point", "")))
+           esc(g.get("case", "")), ng, deal_badge(g), tags_legend(c), esc(SRC_NOTE),
+           esc(g.get("point", "")))
     )
+
+
+def deal_badge(g):
+    """「✓ 已成交」小徽章。good.deal 写的是成交依据，悬停可见。
+    不写就不标 —— 没核过的案例不能默认打勾。"""
+    d = (g or {}).get("deal")
+    if not d:
+        return ""
+    tip = d if isinstance(d, str) else "已按聊天原文确认成交"
+    return '<span class="xr-deal" title="%s">✓ 已成交</span>' % esc(tip)
 
 
 def item_html(c, nmap=None):
@@ -451,50 +525,88 @@ def item_html(c, nmap=None):
     g = c["good"]
     lv = c.get("level") or ""
     lv_html = ('<span class="xr-lv"><i>意向</i>%s</span>' % esc(lv)) if lv else ""
+    # 定级探需的 type 与阶段名同义（「4 问」/「动机与顾虑」/「时间与资金门槛」），
+    # 和右边那个 chip 撞在一起就成了「4 问 × ①4 问」。同义时只留 chip。
+    type_txt = (c.get("type") or "").strip()
+    if type_txt and no and type_txt == no[1:]:
+        type_txt = ""
+    type_html = ('<span class="xr-type">%s</span>' % esc(type_txt)) if type_txt else ""
+    # good.deal 写了就标「✓ 已成交」，写的内容是成交依据（悬停可见）。
+    # 不写就不标 —— 老页面（价值传递）没核过成交，不能默认打勾。
+    deal_html = deal_badge(g)
+
+    good_col = ('<div class="xr-col good"><h3>做对的样子 <span>%s · %s</span>%s</h3>\n'
+                '%s\n'
+                '<p class="xr-note"><b>好在　</b>%s</p></div>\n'
+                % (esc(g.get("case", "")), esc(g.get("by", "")), deal_html,
+                   msgs_html(g["msgs"], "good", g.get("notes"), g.get("tags")),
+                   esc(g.get("point", ""))))
+
+    # 只放正例的组（补进来的四问成交案例）：没有配套反例，左栏空着不如不画，
+    # 一栏铺满反而好读。配置里写 only_good: true 走这条。
+    only = bool(c.get("only_good"))
+    if only:
+        cols = '<div class="xr-cols only" data-xmode-pane="slim">\n' + good_col + '</div>\n'
+        scene = ('<p class="xr-scene">同样的处境：<b>%s</b></p>\n'
+                 % esc(scene_txt(c.get("scene", "")))) if c.get("scene") else ""
+    else:
+        cols = ('<div class="xr-cols" data-xmode-pane="slim">\n'
+                '<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 系统判定关联原话</span></h3>\n'
+                '%s\n'
+                '<p class="xr-note"><b>问题在哪　</b>%s</p>\n'
+                '<p class="xr-vd">%s</p></div>\n'
+                % (msgs_html(c["bad"]["msgs"], "bad"), esc(c["bad"].get("point", "")),
+                   verdict_html(c["bad"].get("verdict", ""))) + good_col + '</div>\n')
+        scene = ('<p class="xr-scene">同样的处境：<b>%s</b></p>\n'
+                 % esc(scene_txt(c.get("scene", ""))))
+
     return (
         '<article class="xr" data-xno="%s">\n'
-        '<div class="xr-h"><span class="xr-no">%s</span><span class="xr-type">%s</span>'
+        '<div class="xr-h"><span class="xr-no">%s</span>%s'
         '<span class="xr-who">%s × %s</span><span class="xr-st" style="background:%s">%s</span>'
         '<span class="xr-meta">%s</span></div>\n'
-        '<p class="xr-scene">同样的处境：<b>%s</b></p>\n'
+        '%s'
         '%s\n'
-        '<div class="xr-cols" data-xmode-pane="slim">\n'
-        '<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 系统判定关联原话</span></h3>\n'
-        '%s\n'
-        '<p class="xr-note"><b>问题在哪　</b>%s</p>\n'
-        '<p class="xr-vd">%s</p></div>\n'
-        '<div class="xr-col good"><h3>做对的样子 <span>%s · %s</span></h3>\n'
-        '%s\n'
-        '<p class="xr-note"><b>好在　</b>%s</p></div>\n'
-        '</div>\n'
-        '%s\n'
+        '%s'
+        '%s'
         '<p class="xr-jg"><b>记这一句</b>%s</p>\n'
         '</article>'
-        % (esc(c.get("no", "")), esc(c.get("no", "")), esc(c.get("type", "")),
+        % (esc(c.get("no", "")), esc(c.get("no", "")), type_html,
            "招生老师", "客户",   # 对外页面不出现真实姓名，配置里的原名保留用于溯源
            color, esc(no), lv_html,
-           esc(scene_txt(c.get("scene", ""))),
+           scene,
            modes_html(c, nmap),
-           msgs_html(c["bad"]["msgs"], "bad"), esc(c["bad"].get("point", "")),
-           verdict_html(c["bad"].get("verdict", "")),
-           esc(g.get("case", "")), esc(g.get("by", "")),
-           msgs_html(g["msgs"], "good", g.get("notes"), g.get("tags")), esc(g.get("point", "")),
+           cols,
            full_html(c, nmap),
            esc(c.get("judge", "")))
     )
 
 
-def block_html(label, sales, groups, nmap=None, off=None):
-    head = ('本期有 <em>%d</em> 条没讲对，正好是这个案例讲对的地方' % len(groups))
+NOTE_DEFAULT = "编号沿用《正反对照》页 · 每组可切「完整版」左右并排对照"
+
+
+def block_html(label, sales, groups, nmap=None, off=None, note=None, head=None, head_case=None, tag="对照"):
+    """head：块头标题，缺省是「本期有 N 条没讲对…」；可写 {n} 占位。
+    head_case：块头右侧那行小字，给了就整行替换（不写「本页案例：X」那种）。
+    为什么要有这两个：有的页面（方案报价）对照块是**独立追加**的，正例不是本页那张卡，
+    再写「本页案例：赵先生」会指错人。"""
+    head = (head or "本期有 <em>{n}</em> 条没讲对，正好是这个案例讲对的地方").replace("{n}", str(len(groups)))
     items = "\n".join(
         ("<!--\n%s\n-->" % item_html(c, nmap)) if (off and c.get("no") in off) else item_html(c, nmap)
         for c in groups)
+    # 块头右侧那行小字按阶段配置走：定级探需/方案报价说的不是「编号沿用」那套。
+    # 配置里的 head_note 由我们自己写，允许带 <br>，所以原样输出。
+    if head_case is not None:
+        xn = str(head_case)
+    else:
+        xn = ((note or "").strip() or esc(NOTE_DEFAULT)).replace("\n", "")
+        xn = "本页案例：%s（%s）<br>%s" % (esc(label), esc(sales or ""), xn)
     return """<section class="xref %s" data-for="%s">
-<div class="xref-hd"><span class="xt">对照</span><span class="xtt">%s</span><span class="xn">本页案例：%s（%s）<br>编号沿用《正反对照》页 · 每组可切「完整版」左右并排对照</span></div>
+<div class="xref-hd"><span class="xt">%s</span><span class="xtt">%s</span><span class="xn">%s</span></div>
 <div class="xref-body">
 %s
 </div>
-</section>""" % (MARK, esc(label), head, esc(label), esc(sales or ""), items)
+</section>""" % (MARK, esc(label), tag, head, xn, items)
 
 
 XF_JS = r"""
@@ -541,7 +653,15 @@ XF_JS = r"""
         out.push('<div class="xf-band xf-note" style="color:' + NC[0] + ';background:' + (NC[2] || '#F2F2F2')
           + ';border-left-color:' + NC[0] + '"><b>' + NC[1] + '</b> ' + esc(NB[i].t) + '</div>');
       }
-      if (m[0] === 'band') { out.push('<div class="xf-band">' + esc(m[2]) + '</div>'); continue; }
+      /* band 伪消息：[band, '', 文本, 字色, 底色]。定级核对那两条要按四问的
+         红／绿分色，老数据没有 3、4 位，走默认样式，行为不变。 */
+      if (m[0] === 'band') {
+        var bc = m[3] || '', bb = m[4] || '';
+        out.push('<div class="xf-band"' + (bc ? ' style="color:' + esc(bc)
+          + ';border-left-color:' + esc(bc) + ';background:' + esc(bb || 'rgba(255,255,255,.72)') + '"' : '')
+          + '>' + esc(m[2]) + '</div>');
+        continue;
+      }
       var day = String(m[1] || '').slice(0, 5);
       if (day && day !== lastDay) {
         /* t.lab 可选：按天给「10 月 7 日 周三 · 建联 → 讲证书」这种带标题的日头。
@@ -634,9 +754,12 @@ XF_JS = r"""
     // 长记录（整条线索，如接通页 242 条）：回到开头 —— 硬居中会把日头和第一天开头挤出去，
     // 读者反而不知道从哪看起；要对齐到某一句用栏里的「跳到对照处」。
     var chats = card.querySelectorAll('.xfchat');
+    /* 定级核对那两条是单栏、跨好几天 —— 居中到某一句会把开头和日头挤出去，
+       这里一律从头读；要对齐到四问落点用栏里的「跳到四问落点」。 */
+    var gz = card.closest('#gradezone');
     for (var k = 0; k < chats.length; k++) {
       var ch = chats[k];
-      if (ch.querySelectorAll('.xf-r').length > 60) { ch.scrollTop = 0; continue; }
+      if (gz || /^P\d/.test(no) || ch.querySelectorAll('.xf-r').length > 60) { ch.scrollTop = 0; continue; }
       center(ch, ch.querySelector('.hit2') || ch.querySelector('.hit1'), false);
     }
     // 切完把「切换条 + 两栏」框进一屏：以切换条为锚，不用再上下找
@@ -702,7 +825,8 @@ def resolve_tags(c, full):
         for idx in range(a - 1, b):
             if idx >= len(msgs):
                 break
-            txt = (msgs[idx].get("x") or "").strip()
+            # 显示版可能被截断（多行合并成两句），定位要用 raw 里的原文
+            txt = (msgs[idx].get("raw") or msgs[idx].get("x") or "").strip()
             if not txt:
                 continue
             if idx in seen_at:            # 同一句再挂第二个号，直接用上次算出的下标
@@ -752,7 +876,7 @@ def resolve_notes(c, full):
         a = int(nt.get("a", 0) or 0)
         if k not in TAG_DEF or a < 1 or a > len(msgs):
             continue
-        txt = (msgs[a - 1].get("x") or "").strip()
+        txt = (msgs[a - 1].get("raw") or msgs[a - 1].get("x") or "").strip()
         if not txt:
             continue
         hit = None
@@ -785,14 +909,48 @@ def resolve_note_tags(c, full):
     return resolve_tags(fake, full)
 
 
+def apply_order_fix(m, pairs):
+    """把 A 那条挪到 B 那条之后。pairs 是 [(A片段, B片段), …]。
+    库里同一分钟内的消息顺序不可靠（按入库顺序排，不按真实发送顺序），
+    常见「客户已经答了、老师才问」。这里按配置逐条人工校对，不做自动排序：
+    自动判断「谁是回答」误判太多，会把正常的追问也打乱。"""
+    ids = list(range(len(m)))        # 跟着消息一起挪，用来把 marks 的下标重映射回去
+    for a, b in pairs or []:
+        ia = next((i for i, x in enumerate(m) if x[0] in ("s", "c") and a in (x[2] or "")), None)
+        if ia is None:
+            continue
+        item, iid = m.pop(ia), ids.pop(ia)
+        ib = next((i for i, x in enumerate(m) if x[0] in ("s", "c") and b in (x[2] or "")), None)
+        if ib is None:
+            m.insert(ia, item)      # 定位不到就放回原位，不要凭空丢一条
+            ids.insert(ia, iid)
+            continue
+        m.insert(ib + 1, item)
+        ids.insert(ib + 1, iid)
+    return {iid: pos for pos, iid in enumerate(ids)}
+
+
+def remap_marks(marks, remap):
+    """order_fix 挪了消息，marks 里存的旧下标要跟着挪，否则标绿会挂到别人身上。
+    bad 的 marks 是 [[i, 1|2], …]；good 的是 {组号: [[i, 1|2], …]}。"""
+    if not remap:
+        return marks
+    def one(seq):
+        return [[remap.get(int(i), i), f] for i, f in (seq or [])]
+    if isinstance(marks, dict):
+        return {k: one(v) for k, v in marks.items()}
+    return one(marks)
+
+
 def build_payload(cfg, data):
     """配置 + 完整记录 → (每组的条数, 完整版要用的数据)。
     主页面注入和独立页生成共用这一份，口径不会分叉。"""
     nmap, payload = {}, {"bad": {}, "good": {}, "groups": {}}
     if not data:
         return nmap, payload
+    ofix = cfg.get("order_fix") or {}
     for idx, c in enumerate(cfg["cases"], 1):
-        b = (data.get("bad") or {}).get(c["id"])
+        b = (data.get("bad") or {}).get(c.get("id") or "")   # 补进来的正例组没有 id
         g = (data.get("good") or {}).get(c["good"]["case"])
         nmap[c.get("no")] = ((b or {}).get("n", 0), (g or {}).get("n", 0))
         # 键不用线索号：对外分享的页面里不能出现系统线索 ID
@@ -802,13 +960,19 @@ def build_payload(cfg, data):
             "type": c.get("type", ""),
         }
         if b:
-            payload["bad"][bkey] = {"n": b["n"], "m": b["m"], "marks": b.get("marks", [])}
+            mb = [list(x) for x in b["m"]]
+            rm = apply_order_fix(mb, (ofix.get("bad") or {}).get(str(c.get("no"))))
+            payload["bad"][bkey] = {"n": b["n"], "m": mb,
+                                    "marks": remap_marks(b.get("marks", []), rm)}
     # 不能用 set：跨进程 hash 随机化会让 JSON 键序每次都变，破坏幂等
     for lab in dict.fromkeys(c["good"]["case"] for c in cfg["cases"]):
         g = (data.get("good") or {}).get(lab)
         if g:
+            mg = [list(x) for x in g["m"]]
+            rm = apply_order_fix(mg, (ofix.get("good") or {}).get(lab))
             # marks 按组号索引：同一案例被多组引用，各标各的
-            payload["good"][lab] = {"n": g["n"], "m": g["m"], "marks": g.get("marks", {})}
+            payload["good"][lab] = {"n": g["n"], "m": mg,
+                                    "marks": remap_marks(g.get("marks", {}), rm)}
     return nmap, payload
 
 
@@ -838,10 +1002,25 @@ def apply_tags(cfg, payload):
 def tail_block(payload):
     """数据 + 脚本，整块挂在 </body> 前。不再有弹层 DOM —— 完整版就在卡片里。"""
     js = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    body = ('<script type="application/json" id="xfData">' + js + "</script>\n" + XF_JS)
+    js_src = XF_JS
+    if globals().get("JS_TAGS_OVERRIDE"):
+        tg, tn = js_tag_lines()
+        js_src = re.sub(r"  var TG = \{.*?\};", tg.replace("\\", "\\\\"), js_src, count=1, flags=re.S)
+        js_src = re.sub(r"  var TN = \{.*?\};", tn.replace("\\", "\\\\"), js_src, count=1, flags=re.S)
+    body = ('<script type="application/json" id="xfData">' + js + "</script>\n" + js_src)
     # 内容里不许出现 --> ，否则会把外层注释提前闭合（卡片正文本身就在注释里）
     assert "-->" not in js, "数据里出现了 --> ，会把外层注释提前闭合"
     return DATA_B + "\n" + body + "\n" + DATA_E, len(js.encode("utf-8"))
+
+
+def inside_comment(page, pos):
+    """这个位置是不是落在 <!-- --> 里面。
+    有卡片把整块 <figure> 注释掉了（定级探需 m1 的「原文 · 整段聊天记录」），
+    往里插东西等于白插，所以插之前要先问一句。"""
+    for m in re.finditer(r"<!--.*?-->", page, re.S):
+        if m.start() < pos < m.end():
+            return True
+    return False
 
 
 def commented_nos(page):
@@ -889,12 +1068,20 @@ def strip_old(page):
         a, b = i, j + len(CSS_E)
         # 标记有时包着一整个 <style>（接通页就是这么插的），连标签一起去掉，
         # 否则每重跑一次就多一对空 <style>，而且标记文字会漏到页面上。
-        if page[:a].rstrip().endswith("<style>"):
-            a -= len("<style>")
+        # 注意：<style> 与标记之间常隔着换行，按 rstrip 后的真实长度定位，
+        # 不能直接减 7 —— 差一个字符就会在页面上留下一个孤零零的「<」。
+        head = page[:a].rstrip()
+        wrap = head.endswith("<style>")
+        if wrap:
+            a = len(head) - len("<style>")
         tail = page[b:]
         lead = len(tail) - len(tail.lstrip())
         if tail.lstrip().startswith("</style>"):
             b += lead + len("</style>")
+            # 注入时补的是 "\n</style>\n"，这个尾巴上的换行也得一起删，
+            # 否则每重跑一次就在 </head> 前多攒一个空行（实测每次 +1 字节）。
+            if wrap and page[b:b + 1] == "\n":
+                b += 1
         page = page[:a] + page[b:]
     page = _cut(page, DATA_B, DATA_E)
     page = _cut(page, LEGACY_B, LEGACY_E)      # 抽屉版留下的旧块
@@ -943,11 +1130,16 @@ def main():
     v = json.load(io.open(a.vcfg, encoding="utf-8"))
     # 标签口径按配置走：接通页是四要件，价值传递是形态/出口/落点三项。
     # 配置没写就用本文件顶上的默认（四要件）——接通页走的是这条。
+    if x.get("src_note"):
+        globals()["SRC_NOTE"] = x["src_note"]
     if x.get("tags_def"):
         TAG_DEF = {k: tuple(val) for k, val in x["tags_def"].items()}
         globals()["TAG_DEF"] = TAG_DEF
+        globals()["JS_TAGS_OVERRIDE"] = True
         if x.get("tags_circ"):
             globals()["CIRC"] = dict(x["tags_circ"])
+        # 组卡头的阶段 chip 一起换口径，否则定级探需会顶着「①形态」的标签
+        globals()["STAGE"] = stage_from_tags(TAG_DEF, globals().get("CIRC"))
     # 案例顺序 → article id（m1 起），标签允许全角/半角括号差异
     idx = {}
     for i, cs in enumerate(v["cases"], 1):
@@ -966,10 +1158,16 @@ def main():
               % (len(off), "／".join(sorted(off))))
     pages = strip_old(pages)
 
-    # CSS 注入到最后一个 </style> 前
+    # CSS 注入到最后一个 </style> 前；页面上没有内联样式（老页走 assets/*.css）时，
+    # 自己在 </head> 前补一块，别整页崩在断言上。
     k = pages.rfind("</style>")
-    assert k > 0
-    pages = pages[:k] + CSS_B + CSS + XF_CSS + CSS_E + pages[k:]
+    if k > 0:
+        pages = pages[:k] + CSS_B + CSS + XF_CSS + CSS_E + pages[k:]
+    else:
+        h = pages.rfind("</head>")
+        assert h > 0, "页面里既没有 </style> 也没有 </head>"
+        pages = (pages[:h] + "<style>\n" + CSS_B + CSS + XF_CSS + CSS_E
+                 + "\n</style>\n" + pages[h:])
 
     by_case = {}
     for c in x["cases"]:
@@ -995,6 +1193,22 @@ def main():
     def _norm(s):
         return re.sub(r"[（）()·\s]", "", s)
 
+    def art_end(page, s):
+        """从 <article ...> 起做 depth 配对，返回闭合标签末尾位置。
+        卡里嵌着对照区（每组又是 <article class="xr">），取第一个 </article> 会插进卡内部。"""
+        depth = 0
+        for m in re.finditer(r"<article\b|</article>", page[s:]):
+            if m.group(0).startswith("</"):
+                depth -= 1
+                if depth == 0:
+                    return s + m.end()
+            else:
+                depth += 1
+        return -1
+
+    def note_of(groups, x):
+        return next((g.get("head_note") for g in groups if g.get("head_note")), x.get("head_note"))
+
     def find_aid(page, label):
         """按卡片里的「客户「XXX」」定位所属 article id。
         不能用配置顺序推 mN —— 卡片被删过之后编号不连续（m1/m5/m6/m7）。
@@ -1010,28 +1224,102 @@ def main():
         return None
 
     report = []
-    for case, groups in by_case.items():
-        aid = find_aid(pages, case)
-        if not aid:
-            report.append((case, "未匹配到案例", 0))
-            continue
+    pending = {}
+    # 两种挂法：
+    #   ① 默认 —— 按 good.case 找到本页那张卡，插在卡里（价值传递/定级探需都是这样）；
+    #   ② append —— 正例不在这页的卡上（方案报价：正例来自成交案例库），
+    #      就把配置里的 blocks 依次拼起来，追加到指定卡之后，块头文案走 head/head_case。
+    if x.get("append_after_article"):
+        aid = x["append_after_article"]
         s = pages.find('<article id="%s"' % aid)
-        if s < 0:
-            report.append((case, "页面找不到 %s" % aid, 0))
-            continue
-        # 插在卡片 <figure> 内的末尾：卡片被整块注释时，对照块跟着一起藏，
-        # 以后取消注释会一起回来；卡片正常时它就长在卡片底部。
-        e = pages.find("</figure>", s)
-        if e < 0 or e > pages.find("</article>", s):
-            e = pages.find("</article>", s)
-            where = "article"
-        else:
-            where = "figure"
-        blk = block_html(case, sales.get(case, "") or sales.get(case.replace("·", "（") + "）", ""),
-                         groups, nmap, off)
-        pages = pages[:e] + blk + pages[e:]
-        hidden = pages.rfind("<!--", 0, e) > pages.rfind("-->", 0, e)
-        report.append((case, aid, len(groups), where, hidden))
+        assert s > 0, '追加位置：页面上找不到 <article id="%s">' % aid
+        e = art_end(pages, s)
+        assert e > 0, '追加位置：%s 没有闭合' % aid
+        outs, n = [], 0
+        for b in x.get("blocks") or []:
+            key = b.get("key") or b.get("label")
+            gs = [c for c in x["cases"] if c.get("block") == key]
+            if not gs:
+                continue
+            outs.append(block_html(b.get("label", ""), "", gs, nmap, off,
+                                   note=x.get("head_note"),
+                                   head=b.get("head"), head_case=b.get("head_case")))
+            n += len(gs)
+        pages = pages[:e] + "\n" + "\n".join(outs) + pages[e:]
+        report.append(("追加对照区", aid, n, "article", False))
+        print("  追加 %d 个对照区 / %d 组，挂在 %s 之后" % (len(outs), n, aid))
+    else:
+        for case, groups in by_case.items():
+            # 正例不在本页卡上时（成交案例库里的新面孔），配置用 default_article 指定挂到哪张卡
+            # 挂载点优先级：页面上有这张卡就插卡里 → 组里指定的 default_article → 配置全局
+            aid = (find_aid(pages, case)
+                   or next((g.get("default_article") for g in groups if g.get("default_article")), None)
+                   or x.get("default_article"))
+            if not aid:
+                report.append((case, "未匹配到案例", 0))
+                continue
+            s = pages.find('<article id="%s"' % aid)
+            if s < 0:
+                report.append((case, "页面找不到 %s" % aid, 0))
+                continue
+            if not find_aid(pages, case):
+                # 借挂的卡：不在这里插，先攒起来——同插一个位置会让后插的跑到前面（倒序）
+                # 只有正例的组（only_good）不能写「本期有 N 条没讲对」，它压根没配反例；
+                # 块头右侧也别留「本页案例：XXX（）」那个空括号
+                only = all(g.get("only_good") for g in groups)
+                # 块头默认文案是按 ① 4 问写的，② 动机与顾虑的组在配置里用 head 覆盖
+                only_head = next((g.get("head") for g in groups if g.get("head")), None) \
+                    or "这组只放正例，没有配反例：四问问全的一个成交案例"
+                pending.setdefault(aid, []).append(
+                    (block_html(case, "", groups, nmap, off,
+                                note=note_of(groups, x),
+                                head=(only_head if only else
+                                      next((g.get("head") for g in groups if g.get("head")), None)),
+                                tag=("正例" if only else "对照"),
+                                # 借挂的卡本来就不在页面上，写「本页案例：XXX（）」只会多个空括号
+                                head_case=note_of(groups, x)),
+                     case, len(groups), groups[0].get("no")))
+                continue
+            # 插在卡片 <figure> 内的末尾：卡片被整块注释时，对照块跟着一起藏，
+            # 以后取消注释会一起回来；卡片正常时它就长在卡片底部。
+            #
+            # 但有的卡片把「原文 · 整段聊天记录」那整块 <figure> 注释掉了（定级探需 m1 就是），
+            # 直接找第一个 </figure> 会插进注释里 —— 插进去等于没插，页面上一个字都看不到。
+            # 所以只认注释之外的那个 </figure>，一个都没有就退回插在 </article> 前。
+            a_end = pages.find("</article>", s)
+            e, where = a_end, "article"
+            for m in re.finditer(r"</figure>", pages[s:a_end]):
+                p0 = s + m.start()
+                if not inside_comment(pages, p0):
+                    e, where = p0, "figure"
+            note = note_of(groups, x)
+            blk = block_html(case, sales.get(case, "") or sales.get(case.replace("·", "（") + "）", ""),
+                             groups, nmap, off, note=note)
+            hidden = inside_comment(pages, e)
+            pages = pages[:e] + blk + pages[e:]
+            report.append((case, aid, len(groups), where, hidden))
+
+        # 借挂的组：按配置顺序一次拼好，插到那张卡真正的末尾
+        # 借挂的组：按配置顺序一次拼好，插到那张卡真正的末尾。
+        # sep_html：专题分隔块，插在 sep_before 那组之前（配置里的组号）。
+        # 它也用 class="xref xref-auto"，所以重跑时会被 strip_old 一起清掉重建。
+        sep = x.get("sep_html") or ""
+        sep_before = str(x.get("sep_before") or "")
+        for aid, items in pending.items():
+            s0 = pages.find('<article id="%s"' % aid)
+            e = art_end(pages, s0)
+            buf, done = [], False
+            for b, c, n, no in items:
+                if sep and not done and str(no) == sep_before:
+                    buf.append(sep)
+                    done = True
+                buf.append(b)
+            if sep and not done and not any(str(x[3]) == sep_before
+                                            for y in pending.values() for x in y):
+                print("  ! 专题分隔：配置里的组号 %s 不在任何借挂组里，未插入" % sep_before)
+            pages = pages[:e] + "".join(buf) + pages[e:]
+            for b, c, n, no in items:
+                report.append((c, aid + "(借挂)", n, "article-end", False))
 
     # ---------- 数据与脚本：一份，挂在 </body> 前 ----------
     if data:
