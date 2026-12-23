@@ -1,0 +1,88 @@
+/* ========== 判分口径 · 常驻参照条 ==========
+   作用：hero 里那三张口径卡滑出视口后，三句话固定跟到正文旁边，读到哪都能对照。
+   宽屏（≥1560）贴右侧竖排一小块，正文 1180 居中、右边留白够，不压字；
+   窄屏没有侧边留白，改成吸附在导航下方的一条（58+46=104px），正文从它下面滚过，
+   两边都不遮正文。收起状态只在宽屏出现（竖排小标签），点一下展开。 */
+.qrail{
+  position:fixed; top:58px; left:0; right:0; z-index:50;
+  background:rgba(250,248,243,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(14px); backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 10px 22px -18px rgba(22,32,44,.55);
+  opacity:0; transform:translateY(-102%); pointer-events:none;
+  transition:opacity .18s ease, transform .24s cubic-bezier(.22,.61,.36,1);
+}
+.qrail.on{opacity:1; transform:none; pointer-events:auto}
+.qrail-in{
+  max-width:1180px; margin:0 auto; padding:9px 28px;
+}
+.qrail-hd{display:none}
+.qrail-list{
+  list-style:none; margin:0; padding:0;
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; align-items:start;
+}
+.qrail-it{min-width:0; padding-left:9px; border-left:2px solid var(--c,#C9C3B6)}
+.qrail-it b{font-size:13.5px; font-weight:800; color:var(--ink); letter-spacing:.02em; margin-right:7px}
+.qrail-it p{display:inline; margin:0; font-size:13px; line-height:1.55; color:var(--ink2)}
+.qrail-it i{display:none}
+.qrail-more{display:none}   /* 窄屏横条放不下一整行，门槛这半句留在宽屏竖卡里 */
+
+.qrail-f{display:none}
+.qrail-x{display:none}
+.qrail-v{display:none}
+
+@media (min-width:1560px){
+  .qrail{
+    top:78px; left:auto; right:14px;
+    /* 宽度跟着视口走：宽屏可到 244，窄一点按右侧留白自动收，绝不压正文 */
+    width:clamp(200px, 13.4vw, 268px);
+    max-width:calc((100vw - 1180px) / 2 - 18px);
+    max-height:calc(100vh - 100px); overflow:auto; overscroll-behavior:contain;
+    background:rgba(255,255,255,.94);
+    border:1px solid var(--line); border-radius:16px; border-bottom:1px solid var(--line);
+    box-shadow:0 1px 2px rgba(22,32,44,.05), 0 20px 44px -24px rgba(22,32,44,.42);
+    opacity:0; transform:translateX(18px);
+  }
+  .qrail-in{max-width:none; margin:0; padding:15px 17px 14px}
+  .qrail-list{display:block}
+  .qrail-hd{display:flex; align-items:center; gap:6px; margin:0 0 12px}
+  .qrail-hd span{font:700 12.5px/1 var(--mono); letter-spacing:.14em; color:var(--ink3)}
+  .qrail-x{margin-left:auto; display:block; border:0; background:transparent; cursor:pointer;
+    font-size:14px; line-height:1; color:var(--ink3); padding:3px 5px; border-radius:6px}
+  .qrail-x:hover{background:#F1EDE4; color:var(--ink)}
+  .qrail-it{padding:0 0 0 11px; margin:0 0 13px; border-left-width:3px}
+  .qrail-it:last-child{margin-bottom:2px}
+  .qrail-it b{display:block; margin:0 0 5px; font-size:15.5px; line-height:1.4}
+  .qrail-it p{display:block; margin:0 0 5px; font-size:14px; line-height:1.62}
+  .qrail-more{display:block}   /* 竖卡里单独一行，避免半句被拦腰折断 */
+  .qrail-it i{display:block; font-style:normal; font-size:13.5px; line-height:1.62; color:#6F7784}
+  .qrail-f{display:block; margin-top:11px; padding-top:10px; border-top:1px solid var(--line2);
+    font-size:13px; color:var(--ink3); text-decoration:none}
+  .qrail-f:hover{color:var(--navy2)}
+
+  /* 收起态：只留一条竖排小标签 */
+  .qrail.mini{width:42px; max-width:none; padding:0; overflow:hidden}
+  .qrail.mini .qrail-in{display:none}
+  .qrail.mini .qrail-v{display:flex}
+}
+.qrail-v{
+  flex-direction:column; align-items:center; gap:7px; width:100%;
+  border:0; background:transparent; cursor:pointer; padding:11px 0 12px;
+}
+.qrail-v i{display:block; width:16px; height:3px; border-radius:2px}
+.qrail-v span{writing-mode:vertical-rl; text-orientation:upright;
+  font-size:12.5px; font-weight:700; letter-spacing:.2em; color:var(--ink2)}
+
+/* 口径条在位时，锚点跳转要多让出 46px，否则标题被压在条下面 */
+@media (max-width:1559px){ html.rail-on{scroll-padding-top:112px} }
+
+/* 手机上三列会挤成三行小字，改成一行一项、只留标题和结论 */
+@media (max-width:640px){
+  .qrail-list{grid-template-columns:1fr; gap:3px}
+  .qrail-in{padding:7px 18px}
+  .qrail-it{padding-left:8px; border-left-width:2px; line-height:1.4}
+  .qrail-it b{font-size:11.5px; margin-right:6px}
+  .qrail-it p{font-size:11.5px}
+}
+@media print{ .qrail{display:none !important} }
+@media (prefers-reduced-motion:reduce){ .qrail{transition:none} }

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>演讲稿 · 报价不是背数字，是把客户说过的话接回去｜方案报价 · 四校区培训</title>
+<style>
+:root{
+  --bg:#F5F2EC; --paper:#FFFDF8; --ink:#16202C; --ink2:#525C6B; --ink3:#8B9199;
+  --line:#E4DED0; --line2:#EFEADE;
+  --navy:#1F3A5F; --navy2:#2C527F;
+  --red:#A33F31; --gold:#B08A3E; --goldbg:#FBF6E9;
+  --green:#0E7A5F; --greenbg:#F2F8F5;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.75 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 80px}
+
+/* ---------- 封面 ---------- */
+.cover{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12.5px;letter-spacing:.16em;color:var(--gold);font-weight:700}
+h1{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin:14px 0 12px;font-weight:700}
+h1 em{font-style:normal;color:var(--navy)}
+.lede{font-size:17px;color:var(--ink2);margin:0 0 6px;max-width:730px}
+.lede b{color:var(--ink)}
+.qmeta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:26px 0 0}
+.qmeta div{background:#FCFAF4;padding:11px 14px}
+.qmeta b{display:block;font-size:11px;letter-spacing:.1em;color:var(--ink3);font-weight:700;margin-bottom:2px}
+.qmeta span{font-size:13.5px;color:var(--ink2)}
+
+/* ---------- 目录 ---------- */
+.toc{margin:26px 0 0;background:#FCFAF4;border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.toc p{margin:0 0 10px;font-size:11.5px;letter-spacing:.14em;color:var(--ink3);font-weight:700}
+.toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:30px}
+.toc li{margin:0 0 6px;font-size:14px;break-inside:avoid}
+.toc a{color:var(--ink);text-decoration:none;display:flex;gap:8px;align-items:baseline}
+.toc a:hover{color:var(--navy)}
+.toc .n{font-size:11.5px;color:var(--gold);font-weight:700;min-width:20px}
+.toc .t{min-width:8px;color:var(--ink3);font-size:12px;margin-left:auto}
+
+/* ---------- 节 ---------- */
+.sec{padding:44px 0 6px;border-bottom:1px solid var(--line2)}
+.sec:last-of-type{border-bottom:none}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.sh .no{font-size:12px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--navy);
+  padding:2px 7px;border-radius:5px;position:relative;top:-3px}
+.sh h2{font-size:25px;line-height:1.35;margin:0;font-weight:700;flex:1}
+.sh .min{font-size:12px;color:var(--ink3);white-space:nowrap}
+.goal{font-size:13.5px;color:var(--ink3);margin:0 0 24px;padding-left:2px}
+.goal b{color:var(--ink2);font-weight:600}
+
+/* 逐字稿 */
+.say{font-size:17.5px;line-height:2;margin:0 0 16px;color:#1A2531}
+.say b{font-weight:700;color:var(--ink);background:linear-gradient(transparent 80%, #F8EBC8 80%)}
+.say .q{color:var(--navy);font-weight:600}
+.cue{font-size:13px;color:var(--ink3);margin:-4px 0 18px;padding-left:13px;border-left:2px solid #D9D2C2;font-style:normal}
+.cue::before{content:"· ";color:#B5AC98}
+
+/* 金句排比 */
+.rule{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 18px;margin:0 0 18px}
+.rule .rt{font-size:11.5px;letter-spacing:.12em;color:var(--gold);font-weight:700;margin:12px 0 6px}
+.rule p{margin:0 0 13px;font-size:16px;line-height:1.85;color:#26313F}
+.rule p:last-child{margin-bottom:8px}
+.rule p b{color:var(--navy);font-weight:700}
+.rule p em{font-style:normal;color:var(--red);font-weight:600}
+
+/* 比喻 */
+.meta{background:var(--goldbg);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;
+  padding:15px 18px 15px 16px;margin:0 0 18px}
+.meta .mt{display:block;font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin-bottom:5px}
+.meta p{margin:0;font-size:16.5px;line-height:1.85;color:#3C3527}
+.meta p b{color:#8A5A18;font-weight:700}
+
+/* 数字 */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}
+.num{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.num b{display:block;font-size:30px;line-height:1.1;font-weight:700;color:var(--navy);letter-spacing:-.02em}
+.num b i{font-style:normal;font-size:15px;font-weight:600;margin-left:2px;color:var(--ink2)}
+.num span{display:block;font-size:12.5px;color:var(--ink2);line-height:1.6;margin-top:5px}
+
+/* 案例 */
+.case{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.case .ct{font-size:11.5px;letter-spacing:.1em;color:var(--red);font-weight:700;margin:0 0 12px}
+.case .ct em{font-style:normal;color:var(--ink3);letter-spacing:0;margin-left:8px;font-weight:600}
+.bub{font-size:14.5px;line-height:1.72;padding:8px 12px;border-radius:9px;margin:0 0 8px;max-width:88%}
+.bub.c{background:#F3F1EA;color:#222B36;border:1px solid #E7E2D6}
+.bub.s{background:#E9F0F6;color:#1B2C42;border:1px solid #D5E0EB;margin-left:auto}
+.bub .who{font-size:11px;color:var(--ink3);display:block;margin-bottom:2px}
+.case .fix{margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:14.5px;color:var(--ink2)}
+.case .fix b{color:var(--green);font-weight:700}
+
+/* 对你有什么用 */
+.gain{background:#fff;border:1px solid var(--line);border-left:3px solid var(--navy);
+  border-radius:0 10px 10px 0;padding:14px 18px;margin:0 0 18px}
+.gain b{display:block;font-size:11px;letter-spacing:.14em;color:var(--navy);font-weight:700;margin-bottom:8px}
+.gain ol{margin:0;padding-left:19px}
+.gain li{font-size:15.5px;line-height:1.8;margin-bottom:5px;color:#26313F}
+.gain li:last-child{margin-bottom:0}
+.gain li em{font-style:normal;color:var(--ink2);font-size:14px}
+
+/* 落下 */
+.drop{background:var(--navy);color:#fff;border-radius:10px;padding:15px 18px;margin:22px 0 0;
+  font-size:16.5px;line-height:1.75}
+.drop b{display:block;font-size:10.5px;letter-spacing:.16em;color:#9EB4CE;font-weight:700;margin-bottom:6px}
+.drop span{font-weight:700}
+
+/* 表格 */
+.tbl{margin:0 0 18px;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14.5px;background:#fff}
+.tbl table{width:100%;border-collapse:collapse}
+.tbl th{background:#F7F4EC;text-align:left;font-size:11.5px;letter-spacing:.1em;color:var(--ink3);
+  font-weight:700;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 14px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.65}
+.tbl tr:last-child td{border-bottom:none}
+.tbl td:first-child{color:var(--ink3);white-space:nowrap;font-size:13.5px}
+.tbl td.to{color:var(--navy);font-weight:600}
+
+/* 附录 */
+.app{padding:40px 0 0}
+.app .tag{display:inline-block;font-size:11px;letter-spacing:.12em;color:#fff;background:var(--ink3);
+  padding:2px 7px;border-radius:5px;font-weight:700;margin-bottom:10px}
+.app h2{font-size:21px;margin:0 0 6px}
+.app .note{font-size:13.5px;color:var(--ink3);margin:0 0 18px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:0 0 10px}
+.qa p{margin:0}
+.qa .qq{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:5px}
+.qa .aa{font-size:14.5px;color:var(--ink2);line-height:1.8}
+.qa .aa b{color:var(--ink)}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 18px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card .k{font-size:12px;color:var(--ink3);letter-spacing:.1em;font-weight:700;margin:0 0 14px}
+.kv{display:grid;grid-template-columns:86px 1fr;gap:8px 14px;font-size:14.5px;line-height:1.75}
+.kv dt{color:var(--gold);font-weight:700;font-size:13px}
+.kv dd{margin:0;color:#26313F}
+.kv dd b{color:var(--navy)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3);line-height:1.9}
+footer b{color:var(--ink2)}
+
+@media (max-width:760px){
+  h1{font-size:28px}
+  .wrap{padding:0 16px 56px}
+  .qmeta{grid-template-columns:repeat(2,1fr)}
+  .toc ol{columns:1}
+  .nums{grid-template-columns:1fr}
+  .say{font-size:16.5px;line-height:1.95}
+  .sh h2{font-size:21px}
+  .sh .min{display:none}
+  .kv{grid-template-columns:1fr;gap:2px 0}
+  .kv dt{margin-top:8px}
+}
+@media print{
+  body{background:#fff}
+  .toc,.noprint{display:none}
+  .sec{padding:26px 0 10px;break-inside:auto}
+  .sh h2{font-size:19px}
+  .say{font-size:13pt;line-height:1.75}
+  .bub{max-width:100%}
+  .drop{background:#fff;color:#000;border:1px solid #000}
+  .drop b{color:#666}
+  h1{font-size:26pt}
+}
+</style>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?508677fc9a192db2a9214e64dc7f669d";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="cover">
+  <p class="eyebrow">周一培训 · 四校区 · 方案报价</p>
+  <h1>报价不是背数字，<br>是把客户<em>说过的话接回去</em></h1>
+  <p class="lede">今天不讲「你应该怎么报价」。今天讲：客户把话递到嘴边了，我们怎么<span style="color:var(--red);font-weight:600">别接歪</span>。<br>
+  一句话记住——<b>要点不是限制，是帮我们少算错、少答偏、少空报的帮手。</b></p>
+  <div class="qmeta">
+    <div><b>对象</b><span>四校区招生老师</span></div>
+    <div><b>时长</b><span>约 30 分钟</span></div>
+    <div><b>用法</b><span>可直接照念，加粗处放重音</span></div>
+    <div><b>配套</b><span>方案报价（案例页）</span></div>
+  </div>
+
+  <nav class="toc">
+    <p>目录</p>
+    <ol>
+      <li><a href="#s0"><span class="n">00</span><span>开场：我不是来教你报价的</span><span class="t">3′</span></a></li>
+      <li><a href="#s1"><span class="n">01</span><span>先看一笔账：单是在报价这一步丢的</span><span class="t">4′</span></a></li>
+      <li><a href="#s2"><span class="n">02</span><span>接住客户说过的话：他说哪，你算哪</span><span class="t">8′</span></a></li>
+      <li><a href="#s3"><span class="n">03</span><span>报价对得上：他要小票，你别给海报</span><span class="t">8′</span></a></li>
+      <li><a href="#s4"><span class="n">04</span><span>先选、再筛、后锁：别拿区间糊弄人</span><span class="t">6′</span></a></li>
+      <li><a href="#s5"><span class="n">05</span><span>收口：这周只做一件事</span><span class="t">2′</span></a></li>
+      <li><a href="#qa"><span class="n">附</span><span>可能被问到（不讲，备着）</span><span class="t">—</span></a></li>
+      <li><a href="#card"><span class="n">附</span><span>随身卡（打印一页）</span><span class="t">—</span></a></li>
+    </ol>
+  </nav>
+</header>
+
+<!-- ============ 00 ============ -->
+<section class="sec" id="s0">
+  <div class="sh"><span class="no">00</span><h2>开场：我不是来教你报价的</h2><span class="min">3 分钟</span></div>
+  <p class="goal">这一段要解决：<b>先把「又要背标准」的抵触按下去。</b>说明白——报价这一步，我们不是数字不行，是接话接歪了。</p>
+
+  <p class="say">早上好。今天还是四个校区一起。我先说一句实话。</p>
+  <p class="say">我把大家最近聊报价的那些会话翻了一遍。看完最难受的，不是客户嫌贵走的——是那些<b>话都递到嘴边了，我们接歪了</b>的。</p>
+  <p class="say">客户说「一共多少」，我们念了一串权益；客户说「南京」，我们回了句「每个校区都一样」；客户说「想考新国职」，我们甩过去一个「21800 到 26200」。</p>
+  <p class="say">这些话错了吗？单看每句都没错。但客户听完，心里那个问题<b>一个都没被答上</b>。</p>
+
+  <p class="cue">停一下，下面是全场的地基</p>
+  <p class="say">我知道大家听到「标准」「要点」，第一反应是：又要多背一套说辞。</p>
+  <p class="say">不是。<b>今天讲的三个东西，一个数字都不用你多背。</b>它只管一件事——客户把话说出来的时候，你接的是他问的那句，不是你想说的那句。</p>
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>报价像裁缝做衣服。客户说的每一句话——城市、几月来、考哪本证——<b>都是量出来的尺寸</b>。<br>
+    你拿着现成的均码往他身上一套，衣服是好衣服，<b>但不合身，他不会穿。</b></p>
+  </div>
+
+  <p class="say">这三个要点，就是三把软尺：<b>听清楚、算清楚、问清楚。</b></p>
+  <p class="say">它不是三套话术，是同一个动作的三个步骤。你不用改谈单风格，<b>它只影响你报价之后，客户还回不回你那句话。</b></p>
+
+  <p class="cue">往下预告，用手比三下</p>
+  <p class="say">第一，<b>接住客户说过的话</b>——他说哪，你算哪，<span class="q">少答偏</span>。</p>
+  <p class="say">第二，<b>报价对得上</b>——他要一笔账，你给一笔账，<span class="q">少算错</span>。</p>
+  <p class="say">第三，<b>先选再筛后锁</b>——先问清再给价，<span class="q">少空报</span>。</p>
+
+  <div class="drop"><b>这一节要落下的</b><span>我不是来教你报价的。你的数字都对——问题是你把话接歪了。</span></div>
+</section>
+
+<!-- ============ 01 ============ -->
+<section class="sec" id="s1">
+  <div class="sh"><span class="no">01</span><h2>先看一笔账：单是在报价这一步丢的</h2><span class="min">4 分钟</span></div>
+  <p class="goal">这一段要解决：<b>把「为什么要改」从我的要求，变成他自己的损失。</b>让他自己看见，漏水口就在报价。</p>
+
+  <p class="say">还是先看我们自己的账。</p>
+  <p class="say">一个月大概 110 组咨询。接通 36，加微信 36，聊到需求 35，走到方案 28，走到报价 11，最后成 7。</p>
+  <div class="nums">
+    <div class="num"><b>110<i>组</i></b><span>一个月进线</span></div>
+    <div class="num"><b>11<i>组</i></b><span>走到报价</span></div>
+    <div class="num"><b>7<i>组</i></b><span>最后成交</span></div>
+  </div>
+  <p class="say">前面几乎不掉。接通不掉，加微信不掉，聊需求也不怎么掉。</p>
+  <p class="say">掉得最狠的，是<b>从方案到报价</b>这一段。走到报价的 11 组，最后成 7 组——听着还行，但真正的问题是：<b>100 组进线里，走到报价的只有那么十来组</b>，一大半人根本没等到我们把价讲明白就走了。</p>
+  <p class="say">我不想简单说这是「客户嫌贵」。我更愿意这么说：<b>很多时候，是我们报出去的那个东西，客户没听懂，或者听成了另一个意思。</b></p>
+
+  <p class="cue">这里放慢，下面三句就是今天三个要点要救的三种「听岔」</p>
+  <p class="say">他问总价，你念权益——他听成「这人根本没答我的问题」。</p>
+  <p class="say">他报城市，你说「每个校区都一样」——他听成「我刚那句白说了」。</p>
+  <p class="say">他说想考一本证，你甩一个区间——他听成「连我想要什么都懒得问」。</p>
+
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>客户走到报价这一步，等于已经站在收银台前了。<br>
+    <b>我们不是没把商品摆上去，是把账单念成了商品介绍。</b>他手里攥着钱，就等一个能看清的数——你没给，他把钱收回去了。</p>
+  </div>
+
+  <p class="say">所以今天不讲怎么逼单、不讲怎么砍价。就讲：<b>客户站到收银台前那几句，我们怎么答，他才肯掏钱。</b></p>
+
+  <div class="drop"><b>这一节要落下的</b><span>不是客户嫌贵才走。是他问的那句，我们没答上，他才走。</span></div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="sec" id="s2">
+  <div class="sh"><span class="no">02</span><h2>接住客户说过的话：他说哪，你算哪</h2><span class="min">8 分钟</span></div>
+  <p class="goal">这一段要解决：<b>客户报的每一句具体信息，都是给你的坐标。</b>别把它抹平，报价才能落在客户身上。</p>
+
+  <p class="say">第一个要点：方案要落在客户说过的话上。</p>
+  <p class="say">听起来是废话——谁报价不看着客户说？但你听我这三条，看看是不是你。</p>
+
+  <div class="rule">
+    <p class="rt">记住这三句（客户一句话 → 决定你怎么做）</p>
+    <p><b>他报了哪座城市</b>——决定你按哪座城市的班期和优惠算。他说「南京」，你回「每个校区都一样」，<em>这句话就白说了</em>。</p>
+    <p><b>他说了大几才去</b>——决定你给他留不留位、按什么身份留。他说「大三才去、能留吗」，<em>你先答能不能留，再谈给多少优惠</em>。</p>
+    <p><b>他问「一共多少」</b>——决定你给一个数，还是给一张清单。他要的是能带回家跟家里人交代的数字，<em>你念权益，他一个都记不住</em>。</p>
+  </div>
+
+  <p class="cue">第一个案例，语速放慢，念完停两秒</p>
+  <p class="say">客户说「广州校区能预留吗？我大三才去」。这是两条信息：城市、时间。</p>
+  <div class="case">
+    <p class="ct">同一句话，接歪的<em>客户明明报了城市，老师答「每个校区」</em></p>
+    <p class="bub c"><span class="who">客户</span>我想知道三个月下来，考证，一共需要多少。</p>
+    <p class="bub s"><span class="who">老师</span>明白，优先了解费用问题哈～具体看你想去哪个校区。</p>
+    <p class="bub c"><span class="who">客户</span>南京。</p>
+    <p class="bub s"><span class="who">老师</span>每个校区的学费都是 21800–24800，具体看你考哪个证书。</p>
+    <p class="fix">客户刚报了「南京」，老师回的是<b>「每个校区」</b>。他报的地点被抹平了——等于这句话没听进去。</p>
+  </div>
+  <p class="say">再看接对的。</p>
+  <div class="case">
+    <p class="ct">同一句话，接住的<em>先答能不能留，再说优惠多少</em></p>
+    <p class="bub c"><span class="who">客户</span>广州校区可以预留吗？我什么时候去不太确定，有可能毕业以后，或者是大三。</p>
+    <p class="bub s"><span class="who">老师</span>广州可以预留，但是拿不到 1500 这么多优惠，可以在这基础上给你拿 500。这个是大学生优惠，可以给你申请。</p>
+    <p class="fix"><b>先答「能不能留」（能），再说「给多少」（500，走大学生优惠）。</b>客户给的两条信息，一条不落。</p>
+  </div>
+
+  <p class="cue">第二个案例，这条最典型</p>
+  <p class="say">客户要的明明是一个数，老师给的是一张清单。</p>
+  <div class="case">
+    <p class="ct">客户问总价，老师念权益<em>问的是「三个月加国际证多少钱」</em></p>
+    <p class="bub c"><span class="who">客户</span>咱们这个收费大概是多少啊？三个月加个国际证书。</p>
+    <p class="bub s"><span class="who">老师</span>可以可以，刚好 11 月份也有优惠活动嘿嘿。</p>
+    <p class="bub s"><span class="who">老师</span>我们学费包含三个月线下学习➕九个月线上➕八个证书➕书包书本➕校服➕场地保险，没有任何隐形消费。</p>
+    <p class="fix">客户问的是一个明确的数。老师第一句回「有优惠嘿嘿」，第二句念权益，<b>就是不说那个数</b>。客户要总价，你给清单——他没法带回去交代。</p>
+  </div>
+  <div class="case">
+    <p class="ct">同样问价，接住的<em>按那个城市的班期和优惠算给他</em></p>
+    <p class="bub c"><span class="who">客户</span>去成都多少钱这样。</p>
+    <p class="bub s"><span class="who">老师</span>成都首期班，12 月 9 号开班，可以优惠 1500。21800－1500＝20300。</p>
+    <p class="bub s"><span class="who">老师</span>如果你想 11 月学，差不多年后就学完了。</p>
+    <p class="fix"><b>他说成都，就按成都的班期和优惠算。一个城市、一个日期、一个数——清清楚楚。</b></p>
+  </div>
+
+  <p class="cue">接住他们的反驳</p>
+  <p class="say">有人会说：客户就问个价，我跟他啰嗦城市、班期干嘛？</p>
+  <p class="say"><b>他给城市，是怕你把别处的价报给他；他问一共，是怕还有没说的项。</b>你不按他给的信息算，他就觉得你在拿一套通用话术糊弄他。</p>
+
+  <div class="gain">
+    <b>对你有什么用</b>
+    <ol>
+      <li>报价不用返工。城市、日期按他说的算，就没有「我说的不是这个」。<em>少一轮来回。</em></li>
+      <li>留位这种问题先答「能不能」，客户才愿意往下听优惠。<em>少一句空话。</em></li>
+      <li>他要总价你给总价，他能带回去跟家里人交代。<em>少一次「我回去想想」然后没下文。</em></li>
+    </ol>
+  </div>
+
+  <div class="drop"><b>这一节要落下的</b><span>客户报的每个具体信息都是坐标。他说哪，你就算哪——别抹平，别念清单。</span></div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="sec" id="s3">
+  <div class="sh"><span class="no">03</span><h2>报价对得上：他要小票，你别给海报</h2><span class="min">8 分钟</span></div>
+  <p class="goal">这一段要解决：<b>客户问一句价，你答一句价，把账摊开算给他看。</b>不是甩区间，不是念权益。</p>
+
+  <p class="say">第二个要点：报价要跟班型、证书对得上。</p>
+  <p class="say">这一条最扎心。因为很多单不是谈崩的，是<b>客户问了价、我们答了别的，然后就没然后了</b>。</p>
+
+  <div class="rule">
+    <p class="rt">记住这三句（客户一句话 → 决定你怎么做）</p>
+    <p><b>他问「一共多少」</b>——决定你要不要摊开算。学费、住宿、吃饭，一笔笔列出来加到 24800，他一眼看清；<em>你甩「21800 到 24800 看证书」，他只记住最贵那个数</em>。</p>
+    <p><b>他问「定金后多少」</b>——决定你把账算到哪一步。21800 交 500 抵 2000，就是 19800，一次说清，他心里有底；<em>你说「后面再算」，他心里只剩个问号</em>。</p>
+    <p><b>他说「几月来」</b>——决定你把哪笔优惠扣进去。他说 12 月，你就把跨年的 1200、定金的 500 扣掉，20100，<em>一步到位</em>。</p>
+  </div>
+
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>客户要的是超市小票——学费多少、住宿多少、吃饭多少、加起来多少，<b>一笔一笔看得见</b>。<br>
+    我们给的是会员权益海报——"包含九个月线上、八大证书、两年复训"。<b>海报再漂亮，也不是账。</b></p>
+  </div>
+
+  <p class="cue">反面先摆出来，同一句问话</p>
+  <p class="say">客户问：「不同证书费用都是多少？」这是个特别明确的问题。</p>
+  <div class="case">
+    <p class="ct">接歪的<em>问各证多少钱，答「课程都一样」再念清单</em></p>
+    <p class="bub c"><span class="who">客户</span>不同证书费用都是多少？</p>
+    <p class="bub s"><span class="who">老师</span>不同的价格对应不同的证书，课程都是一样的。以上价格包含三个月 438 节课系统培训➕考证报名费➕考证专项培训费➕所有学杂费➕九个月线上课程➕两年内免费复训一次……</p>
+    <p class="fix">一句「不同的价格对应不同的证书」带过，接着念清单。<b>两本证各多少钱，始终没说。</b>客户问的是价，你答的是"价和证有关系"——这不是答案。</p>
+  </div>
+
+  <p class="cue">下面是三张接住的原话，各念一句就够，别念长</p>
+  <p class="say">同样问一共多少钱，看这位老师怎么答：</p>
+  <div class="case">
+    <p class="ct">正面一 · 算总账<em>学费＋住宿＋吃饭，加到 2.5w</em></p>
+    <p class="bub c"><span class="who">客户</span>成都的多少钱一共？</p>
+    <p class="bub s"><span class="who">老师</span>比如新国职，原价 21800－1500＝20300，住宿费 500 一个月，500×3＝1500，吃饭三个月大概 3000。一共 20300＋1500＋3000＝24800。</p>
+    <p class="bub s"><span class="who">老师</span>所有的费用大概 2.5w。</p>
+    <p class="fix"><b>分项摊开、一笔笔加起来、最后给一个总数。</b>客户听完心里有本账，不用再问第二遍。</p>
+  </div>
+  <div class="case">
+    <p class="ct">正面二 · 定金抵扣<em>原价、抵多少、补多少，一次说清</em></p>
+    <p class="bub c"><span class="who">客户</span>交完定金一共是多少钱？</p>
+    <p class="bub s"><span class="who">老师</span>新国职原价是 21800，交完定金 500，可以抵 2000，21800－2000＝19800，开学补齐 19800 的学费就可以。</p>
+    <p class="fix"><b>原价多少、定金抵多少、最后补多少——一句话算完。</b>客户问到哪一步，你就算到哪一步。</p>
+  </div>
+  <div class="case">
+    <p class="ct">正面三 · 跨年优惠<em>他说几月来，就把那月的优惠扣进去</em></p>
+    <p class="bub c"><span class="who">客户</span>12 月咋参加老师？</p>
+    <p class="bub s"><span class="who">老师</span>11、12、1 月的班级参加跨年优惠，可以优惠 1200。你定的新国职是 21800，21800－1200－500＝20100，你到时候补齐这个学费就可以。</p>
+    <p class="fix"><b>他说 12 月，就把跨年的 1200、定金的 500 都扣进去，一步给出 20100。</b>这才是「对得上」。</p>
+  </div>
+
+  <p class="cue">给动作</p>
+  <p class="say">给你一个 30 秒能用的检查：<b>客户问完价，你回的那句里有没有一个明确的数？</b></p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>客户问的是</th><th>你该给的是</th></tr></thead>
+      <tbody>
+        <tr><td>一共多少</td><td class="to">分项列出来＋加总（20300＋1500＋3000＝24800）</td></tr>
+        <tr><td>定金后多少</td><td class="to">原价、抵扣、补齐（21800－2000＝19800）</td></tr>
+        <tr><td>几月来、有什么优惠</td><td class="to">把那个月的优惠扣进去（21800－1200－500＝20100）</td></tr>
+        <tr><td>不同证分别多少</td><td class="to">一本一本报，别用「课程都一样」带过</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="gain">
+    <b>对你有什么用</b>
+    <ol>
+      <li>账算清了，客户不用再问第二遍。<em>少一轮拉扯。</em></li>
+      <li>你说的是总价，他就拿你的总价去比——比的是同一个口径。<em>少一次拿裸课价比全包价的冤枉。</em></li>
+      <li>优惠扣在明处，他觉得你实在。<em>少一句「还有没有优惠」的来回。</em></li>
+    </ol>
+  </div>
+
+  <div class="drop"><b>这一节要落下的</b><span>他要小票，你别给海报。问价答价，把账摊开——一个明确的数，比十句权益管用。</span></div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="sec" id="s4">
+  <div class="sh"><span class="no">04</span><h2>先选、再筛、后锁：别拿区间糊弄人</h2><span class="min">6 分钟</span></div>
+  <p class="goal">这一段要解决：<b>客户说想考什么，先问清他要的是哪一种，再给对应那一档的价。</b>不问就甩区间，等于把选择题丢回去。</p>
+
+  <p class="say">第三个要点：选择、筛选、锁定痛点。说白了就是三个字——<b>先问清</b>。</p>
+  <p class="say">你已经发现了吧，今天三条其实是同一件事：<b>先听清客户说了什么，再决定你说什么。</b></p>
+
+  <div class="rule">
+    <p class="rt">记住这三句（客户一句话 → 决定你怎么做）</p>
+    <p><b>他说「想考某本证」</b>——决定你先问哪一句。「单考证，还是考证加提升？」<em>不问清就报 21800，人家单考只要 3500，差着六倍</em>。</p>
+    <p><b>他问「哪个容易考」</b>——决定你按什么给他分。转行做教练的推荐 ACE 或国职，只想单考一本的推荐国职，想学得更专业才推荐 NASM。<em>你不分，就甩「看你想考哪个」，等于把球踢回去</em>。</p>
+    <p><b>他把学费、就业、证书一起问</b>——决定你先答哪一句。他要三个答案，<em>你回一句「一站式服务、毕业即可上岗」，三个问题一个没答</em>。</p>
+  </div>
+
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>选证书像配眼镜。先问你平时看电脑多还是开车多，<b>再决定配哪种镜片</b>。<br>
+    你不问，上来就说「镜片 21800 到 26200，自己挑」——<b>客户只会转身走，因为他不知道自己要哪副。</b></p>
+  </div>
+
+  <p class="cue">两个案例，各念一次</p>
+  <div class="case">
+    <p class="ct">接歪的<em>问三个月多少钱，答「商健和工作室的区别」</em></p>
+    <p class="bub c"><span class="who">客户</span>咱这边 3 个月培训费用在多少？</p>
+    <p class="bub s"><span class="who">老师</span>这个是商业健身房和工作室的区别。</p>
+    <p class="bub s"><span class="who">老师</span>21800－26200。</p>
+    <p class="fix">客户问这条线多少钱，老师先讲业态区别、再甩一个区间。<b>没问清是想考证还是只提升，也没落到一档。</b></p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的<em>先问单考还是连学，再给对应的价</em></p>
+    <p class="bub c"><span class="who">客户</span>想考那个新国职的教练证。</p>
+    <p class="bub s"><span class="who">老师</span>可以呀，你是想单考证，还是考证加提升训练水平一起？</p>
+    <p class="bub c"><span class="who">客户</span>单独考证就行。</p>
+    <p class="bub s"><span class="who">老师</span>可以啊，单考新国职是 3500，培训 7 天。</p>
+    <p class="fix"><b>就多问了一句「单考还是连学」，报出的价从 21800 变成准确的 3500。</b>客户要么当场定，要么觉得你懂他——两种都比甩区间强。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 第二个<em>按情况分，不甩「看你想考哪个」</em></p>
+    <p class="bub c"><span class="who">客户</span>健身爱好者的话，哪个更容易考一点呢？</p>
+    <p class="bub s"><span class="who">老师</span>有时间过来培训 3 个月、后续转行做教练的话，推荐考 ACE 或者新国职；要是准备单考一个证书的话，就推荐新国职。</p>
+    <p class="bub c"><span class="who">客户</span>我想学得更专业一点。</p>
+    <p class="bub s"><span class="who">老师</span>这样呀，那就可以学 NASM 啦。</p>
+    <p class="fix"><b>转行的、单考的、想更专业的，三条路分得清清楚楚。</b>客户说一句，你就往前推一步——这才是「筛选」。</p>
+  </div>
+
+  <p class="cue">最后这个反面，把三个要点的问题都凑齐了</p>
+  <p class="say">客户一口气问了三个问题：学费多少、工作好不好找、有没有就业服务。老师怎么答的？</p>
+  <div class="case">
+    <p class="ct">一句话带过三个问题<em>口号＋清单，一个都没答</em></p>
+    <p class="bub c"><span class="who">客户</span>那学费是多少，还有学完后工作好找吗？还是说会有一些就业服务什么的？</p>
+    <p class="bub s"><span class="who">老师</span>学费和证书是挂钩的，我们是一站式服务，课程培训—证书—推荐就业，毕业即可上岗的。</p>
+    <p class="fix">学费没给数、就业没说具体服务，一句口号加一串清单，<b>三个问题一个没答</b>。客户问得越认真，越失望。</p>
+  </div>
+  <p class="say">记住：<b>客户一次问三个问题，就是给你三次机会。</b>你一个都不答，就是三次都错过。</p>
+
+  <div class="drop"><b>这一节要落下的</b><span>先问清客户是哪一种，再给那一档的价。3500 和 21800 差六倍——你不问，就别怪客户嫌贵。</span></div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="sec" id="s5">
+  <div class="sh"><span class="no">05</span><h2>收口：这周只做一件事</h2><span class="min">2 分钟</span></div>
+  <p class="goal">这一段要解决：<b>收成一句能带走的口诀，和一个下午就能做的动作。</b></p>
+
+  <p class="say">三个要点，其实是一个动作。</p>
+  <p class="say"><b>接住客户说过的话</b>，是让你听清楚——他说哪，你算哪。</p>
+  <p class="say"><b>报价对得上</b>，是让你算清楚——他要一笔账，你给一笔账。</p>
+  <p class="say"><b>先选再筛后锁</b>，是让你问清楚——先知道他是哪一种，再给那一档的价。</p>
+  <p class="say">听清楚、算清楚、问清楚。就这九个字。</p>
+
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>这三个不是三条规矩，是<b>收银台前的三句提示</b>。<br>
+    它不替你谈单，它只在你张嘴要报价的时候，提醒你一句：<b>等一下，他刚才问的是哪句来着？</b></p>
+  </div>
+
+  <div class="tbl">
+    <table>
+      <thead><tr><th>习惯这么讲</th><th>客户听到的是</th><th>换成这么讲</th></tr></thead>
+      <tbody>
+        <tr><td>每个校区都差不多</td><td>我刚那句白说了</td><td class="to">你说的校区，按那边的班期和优惠算</td></tr>
+        <tr><td>我们包含八大权益……</td><td>你就没回答我多少钱</td><td class="to">一共 20300＋1500＋3000＝24800</td></tr>
+        <tr><td>21800 到 26200 看证书</td><td>你自己挑吧，我走了</td><td class="to">先问单考还是连学，单考 3500</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="cue">最后一段，慢，看着他</p>
+  <p class="say">这周我不要求大家全做到。就一件事：</p>
+  <p class="say"><b>把手上报价后没下文的客户翻一遍，看他问的那句，你到底答没答。</b></p>
+  <p class="say">客户问总价你给了清单的，补一个数过去；客户报了城市你回「每个校区」的，按他那个城市重算一遍发过去。</p>
+  <p class="say">不用改话术，不用背东西，就把那句话补上。<b>你会发现，有些客户不是走了，是在等你把那句话答完。</b></p>
+  <p class="say">这些不是用来要求大家的，是用来帮大家的。下周我们不看谁记得最熟，<b>就看谁把那句没答的话补上了、客户又回了。</b></p>
+
+  <div class="drop"><b>全场只记这一句</b><span>报价不是背数字，是把客户说过的话，一句一句接回去。</span></div>
+</section>
+
+<!-- ============ Q&A ============ -->
+<section class="app" id="qa">
+  <span class="tag">不讲，备着</span>
+  <h2>可能被问到</h2>
+  <p class="note">这三句现场大概率有人问。答的时候先认他的难，再给一句能用的。</p>
+
+  <div class="qa">
+    <p class="qq">「客户问一共多少，我怕报高了吓跑他，才先讲权益的。」</p>
+    <p class="aa">你讲权益是想让他觉得值，但<b>他问的是数，你没给数，他会以为你不敢报</b>。<br>
+    其实你按分项算——20300＋1500＋3000＝24800——<b>算本身就是解释</b>：钱花在哪儿一目了然，比先念十句权益更让人放心。</p>
+  </div>
+  <div class="qa">
+    <p class="qq">「客户就问一句多少钱，我哪知道他想考哪本证、单考还是连学？」</p>
+    <p class="aa">所以才要<b>先问一句再报</b>：「单考证，还是考证加提升一起？」<br>
+    就这一句，报价从 21800 变成准数 3500。<b>问清了再报，比甩区间少跑一趟单</b>——客户要么当场定，要么觉得你懂他。</p>
+  </div>
+  <div class="qa">
+    <p class="qq">「我按他说的城市算了，优惠、定金这些还要不要都报给他？」</p>
+    <p class="aa">要。<b>客户问到哪一步，你就算到哪一步。</b>他说 12 月来，就把跨年 1200、定金 500 都扣进去，给出 20100。<br>
+    优惠扣在明处，他不用再问「还有没有优惠」，你也少一轮来回。<b>账越透明，越不用讨价还价。</b></p>
+  </div>
+</section>
+
+<!-- ============ 随身卡 ============ -->
+<section class="app" id="card">
+  <span class="tag">打印一页</span>
+  <h2>随身卡</h2>
+  <p class="note">贴在工位上那一张。不讲，只发。</p>
+
+  <div class="card">
+    <h3>报价前看一眼，报价后对一遍</h3>
+    <p class="k">不用背术语，记住「听哪句、算哪笔、问哪句」就行</p>
+    <dl class="kv">
+      <dt>接住话</dt>
+      <dd>他说哪座城市 → <b>按那座城市的班期和优惠算</b><br>
+      他说大几才去 → 先答能不能留位，再说优惠<br>
+      他说「一共多少」→ 给<b>数</b>，不给清单</dd>
+      <dt>算对账</dt>
+      <dd>一共多少 → 20300＋1500＋3000＝<b>24800</b><br>
+      定金后多少 → 21800－2000＝<b>19800</b><br>
+      几月来 → 21800－1200－500＝<b>20100</b><br>
+      不同证多少 → 一本一本报，别说「课程都一样」</dd>
+      <dt>先问清</dt>
+      <dd>想考某证 → <b>「单考还是连学？」</b>单考 3500／连学 21800<br>
+      哪个容易考 → 转行推 ACE 或国职、单考推国职、更专业推 NASM<br>
+      一次问三个 → 一个一个答，别用口号带过</dd>
+      <dt>一句话</dt>
+      <dd><b>客户问价，你回的那句里有没有一个明确的数？</b>没有，就是接歪了。</dd>
+      <dt>这周</dt>
+      <dd>把报价后没下文的客户翻一遍，答的那句没答上的，补一句过去。</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <b>数据出处</b>　漏斗 36 / 36 / 35 / 28 / 11 / 7（110 组进线）为团队月度口径；报价区的三类问题与所有数字（21800／24800／19800／20100／20300／3500）逐句取自方案报价案例页当前展示的 7 张卡（卡 23 / 29 / 38 / 39 / 43 / 53 / 59）的正反例原话与批注。<br>
+  <b>案例出片</b>　全部逐句取自案例页展开卡的原话；页面上不写线索号，稿子里也一律不报。演讲时如需指定某一条，按「画像 + 在讲哪个要点」说，例如「问成都多少钱那位」「问定金后多少那条」。
+</footer>
+
+</div>
+</body>
+</html>

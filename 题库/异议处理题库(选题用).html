@@ -1,0 +1,389 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>异议处理 · 情境判断题库（34 题，选题用）</title><style>
+:root{--ink:#0F172A;--ink2:#334155;--mut:#64748B;--line:#E2E8F0;--bg:#F6F8FB;
+ --g:#0E9F6E;--g-l:#E7F6F0;--b:#2563EB;--b-l:#EAF0FE;--i:#4F46E5;--i-l:#EEEDFD;
+ --a:#B45309;--a-l:#FDF3E3;--k:#475569;--k-l:#EEF2F7;
+ --gold:#B08A3E;--gold-l:#FBF6E9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{background:linear-gradient(160deg,#0F172A,#1E293B 60%,#243044);color:#fff;padding:36px 0 28px;border-radius:0 0 24px 24px}
+header .kick{font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#7DD3B0;text-transform:uppercase}
+header h1{margin:10px 0 8px;font-size:28px;line-height:1.3}
+header p{margin:0;color:#C7D2DE;font-size:14px;max-width:860px}
+.hstat{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hstat div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:7px 12px;font-size:13px;color:#E2E8F0}
+.hstat b{color:#7DD3B0;font-size:15px;margin-right:4px}
+.points{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 4px}
+.points div{background:#FCFAF4;border:1px solid #E4DED0;border-radius:10px;padding:12px 14px}
+.points b{display:block;font-size:12px;color:var(--gold);margin-bottom:4px}
+.points span{font-size:13px;color:#26313F;line-height:1.6}
+.points em{font-style:normal;color:var(--mut);font-size:12px}
+h2.sec{font-size:19px;margin:32px 0 6px;padding-left:12px;border-left:4px solid var(--b)}
+h2.sec span{font:600 12px/1 ui-monospace,monospace;color:var(--mut);margin-left:8px}
+.secdesc{margin:0 0 14px;font-size:13.5px;color:var(--mut)}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 18px 13px;margin-bottom:11px;border-left:4px solid transparent;transition:.15s}
+.q:hover{box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.q.on{border-left-color:var(--g);background:#FCFEFD}
+.qh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.no{font:700 12.5px/1 ui-monospace,monospace;color:#fff;background:var(--k);border-radius:6px;padding:5px 7px}
+.ty{font:600 11.5px/1 ui-monospace,monospace;border-radius:5px;padding:4px 6px}
+.ty.single{color:var(--b);background:var(--b-l)}.ty.multi{color:var(--i);background:var(--i-l)}
+.ty.judge{color:var(--a);background:var(--a-l)}.ty.sub{color:var(--g);background:var(--g-l)}
+.src{font-size:11.5px;color:#8A6A22;background:var(--gold-l);border-radius:5px;padding:3px 7px}
+.pick{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mut);cursor:pointer;user-select:none}
+.pick input{width:16px;height:16px;cursor:pointer;accent-color:var(--g)}
+.stem{margin:10px 0 8px;font-size:15px;color:var(--ink);font-weight:600;line-height:1.65}
+.opts{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:5px}
+.opts li{font-size:14px;color:var(--ink2);padding:4px 10px;background:var(--bg);border-radius:7px}
+.opts li b{color:var(--b);margin-right:7px;font-family:ui-monospace,monospace}
+details.ans{margin-top:9px;border-top:1px dashed var(--line);padding-top:8px}
+details.ans summary{cursor:pointer;color:var(--b);font-size:12.5px;font-weight:600;list-style:none}
+details.ans summary::-webkit-details-marker{display:none}
+details.ans summary:before{content:"\25B8 ";font-size:11px}
+details.ans[open] summary:before{content:"\25BE "}
+.ansbody{margin-top:7px;font-size:13.5px;color:var(--ink2);background:var(--g-l);border-radius:8px;padding:9px 12px;line-height:1.7}
+.ansbody b{color:#065F46}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -3px 16px rgba(15,23,42,.08);padding:11px 0;transform:translateY(110%);transition:.2s;z-index:9}
+.bar.show{transform:none}.bar .in{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bar .in span{font-size:14px;color:var(--ink2)}.bar .in b{color:var(--g);font-size:17px}
+.bar button{border:0;border-radius:8px;padding:8px 14px;font-size:13px;cursor:pointer;background:var(--g);color:#fff;font-weight:600}
+.bar button.ghost{background:var(--k-l);color:var(--ink2)}
+footer{padding:26px 0 90px;color:var(--mut);font-size:12.5px}
+footer b{color:var(--ink2)}
+@media(max-width:880px){.points{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.points{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap"><div class="kick">SALES TRAINING · 异议处理 · 选题题库</div>
+<h1>异议处理 · 情境判断题库（34 题）</h1>
+<p>目的不是背案例，是确认老师<b style="color:#7DD3B0">真懂了异议处理的标准动作</b>。题目取自页面当前展开的 11 张对照卡（01·02 ｜ 07·08 ｜ 11·12·15 ｜ 16·17·18·20），开头 1 道总览多选（异议处理包含哪四个要点），其余按场景分四组：每组 8 题（3 单选 + 2 多选 + 2 判断 + 1 主观），第二组 9 题（多 1 道单选）。答案默认折叠（主观题给参考答案与评分点），勾右上角「选中」，底部复制编号发我。</p>
+<div class="points">
+<div><b>先接住</b><span>先处理人、再谈事：认下说出口的顾虑，并还原成具体卡点（怕考不过/怕年龄大/怕钱不够/家人不同意）；不是马上讲方案，也不是「没事的」带过。<em>｜共情 · 确认具体卡点</em></span></div>
+<div><b>识别真正卡点</b><span>先诊断再开方：嘴上说的不一定是真卡点；分清钱、时间、家人、信息差，只回应那一点，用「客户有没有继续聊、给出下一步」验收。<em>｜钱 / 时间 / 家人 · 针对性回应 · 客户继续对话</em></span></div>
+<div><b>再举证回应</b><span>只回应他那句卡点，拿能核对的事实说话：钱→课程价值/费用结构；时间→排期/分阶段/跨校区；能力就业→学员案例/就业数据；家人→拉群、视频、可退定金。<em>｜排期 · 学员案例 · 家人沟通辅助</em></span></div>
+<div><b>可执行下一步</b><span>把「再想想」落成今天就能做的一个动作：报准班期、锁名额、交定金、到校/体检/填信息，同时说清可延期、可退的退路；不是「考虑好联系我」。<em>｜时间 · 动作 · 退路</em></span></div>
+</div>
+<div class="hstat"><div><b>13</b>单选</div><div><b>9</b>多选</div><div><b>8</b>判断</div><div><b>4</b>主观</div><div><b>34</b>题合计</div></div></div></header><main class="wrap">
+<h2 class="sec" style="border-left-color:#0F172A">异议处理 · 四个要点 <span>1 题</span></h2>
+<p class="secdesc">开场总览：先确认老师能把异议处理的四个要点完整说出来，再进情境题。</p>
+<article class="q" data-no="Q1"><div class="qh"><span class="no">Q1</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">异议处理包含哪四个要点？（多选）</div>
+<ul class="opts">
+<li><b>A</b>先接住：认下客户说出口的顾虑，并还原成具体卡点</li>
+<li><b>B</b>识别真正卡点：先诊断再开方，分清是钱、时间、家人还是信息差，只回应那一点</li>
+<li><b>C</b>再举证回应：只回应他那句卡点，拿学员案例、排期、家人沟通辅助等能核对的事实说话</li>
+<li><b>D</b>给出可执行的下一步：报准班期、锁名额、交定金，同时说清可延期、可退的退路</li>
+<li><b>E</b>先安抚情绪：用「没事的」「不会很难的」把气氛稳住，等客户心情好了再谈方案</li>
+<li><b>F</b>先讲方案：把课程大纲、校区、价格、就业保障一次讲全，用专业度把顾虑盖过去</li>
+<li><b>G</b>主动让利：用「今天不定名额就没了」「再给你申请个优惠」催客户当场下单</li>
+<li><b>H</b>交给客户考虑：把选择权交给客户，让客户考虑完、想好了再来找我</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABCD</b><br>四个要点依次是：先接住（共情、确认具体卡点）→ 识别真正卡点（分清钱/时间/家人，针对性回应，客户继续对话）→ 再举证回应（只回应卡点，拿能核对的事实说话）→ 给出可执行的下一步（时间、动作、退路）。E 把「接住」当成了打圆场；F 是「接住≠马上讲方案」的反面；G 把「给下一步」做成了施压逼单；H 把「给下一步」做成了放养——不接卡点、不约时间，让客户考虑完再来找，等于把「再想想」当句号。四个听着都像销售动作，但都不是这四步里的一步。</div></details>
+</article>
+<h2 class="sec" style="border-left-color:#2563EB">先接住 <span>8 题</span></h2>
+<p class="secdesc">先处理人、再谈事：认下说出口的顾虑，并还原成具体卡点（怕考不过/怕年龄大/怕钱不够/家人不同意）；不是马上讲方案，也不是「没事的」带过。</p>
+<article class="q" data-no="Q2"><div class="qh"><span class="no">Q2</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「家里人不支持我干健身」「等我什么时候钱存够了再来找你吧」。老师回「好了，没事嘞」「起码你是有目标呀」。最主要的问题是什么？</div>
+<ul class="opts">
+<li><b>A</b>没接住「家里人不同意」这个卡点，只用「没事嘞」把话带过，也没给一件现在就能做的事</li>
+<li><b>B</b>不该夸客户有目标，应该马上报价</li>
+<li><b>C</b>应该劝客户别听家里的、先交钱</li>
+<li><b>D</b>应该先问客户身高体重</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：A</b><br>先接住并确认具体卡点：客户已把卡点说清（家里人不同意），老师却只安慰收尾，既没确认也没下一步。对应页面 01 号卡左栏。</div></details>
+</article>
+<article class="q" data-no="Q3"><div class="qh"><span class="no">Q3</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「我父母说想二十多号一起去看看」「咱们 28 号有名额是吧」。第一句怎么接最合适？</div>
+<ul class="opts">
+<li><b>A</b>「那您先跟爸妈商量好，商量好再联系我」</li>
+<li><b>B</b>「可以呀，有的呢」——先接住，再把「先定」的门槛拆掉：名额可延期改期、到校不合适可退定金</li>
+<li><b>C</b>直接发价目表和优惠，先锁定名额</li>
+<li><b>D</b>「28 号名额很紧张，今天不交定金就没了」</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>对应 01 号卡右栏：先接住客户「带爸妈一起看校」的诉求，再给「可延期、可退」的定心丸；老师后面还补了「不要有压力噢」，不施压。</div></details>
+</article>
+<article class="q" data-no="Q4"><div class="qh"><span class="no">Q4</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「我明天商量一下」，又补了一句「之前就跟他说过这个事，我妈也是支持的，但是费用他们不知道」。老师回「有些时候，爸妈考虑的角度跟咱自己考虑的角度不一样」，又说「也可以拉个群，我直接进行解答～」。这段做对了什么？</div>
+<ul class="opts">
+<li><b>A</b>替客户做了报不报的决定</li>
+<li><b>B</b>先站到客户这边，把「要跟家里商量」当正常事，再给一个能带回家的具体帮忙方式</li>
+<li><b>C</b>把话题从费用上岔开，回避了卡点</li>
+<li><b>D</b>暗示可以给优惠，先把单锁住</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>对应 02 号卡右栏：先共情确认「爸妈的角度不一样」，再给「拉个群直接解答」的帮忙方式，不催单。</div></details>
+</article>
+<article class="q" data-no="Q5"><div class="qh"><span class="no">Q5</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">下列哪些属于接住客户顾虑的做法？（多选）</div>
+<ul class="opts">
+<li><b>A</b>先认下客户说出口的顾虑：「可以呀，有的呢」</li>
+<li><b>B</b>把模糊的「怕、贵、再想想」还原成具体卡点：是怕考不过、怕年龄大、怕钱不够，还是家人不同意</li>
+<li><b>C</b>回「没事的」「不会很难的」，把气氛稳住就带过</li>
+<li><b>D</b>说清退路（可延期、可退定金），让客户不用有压力</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABD</b><br>C 是把「接住」当成打圆场——「没事的」不算确认卡点。接住要的是先处理人、再谈事：认下来＋还原具体卡点＋给退路/台阶。</div></details>
+</article>
+<article class="q" data-no="Q6"><div class="qh"><span class="no">Q6</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「费用也不少」「我得和家里商量一下」。老师接下来哪些做法是对的？（多选）</div>
+<ul class="opts">
+<li><b>A</b>替他想好怎么跟爸妈开口：费用怎么算、拉个群直接解答</li>
+<li><b>B</b>只回一句「好滴」，等客户想好了再说</li>
+<li><b>C</b>确认卡点：是钱的问题，还是家里哪一位不同意、担心什么</li>
+<li><b>D</b>把下次沟通的时间说好（如明天这个点我再问您／要不要约父母一起视频看校）</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ACD</b><br>B 是 02 号卡左栏的失分点：一句「好滴」之后没有下文，费用怎么算、家里那关怎么过、什么时候再聊全没有。</div></details>
+</article>
+<article class="q" data-no="Q7"><div class="qh"><span class="no">Q7</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说完「家里人不支持」，老师回「好了，没事嘞」「起码你是有目标呀」——这不算接住，因为只安慰了情绪，没有确认卡点，也没给可执行的动作。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：对（A）</b><br>对应 01 号卡左栏：先接住要先处理人、确认具体卡点，不是用安慰话把话带过。</div></details>
+</article>
+<article class="q" data-no="Q8"><div class="qh"><span class="no">Q8</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户一说完顾虑，老师就立刻把课程、优惠、班期全部讲一遍，讲得越全越好。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：错（B）</b><br>接住≠马上讲方案。先把人接住、把卡点还原具体，再拿事实回应。</div></details>
+</article>
+<article class="q" data-no="Q9"><div class="qh"><span class="no">Q9</span><span class="ty sub">主观</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说：「我现在不考虑报，费用也不少，我得和家里商量一下。」请写出你的第一句回复，并说明下一句你会问什么来确认他到底卡在哪。</div>
+<details class="ans"><summary>查看参考答案</summary><div class="ansbody"><b>参考答案 / 评分点</b><br>参考答案：先接住、不施压——「理解的，费用确实不少，跟家里商量是应该的。爸妈主要顾虑的是学费，还是学完就业这块？」或「爸妈考虑的角度跟咱自己不太一样，要不要拉个群我直接给他们讲清楚？」；接着问清卡点是钱（差多少/谁出钱）还是家人（谁反对、担心什么）。评分看两点：① 有没有先认可并把卡点说具体；② 有没有给一个能带回家的帮忙方式，而不是「商量好联系我」。</div></details>
+</article>
+<h2 class="sec" style="border-left-color:#7C3AED">识别真正卡点 <span>9 题</span></h2>
+<p class="secdesc">先诊断再开方：嘴上说的不一定是真卡点；分清钱、时间、家人、信息差，只回应那一点，用「客户有没有继续聊、给出下一步」验收。</p>
+<article class="q" data-no="Q10"><div class="qh"><span class="no">Q10</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">08 号卡：家长说「健身教练是吃青春饭，年龄大了就不行了」「等等吧，我还是不太希望他干这个」，老师只回「好的呢」。主要问题在哪？</div>
+<ul class="opts">
+<li><b>A</b>不该跟家长沟通，应该只找学生</li>
+<li><b>B</b>没识别出家长的真卡点是「怕职业寿命短」，也没给能让他自己验证的东西（就业年龄数据、30+ 学员案例、来校看课堂），把「不希望他干」当结论接受了</li>
+<li><b>C</b>应该立刻给优惠</li>
+<li><b>D</b>应该让家长别管孩子</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>08 号卡左栏：第一轮解释过一次，第二轮只剩「好的呢」，没有第二次针对性回应，家长反对没松动。</div></details>
+</article>
+<article class="q" data-no="Q11"><div class="qh"><span class="no">Q11</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">08 号右栏：客户本人计划「明年六月份去培训」，说「预期薪资我大概也有心理准备」；老师先问「家里人是支持你做这一块的不」，客户才说出「我妈最多顾虑一下健身教练是青春饭」。这体现了什么？</div>
+<ul class="opts">
+<li><b>A</b>先诊断再开方：客户嘴上没说的不等于没卡点，问一句才问出真卡点（家人对职业寿命的顾虑）</li>
+<li><b>B</b>先报优惠比什么都重要</li>
+<li><b>C</b>家长的顾虑不用管，客户自己愿意就行</li>
+<li><b>D</b>应该先说服客户本人</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：A</b><br>老师一问才问出「妈妈顾虑青春饭」——先诊断、再开方；随后只回应这一点（拆青春饭），客户最终交了 500 定金。</div></details>
+</article>
+<article class="q" data-no="Q12"><div class="qh"><span class="no">Q12</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">07 号右栏：客户寒假只有两个月、不够三个月，妈妈在上海出差，妈妈想让他一次学完，但客户说「近一年没有时间」。老师最后给出「成都 1 月 6 号的班」，并主动说可以视频给妈妈介绍。老师识别出的真卡点是？</div>
+<ul class="opts">
+<li><b>A</b>钱不够</li>
+<li><b>B</b>不想学</li>
+<li><b>C</b>两件事叠在一起：时间凑不出连续三个月＋需要妈妈点头，所以用「寒假两个月＋暑假一个月、可分开学」的排期，再直接跟妈妈对齐</li>
+<li><b>D</b>距离太远</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：C</b><br>对应 07 号右栏：先分清是「时间＋家人」，再只回应这两点；客户后来把老师推给妈妈，定下 1.6 成都班名额。</div></details>
+</article>
+<article class="q" data-no="Q13"><div class="qh"><span class="no">Q13</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「看看房子能不能转出去」，后面只回「好的」。老师发了成都健身房的岗位需求和一条《做健身教练挣钱吗》的视频，接着问：「是担心赚不到钱吗？」客户回：「对。」老师这一问关键在哪？</div>
+<ul class="opts">
+<li><b>A</b>视频比问话重要：客户关心行业前景，把《做健身教练挣钱吗》发过去就够了</li>
+<li><b>B</b>先诊断再开方：从「转房子」这句表面话里，用一句问话确认真卡点是「担心赚不到钱」，客户答「对」之后，后面的回应才对着这一点讲</li>
+<li><b>C</b>先问清房子什么时候能转出去，好按时间帮客户排班期</li>
+<li><b>D</b>先确认客户手头有多少现金，好决定推哪个价位的课程</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>对应 01 号卡左栏会话：客户嘴上说「看看房子能不能转出去」，老师没停在房子上，一句「是担心赚不到钱吗」问出真卡点，客户答「对」才算确认——先诊断、再开方；后面讲的身材、三个月学技能、考证、让家里人加微信聊，才对着「怕赚不到钱」这一点。可后面客户摊牌「家里人不支持我干健身」时，老师只剩「好了，没事嘞」，整段才成了反面。</div></details>
+</article>
+<article class="q" data-no="Q14"><div class="qh"><span class="no">Q14</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">下面「嘴上的话 → 可能的真卡点」哪些判断是对的？（多选）</div>
+<ul class="opts">
+<li><b>A</b>「我再考虑一下」→ 可能是要陪对象、距离太远、家人反对，不一定是钱</li>
+<li><b>B</b>「太贵了」→ 可能是差一点首付、月供压力，或在拿别家比价，要问清差在哪</li>
+<li><b>C</b>「寒假不到 3 个月」→ 是时间排不开，可以分阶段或跨校区排</li>
+<li><b>D</b>客户说「没钱」就一定是钱的问题，不用再问</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABC</b><br>D 正是常见误区：嘴上说的常不是真卡点（说没钱可能其实攒够了，说再考虑可能是别的事）。</div></details>
+</article>
+<article class="q" data-no="Q15"><div class="qh"><span class="no">Q15</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">08 号右栏里，老师做对了哪些？（多选）</div>
+<ul class="opts">
+<li><b>A</b>先问薪资预期、再问家里人是否支持，把卡点问出来</li>
+<li><b>B</b>把「青春饭」拆开讲：除非混日子没真本事，否则专业过硬、会员累积越做越吃香，像医生一样</li>
+<li><b>C</b>顺着客户自己的计划给建议（先打磨身材、攒一些资金），不催他马上来</li>
+<li><b>D</b>只说「不会的，现在健身行业很热门」</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABC</b><br>D 是空安慰；B 才是能核对的道理，C 是顺着客户的节奏。</div></details>
+</article>
+<article class="q" data-no="Q16"><div class="qh"><span class="no">Q16</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">回应是否到位，看客户有没有继续对话：客户继续问细节、给日期、要名额、交定金、把家人推给你，才算回应到了点上。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：对（A）</b><br>识别真正卡点（钱/时间/家人），针对性回应，客户继续对话——客户有没有继续聊，就是验收信号。</div></details>
+</article>
+<article class="q" data-no="Q17"><div class="qh"><span class="no">Q17</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「年前家里不让折腾了，年后有考虑再联系你」，老师回「好呢」「没关系哈」，接着发课程大纲和课堂实录——这属于识别出家人卡点并做了针对性回应。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：错（B）</b><br>07 号卡左栏：既没问家里为什么不让，也没针对「年后」约班期或回访，客户此后再没回复。</div></details>
+</article>
+<article class="q" data-no="Q18"><div class="qh"><span class="no">Q18</span><span class="ty sub">主观</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说：「我挺想学的，但家里不太支持，说健身教练是青春饭。再考虑考虑吧。」请写出你接下来怎么做。</div>
+<details class="ans"><summary>查看参考答案</summary><div class="ansbody"><b>参考答案 / 评分点</b><br>参考答案：先接住、不反驳；再用一句问话区分卡点（「家里主要是担心年龄大了干不长，还是担心学费、就业？」）；确认是「青春饭」后只回应这一点——给能验证的事实（毕业学员年龄分布、30+ 学员案例、来校看课堂、拉群/视频和父母聊）；顺着给一个动作（约视频或先定可退名额）；最后用客户有没有继续问细节、给日期、要名额来验收，而不是看他有没有说「谢谢」。</div></details>
+</article>
+<h2 class="sec" style="border-left-color:#0E9F6E">再举证回应 <span>8 题</span></h2>
+<p class="secdesc">只回应他那句卡点，拿能核对的事实说话：钱→课程价值/费用结构；时间→排期/分阶段/跨校区；能力就业→学员案例/就业数据；家人→拉群、视频、可退定金。</p>
+<article class="q" data-no="Q19"><div class="qh"><span class="no">Q19</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户 28 岁，说「我理论这方面可能学得慢一点」「明年过年 28 喽、记忆力有所衰退」「包过就行」。哪种回应最合适？</div>
+<ul class="opts">
+<li><b>A</b>「28 不至于，我们这还有 40、50 岁的学生呢」「不会很难的」</li>
+<li><b>B</b>拿能核对的事实回应：带 3 个月的班目前没有考不过的；考试是机考的选择题和判断题；每天有理论课，上午理论、下午实操，哪里不懂一对一讲，阶段可休学</li>
+<li><b>C</b>「放心，肯定包过」</li>
+<li><b>D</b>「先把价格发你，优惠这周截止」</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>对应 11 号卡右栏。A 是左栏原话——只安慰不定心，也没讲怎么教、怎么考，客户仍停在「赛普和你的选择」上。</div></details>
+</article>
+<article class="q" data-no="Q20"><div class="qh"><span class="no">Q20</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户 35 岁，先问「目前最大年龄报名是多大」，又直说「我挺怕我是那个年龄最大的尴尬，哈哈哈」。哪种答法最合适？</div>
+<ul class="opts">
+<li><b>A</b>「年龄不是问题，什么时候学都不晚」</li>
+<li><b>B</b>「放心，来了肯定有比你大的」</li>
+<li><b>C</b>「每一期不一样，像这个 10 月班 35 岁以上有 5 个；35 岁左右还是有的，40 岁以上少一些；开学前 15 天会收集信息，到时可以发您」</li>
+<li><b>D</b>不接这个话题，直接发课程表</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：C</b><br>对应 12 号卡右栏：给可核对的人数分布和时间点，而不是空口说「年龄不是问题」；老师还接了一句「跟着年轻人也挺好，心态也年轻」，第二天客户就交了 500 定金。</div></details>
+</article>
+<article class="q" data-no="Q21"><div class="qh"><span class="no">Q21</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户职高毕业、没在健身房干过，问「像小白一样，毕业能直接进么」。哪组事实最能回应他的卡点？</div>
+<ul class="opts">
+<li><b>A</b>「我们就业率很高，不用担心找不到工作」</li>
+<li><b>B</b>「来这边的基本都是零基础，毕业会推荐就业」＋ 2000 多家合作单位、就业留存率 87%、有直营店、不适合可再次推荐就业</li>
+<li><b>C</b>直接发一份就业协议模板</li>
+<li><b>D</b>「先把入学测试做了再说」</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>对应 15 号卡右栏：零基础能不能就业是他真卡的，拿数据说话；后来客户带家人到校看环境，当天安排入住、次日开学。</div></details>
+</article>
+<article class="q" data-no="Q22"><div class="qh"><span class="no">Q22</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户卡在不同地方时，对应的回应方向哪些是对的？（多选）</div>
+<ul class="opts">
+<li><b>A</b>卡在钱→课程价值、费用结构</li>
+<li><b>B</b>卡在时间→排期、分阶段、跨校区</li>
+<li><b>C</b>卡在能力或就业→学员案例、就业数据</li>
+<li><b>D</b>卡在家人→拉群、视频、可退定金这类家人沟通辅助</li>
+<li><b>E</b>不管卡在哪，都把课程、优惠、班期从头到尾讲一遍</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABCD</b><br>E 是「只回应他那句卡点」的反面——讲得再多，不对在卡点上就不算举证回应。</div></details>
+</article>
+<article class="q" data-no="Q23"><div class="qh"><span class="no">Q23</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">11 号卡里，老师回应「怕考不过」时用了哪些能核对的事实？（多选）</div>
+<ul class="opts">
+<li><b>A</b>广州校区带 3 个月的班目前没有考不过的</li>
+<li><b>B</b>NASM 考试只有理论考题，都是机考的选择题和判断题，系统学过的同学都说简单</li>
+<li><b>C</b>每天都有理论课；上午理论、下午实操验证，哪里不懂一对一讲，课后还有作业</li>
+<li><b>D</b>「我们老师都是本科学历，考试很简单的」</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABC</b><br>D 是编造学历，也没回应考什么、怎么学；ABC 才是「考什么、怎么教、通过情况」的事实。</div></details>
+</article>
+<article class="q" data-no="Q24"><div class="qh"><span class="no">Q24</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「我怕我考不过」，老师回「把心放肚子里，不会很难的」——这就算针对卡点举证回应了。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：错（B）</b><br>只有安慰没有事实（考什么、通过情况、怎么教），属于 11 号卡左栏的做法。</div></details>
+</article>
+<article class="q" data-no="Q25"><div class="qh"><span class="no">Q25</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户嫌贵时，应当把费用结构和课程价值拆开讲清，而不是直接降价或贬低同行。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：对（A）</b><br>卡在钱→课程价值/费用结构；不降价、不贬低对方，拆账才是在回应他的卡点。</div></details>
+</article>
+<article class="q" data-no="Q26"><div class="qh"><span class="no">Q26</span><span class="ty sub">主观</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说：「我 35 岁了，怕是班里年龄最大的，而且我怕考不过。」请写一段回应，至少给出两处能核对的事实。</div>
+<details class="ans"><summary>查看参考答案</summary><div class="ansbody"><b>参考答案 / 评分点</b><br>参考答案：① 年龄用期班分布（「这个 10 月班 35 岁以上有 5 个，35 岁左右还是有的，40 岁以上少一些；开学前 15 天会收集信息，到时发您」），别说「年龄不是问题」；② 考不过用教学与考试事实（「带 3 个月的班目前没有考不过的；考试是机考选择题和判断题，每天有理论课，上午理论下午实操，不懂一对一讲，四个阶段可分开学，中途有事能休学」）；最后落到一个下一步。评分看：有没有两处可核对事实、有没有只回应这两个卡点（不转去讲价格）。</div></details>
+</article>
+<h2 class="sec" style="border-left-color:#D97706">可执行下一步 <span>8 题</span></h2>
+<p class="secdesc">把「再想想」落成今天就能做的一个动作：报准班期、锁名额、交定金、到校/体检/填信息，同时说清可延期、可退的退路；不是「考虑好联系我」。</p>
+<article class="q" data-no="Q27"><div class="qh"><span class="no">Q27</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户刚入职健身房两天，说「我先熟悉一下模式，后期需要进步在过去学习」，又说「我要是真试了下定决心要干教练，我就计划的培训一下」。老师回「可以的」「那你先试试」「有什么卡点也可以问我」，接着聊了商健卖课、收入上限。老师接下来最该补上什么？</div>
+<ul class="opts">
+<li><b>A</b>「好的，那你先试试，想好了再联系我」</li>
+<li><b>B</b>问清试岗到几月、试用期多久，把之后那一期班的开班日期、名额和可退定金说清，再约好哪天回访</li>
+<li><b>C</b>劝他别上班了，明天就来报名</li>
+<li><b>D</b>再发一份健身房薪资介绍</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：B</b><br>17 号卡左栏停在「可以的」「那你先试试」，客户「先试岗」之后没被接住；可执行的下一步要落到具体班期、名额、定金和回访日。</div></details>
+</article>
+<article class="q" data-no="Q28"><div class="qh"><span class="no">Q28</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说「费用呢 时间上年前是不行了」，老师回「年前确实紧张这都马上过年啦hhh」，报完 21800 和四个校区统一价后，最后一句是「明年有优惠啥的好跟你说」。这里最缺的一步是？</div>
+<ul class="opts">
+<li><b>A</b>当场给出年后第一期班的具体开班日，说明年前能不能先占一个可退名额/交定金，并约定哪天回访</li>
+<li><b>B</b>把四个校区的地址再发一遍</li>
+<li><b>C</b>劝客户年前请两个月假来上课</li>
+<li><b>D</b>等明年有优惠再发条消息</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：A</b><br>18 号卡左栏：「明年有优惠啥的好跟你说」把下一次联系推到不确定的「明年」，客户说完「有不懂的再联系你」就结束了；下一步要有日期、动作和回访。</div></details>
+</article>
+<article class="q" data-no="Q29"><div class="qh"><span class="no">Q29</span><span class="ty single">单选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">学生说「我先问问」「等毕业再去」，老师回「没问题 那我继续给你介绍课程内容吧」，接着讲了四个阶段的课程、校区和价格。老师最该做但没做的是？</div>
+<ul class="opts">
+<li><b>A</b>问清他几月毕业、毕业那期哪天开班，把那一期的名额/定金先占上，并约好哪天再联系</li>
+<li><b>B</b>把价格降到最低</li>
+<li><b>C</b>让他别等毕业了，明天就来</li>
+<li><b>D</b>先寄一份合同过去</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：A</b><br>16 号卡左栏：客户给了「等毕业」的时间点，老师只顺着讲课程、校区、报价（不考证 19300，考证 2.18 到 2.62），毕业时间、班期、回访一个没问没约。</div></details>
+</article>
+<article class="q" data-no="Q30"><div class="qh"><span class="no">Q30</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">一个「可执行的下一步」应当包含哪些要素？（多选）</div>
+<ul class="opts">
+<li><b>A</b>明确的时间：哪天回访、几号开班、优惠哪天截止</li>
+<li><b>B</b>具体动作：锁名额／交定金／发报名码／体检／填信息／付款截图</li>
+<li><b>C</b>退路：可延期、可退、可休学或分阶段</li>
+<li><b>D</b>「您考虑好了随时联系我」</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABC</b><br>D 是把动作推回给客户，等于没有下一步。</div></details>
+</article>
+<article class="q" data-no="Q31"><div class="qh"><span class="no">Q31</span><span class="ty multi">多选</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">20 号卡右栏里，老师讲定金时把哪些事说清了？（多选）</div>
+<ul class="opts">
+<li><b>A</b>定金 500，可以开通线上课提前预习</li>
+<li><b>B</b>提前报名可以锁定班期和优惠</li>
+<li><b>C</b>如果不来，可以延期或者退款</li>
+<li><b>D</b>定金交了就不能退</li>
+</ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：ABC</b><br>D 与老师原话相反（「如果不来可以延期或者退款」）；说清退路，客户才当场拍板「那就 29 号的吧」并付了定金。</div></details>
+</article>
+<article class="q" data-no="Q32"><div class="qh"><span class="no">Q32</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户听到吃住另收费后说「那我再挣点钱吧」「过段时间来了解」，老师回「嗯呢，您有不懂的可以随时联系我」「正好也可以先自己接触一下健身，练一下呀」——这就算给到了可执行的下一步。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：错（B）</b><br>20 号卡左栏：没问大概要攒多久、什么时候能来，没给可退名额或先来参观，也没约定「过段时间」是哪天。</div></details>
+</article>
+<article class="q" data-no="Q33"><div class="qh"><span class="no">Q33</span><span class="ty judge">判断</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户说家里有事要晚两天，老师回「好呢，没问题呀」；等客户回来说「晚上考虑一下就交订金」时，当场把报名码、减免、体检、填信息、付款截图每一步说清，客户当晚付了定金。这样做是对的。</div>
+<ul class="opts"><li><b>A</b>对</li><li><b>B</b>错</li></ul>
+<details class="ans"><summary>查看答案</summary><div class="ansbody"><b>答案：对（A）</b><br>对应 18 号卡右栏：不催单，但客户给信号时把动作链一次说全。</div></details>
+</article>
+<article class="q" data-no="Q34"><div class="qh"><span class="no">Q34</span><span class="ty sub">主观</span><label class="pick"><input type="checkbox">选中</label></div>
+<div class="stem">客户看完校区后说：「好，那我跟家里商量一下，考虑好再答复你。」请写一段回复。</div>
+<details class="ans"><summary>查看参考答案</summary><div class="ansbody"><b>参考答案 / 评分点</b><br>参考答案：先接住（「好的，跟家里商量是应该的」），再落三件事——① 约具体回访时间（「那我明天晚上 8 点再问您一下」）；② 给一个现在就能做的动作（拉群/视频让父母直接问，或先占一个可退名额）；③ 讲清退路（定金 500 可延期、可退，预定后先开线上课预习）。避免「考虑好联系我」。</div></details>
+</article>
+</main><div class="bar" id="bar"><div class="in"><span>已选 <b id="cnt">0</b> 题</span><button id="copy">复制编号</button><button id="clr" class="ghost">清空</button></div></div>
+<footer class="wrap"><p><b>用法：</b>勾选右上角「选中」，底部累计并复制 Q 号直接发我。答案讲的时候再点开。<b>出题逻辑：</b>题干按场景分组，不出现案例号；解析里写了对应的页面卡号（如「对应 11 号卡右栏」）方便回页面核对。题干用真人原话改写＋新情境迁移，不出现真名与线索号，考的是遇到这类情况会不会处理。<b>四组场景：</b>先接住（接住人、确认具体卡点）→ 识别真正卡点（钱/时间/家人，针对性回应，客户继续对话）→ 再举证回应（只回应卡点、拿能核对的事实说话）→ 给出可执行的下一步（时间、动作、退路）。</p></footer>
+<script>
+(function(){
+ var KEY='yiyi-chuli-qbank-v1';
+ var boxes=[].slice.call(document.querySelectorAll('.q .pick input'));
+ var cnt=document.getElementById('cnt'), bar=document.getElementById('bar');
+ var state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){state={};}
+ function sync(){
+   var n=0;
+   boxes.forEach(function(b){
+     var card=b.closest('.q'), no=card.getAttribute('data-no');
+     if(b.checked){card.classList.add('on');state[no]=1;n++;}
+     else{card.classList.remove('on');delete state[no];}
+   });
+   cnt.textContent=n;bar.classList.toggle('show',n>0);
+   try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}
+ }
+ boxes.forEach(function(b){b.addEventListener('change',sync);});
+ document.getElementById('copy').addEventListener('click',function(){
+   var picked=boxes.filter(function(b){return b.checked;}).map(function(b){return b.closest('.q').getAttribute('data-no');});
+   var txt=picked.length?picked.join('、'):'（未选题）';
+   var done=function(){var el=document.getElementById('copy');el.textContent='已复制 '+picked.length+' 题';setTimeout(function(){el.textContent='复制编号';},1600);};
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){prompt('复制编号：',txt);});}
+   else{prompt('复制编号：',txt);}
+ });
+ document.getElementById('clr').addEventListener('click',function(){boxes.forEach(function(b){b.checked=false;});sync();});
+ boxes.forEach(function(b){var no=b.closest('.q').getAttribute('data-no');if(state[no])b.checked=true;});
+ sync();
+})();
+</script></body></html>

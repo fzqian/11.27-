@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>演讲稿 · 客户说「再想想」，不是句号，是把卡点递到你手上｜异议处理 · 四校区培训</title>
+<style>
+:root{
+  --bg:#F5F2EC; --paper:#FFFDF8; --ink:#16202C; --ink2:#525C6B; --ink3:#8B9199;
+  --line:#E4DED0; --line2:#EFEADE;
+  --navy:#1F3A5F; --navy2:#2C527F;
+  --red:#A33F31; --gold:#B08A3E; --goldbg:#FBF6E9;
+  --green:#0E7A5F; --greenbg:#F2F8F5;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.75 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 80px}
+
+/* ---------- 封面 ---------- */
+.cover{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12.5px;letter-spacing:.16em;color:var(--gold);font-weight:700}
+h1{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin:14px 0 12px;font-weight:700}
+h1 em{font-style:normal;color:var(--navy)}
+.lede{font-size:17px;color:var(--ink2);margin:0 0 6px;max-width:730px}
+.lede b{color:var(--ink)}
+.qmeta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:26px 0 0}
+.qmeta div{background:#FCFAF4;padding:11px 14px}
+.qmeta b{display:block;font-size:11px;letter-spacing:.1em;color:var(--ink3);font-weight:700;margin-bottom:2px}
+.qmeta span{font-size:13.5px;color:var(--ink2)}
+
+/* ---------- 目录 ---------- */
+.toc{margin:26px 0 0;background:#FCFAF4;border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.toc p{margin:0 0 10px;font-size:11.5px;letter-spacing:.14em;color:var(--ink3);font-weight:700}
+.toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:30px}
+.toc li{margin:0 0 6px;font-size:14px;break-inside:avoid}
+.toc a{color:var(--ink);text-decoration:none;display:flex;gap:8px;align-items:baseline}
+.toc a:hover{color:var(--navy)}
+.toc .n{font-size:11.5px;color:var(--gold);font-weight:700;min-width:20px}
+.toc .t{min-width:8px;color:var(--ink3);font-size:12px;margin-left:auto}
+
+/* ---------- 节 ---------- */
+.sec{padding:44px 0 6px;border-bottom:1px solid var(--line2)}
+.sec:last-of-type{border-bottom:none}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.sh .no{font-size:12px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--navy);
+  padding:2px 7px;border-radius:5px;position:relative;top:-3px}
+.sh h2{font-size:25px;line-height:1.35;margin:0;font-weight:700;flex:1}
+.sh .min{font-size:12px;color:var(--ink3);white-space:nowrap}
+.goal{font-size:13.5px;color:var(--ink3);margin:0 0 24px;padding-left:2px}
+.goal b{color:var(--ink2);font-weight:600}
+
+/* 逐字稿 */
+.say{font-size:17.5px;line-height:2;margin:0 0 16px;color:#1A2531}
+.say b{font-weight:700;color:var(--ink);background:linear-gradient(transparent 80%, #F8EBC8 80%)}
+.say .q{color:var(--navy);font-weight:600}
+.cue{font-size:13px;color:var(--ink3);margin:-4px 0 18px;padding-left:13px;border-left:2px solid #D9D2C2;font-style:normal}
+.cue::before{content:"· ";color:#B5AC98}
+
+/* 金句排比 */
+.rule{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 18px;margin:0 0 18px}
+.rule .rt{font-size:11.5px;letter-spacing:.12em;color:var(--gold);font-weight:700;margin:12px 0 6px}
+.rule p{margin:0 0 13px;font-size:16px;line-height:1.85;color:#26313F}
+.rule p:last-child{margin-bottom:8px}
+.rule p b{color:var(--navy);font-weight:700}
+.rule p em{font-style:normal;color:var(--red);font-weight:600}
+
+/* 比喻 */
+.meta{background:var(--goldbg);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;
+  padding:15px 18px 15px 16px;margin:0 0 18px}
+.meta .mt{display:block;font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin-bottom:5px}
+.meta p{margin:0;font-size:16.5px;line-height:1.85;color:#3C3527}
+.meta p b{color:#8A5A18;font-weight:700}
+
+/* 数字 */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}
+.num{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.num b{display:block;font-size:30px;line-height:1.1;font-weight:700;color:var(--navy);letter-spacing:-.02em}
+.num b i{font-style:normal;font-size:15px;font-weight:600;margin-left:2px;color:var(--ink2)}
+.num span{display:block;font-size:12.5px;color:var(--ink2);line-height:1.6;margin-top:5px}
+
+/* 案例 */
+.case{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.case .ct{font-size:11.5px;letter-spacing:.1em;color:var(--red);font-weight:700;margin:0 0 12px}
+.case .ct em{font-style:normal;color:var(--ink3);letter-spacing:0;margin-left:8px;font-weight:600}
+.bub{font-size:14.5px;line-height:1.72;padding:8px 12px;border-radius:9px;margin:0 0 8px;max-width:88%}
+.bub.c{background:#F3F1EA;color:#222B36;border:1px solid #E7E2D6}
+.bub.s{background:#E9F0F6;color:#1B2C42;border:1px solid #D5E0EB;margin-left:auto}
+.bub .who{font-size:11px;color:var(--ink3);display:block;margin-bottom:2px}
+.case .fix{margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:14.5px;color:var(--ink2)}
+.case .fix b{color:var(--green);font-weight:700}
+
+/* 对你有什么用 */
+.gain{background:#fff;border:1px solid var(--line);border-left:3px solid var(--navy);
+  border-radius:0 10px 10px 0;padding:14px 18px;margin:0 0 18px}
+.gain b{display:block;font-size:11px;letter-spacing:.14em;color:var(--navy);font-weight:700;margin-bottom:8px}
+.gain ol{margin:0;padding-left:19px}
+.gain li{font-size:15.5px;line-height:1.8;margin-bottom:5px;color:#26313F}
+.gain li:last-child{margin-bottom:0}
+.gain li em{font-style:normal;color:var(--ink2);font-size:14px}
+
+/* 落下 */
+.drop{background:var(--navy);color:#fff;border-radius:10px;padding:15px 18px;margin:22px 0 0;
+  font-size:16.5px;line-height:1.75}
+.drop b{display:block;font-size:10.5px;letter-spacing:.16em;color:#9EB4CE;font-weight:700;margin-bottom:6px}
+.drop span{font-weight:700}
+
+/* 表格 */
+.tbl{margin:0 0 18px;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14.5px;background:#fff}
+.tbl table{width:100%;border-collapse:collapse}
+.tbl th{background:#F7F4EC;text-align:left;font-size:11.5px;letter-spacing:.1em;color:var(--ink3);
+  font-weight:700;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 14px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.65}
+.tbl tr:last-child td{border-bottom:none}
+.tbl td:first-child{color:var(--ink3);white-space:nowrap;font-size:13.5px}
+.tbl td.to{color:var(--navy);font-weight:600}
+
+/* 附录 */
+.app{padding:40px 0 0}
+.app .tag{display:inline-block;font-size:11px;letter-spacing:.12em;color:#fff;background:var(--ink3);
+  padding:2px 7px;border-radius:5px;font-weight:700;margin-bottom:10px}
+.app h2{font-size:21px;margin:0 0 6px}
+.app .note{font-size:13.5px;color:var(--ink3);margin:0 0 18px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:0 0 10px}
+.qa p{margin:0}
+.qa .qq{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:5px}
+.qa .aa{font-size:14.5px;color:var(--ink2);line-height:1.8}
+.qa .aa b{color:var(--ink)}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 18px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card .k{font-size:12px;color:var(--ink3);letter-spacing:.1em;font-weight:700;margin:0 0 14px}
+.kv{display:grid;grid-template-columns:86px 1fr;gap:8px 14px;font-size:14.5px;line-height:1.75}
+.kv dt{color:var(--gold);font-weight:700;font-size:13px}
+.kv dd{margin:0;color:#26313F}
+.kv dd b{color:var(--navy)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3);line-height:1.9}
+footer b{color:var(--ink2)}
+
+@media (max-width:760px){
+  h1{font-size:28px}
+  .wrap{padding:0 16px 56px}
+  .qmeta{grid-template-columns:repeat(2,1fr)}
+  .toc ol{columns:1}
+  .nums{grid-template-columns:1fr}
+  .say{font-size:16.5px;line-height:1.95}
+  .sh h2{font-size:21px}
+  .sh .min{display:none}
+  .kv{grid-template-columns:1fr;gap:2px 0}
+  .kv dt{margin-top:8px}
+}
+@media print{
+  body{background:#fff}
+  .toc,.noprint{display:none}
+  .sec{padding:26px 0 10px;break-inside:auto}
+  .sh h2{font-size:19px}
+  .say{font-size:13pt;line-height:1.75}
+  .bub{max-width:100%}
+  .drop{background:#fff;color:#000;border:1px solid #000}
+  .drop b{color:#666}
+  h1{font-size:26pt}
+}
+.nums.four{grid-template-columns:repeat(4,1fr)}
+@media (max-width:760px){.nums.four{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?508677fc9a192db2a9214e64dc7f669d";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="cover">
+  <p class="eyebrow">周一培训 · 四校区 · 异议处理</p>
+  <h1>客户说「再想想」，<br>不是句号，是<em>把卡点递到你手上</em></h1>
+  <p class="lede">今天不讲「你必须按四步走」。今天讲：客户把「太贵了、跟家里商量、年前不行」说出口的时候，我们怎么<span style="color:var(--red);font-weight:600">别把它当句号</span>。<br>
+  一句话记住——<b>四个要点不是考试题，是帮你把「再想想」接成下一句的帮手。</b></p>
+  <div class="qmeta">
+    <div><b>对象</b><span>四校区招生老师</span></div>
+    <div><b>时长</b><span>约 30 分钟</span></div>
+    <div><b>用法</b><span>可直接照念，加粗处放重音</span></div>
+    <div><b>配套</b><span>异议处理（案例页）</span></div>
+  </div>
+
+  <nav class="toc">
+    <p>目录</p>
+    <ol>
+      <li><a href="#s0"><span class="n">00</span><span>开场：我不是来教你们话术的</span><span class="t">3′</span></a></li>
+      <li><a href="#s1"><span class="n">01</span><span>先看一笔账：单是在「再想想」这一步丢的</span><span class="t">4′</span></a></li>
+      <li><a href="#s2"><span class="n">02</span><span>① 先接住：先接住人，再谈事</span><span class="t">7′</span></a></li>
+      <li><a href="#s3"><span class="n">03</span><span>② 识别真正卡点：先诊断，再开方</span><span class="t">5′</span></a></li>
+      <li><a href="#s4"><span class="n">04</span><span>③ 再举证回应：只回他那句卡点</span><span class="t">6′</span></a></li>
+      <li><a href="#s5"><span class="n">05</span><span>④ 给出可执行的下一步：时间、动作、退路</span><span class="t">6′</span></a></li>
+      <li><a href="#s6"><span class="n">06</span><span>收口：这周只做一件事</span><span class="t">2′</span></a></li>
+      <li><a href="#qa"><span class="n">附</span><span>可能被问到（不讲，备着）</span><span class="t">—</span></a></li>
+      <li><a href="#card"><span class="n">附</span><span>随身卡（打印一页）</span><span class="t">—</span></a></li>
+    </ol>
+  </nav>
+</header>
+
+<!-- ============ 00 ============ -->
+<section class="sec" id="s0">
+  <div class="sh"><span class="no">00</span><h2>开场：我不是来教你们话术的</h2><span class="min">3 分钟</span></div>
+  <p class="goal">这一段要解决：<b>先把「又来考我们四要点」的防备卸掉。</b>说清楚——我们不是不会讲，是客户一句顾虑递过来，我们回成了句号。</p>
+
+  <p class="say">早上好。今天还是四个校区一起。今天讲的地方，比报价再往后一步。</p>
+  <p class="say">我把大家最近的聊天记录翻了一遍。看完最难受的，不是客户说「不报了」——是<b>客户已经把卡在哪说出来了</b>，我们回了一句「好的」「没事嘞」「明年有优惠啥的好跟你说」，然后就没有然后了。</p>
+  <p class="say">客户说「家里人不支持」，我们回「好了，没事嘞」；客户说「我理论学得慢、包过就行」，我们回「不会很难的」；客户说「时间上年前是不行了」，我们回「明年有优惠啥的好跟你说」。</p>
+  <p class="say">这些话有恶意吗？没有，每一句都在安慰他。但客户听完，<b>那个卡住他的地方，一点没动。</b></p>
+
+  <p class="cue">停一下，下面是全场的地基</p>
+  <p class="say">听到「四要点」「达到标准」，大家第一反应可能是：又来考我们背标准。</p>
+  <p class="say">不是。<b>今天这四个东西，不是四道关卡，是四句话</b>——客户把顾虑说出来的时候，你怎么把它从「句号」接成「逗号」。</p>
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>客户说「太贵了」「我再想想」「家里不支持」，像病人进诊室坐下，跟你说一句：<b>「大夫，我这儿疼。」</b><br>
+    你连疼在哪都没问，直接塞一盒药：「这个好，很多人吃」「没事的，不严重」。药也许真不错，<b>但他不敢吃——因为你没看他的疼。</b></p>
+  </div>
+
+  <p class="say">异议处理这四个要点，就是看病那四步：<b>先接住、认准真卡点、再举证、给下一步。</b></p>
+
+  <p class="cue">往下预告，用手比四下</p>
+  <p class="say">第一，<b>先接住</b>——先接住卡点，再谈事，<span class="q">少一句「好的」把天聊死，多一个愿意往下说的客户</span>。</p>
+  <p class="say">第二，<b>识别真正卡点</b>——先诊断，再开方，<span class="q">少白费一轮口水</span>。</p>
+  <p class="say">第三，<b>再举证回应</b>——只回他那句卡点，拿能核对的事说话，<span class="q">少争一句输赢</span>。</p>
+  <p class="say">第四，<b>给出可执行的下一步</b>——给时间、给动作、给退路，<span class="q">少一句「再想想」</span>。</p>
+  <p class="say">先接住是态度，认准真卡点是方向盘——方向对了，后面的举证和下一步才打在一个点上。<b>客户有没有继续聊、有没有给下一步，就是验收。</b></p>
+
+  <div class="drop"><b>这一节要落下的</b><span>我不是来教你们话术的。客户那句顾虑没说错，是我们把它当成了句号。</span></div>
+</section>
+
+<!-- ============ 01 ============ -->
+<section class="sec" id="s1">
+  <div class="sh"><span class="no">01</span><h2>先看一笔账：单是在「再想想」这一步丢的</h2><span class="min">4 分钟</span></div>
+  <p class="goal">这一段要解决：<b>把「为什么要改」从我的要求，变成他自己的损失。</b>让他看见：客户把卡点递过来，我们没接住，单就在这儿凉了。</p>
+
+  <p class="say">先看我们自己的账。一个月大概 110 组咨询。接通 36，加微信 36，聊到需求 35，走到方案 28，走到报价 11，最后成 7。</p>
+  <div class="nums">
+    <div class="num"><b>110<i>组</i></b><span>一个月进线</span></div>
+    <div class="num"><b>11<i>组</i></b><span>走到报价</span></div>
+    <div class="num"><b>7<i>组</i></b><span>最后成交</span></div>
+  </div>
+  <p class="say">报价这一步我们上次讲过了。今天看<b>报价之后</b>——客户开始还价、开始犹豫、开始说「再想想」的那一段。</p>
+  <p class="say">我们把 48 个已经成交的会话翻了一遍，5376 条客户消息。客户主动把顾虑递过来的次数——说贵、说要跟家里商量、说时间不行、说再想想——<b>123 次</b>。我们接住、并且往下问了一句的，<b>7 次</b>。</p>
+  <div class="nums four">
+    <div class="num"><b>48<i>个</i></b><span>已成交会话</span></div>
+    <div class="num"><b>5376<i>条</i></b><span>客户消息</span></div>
+    <div class="num"><b>123<i>次</i></b><span>客户主动递顾虑</span></div>
+    <div class="num"><b>7<i>次</i></b><span>接住并往下问</span></div>
+  </div>
+  <p class="say">不到百分之六。注意，这 48 个是<b>成了的</b>。成了的客户，递了 123 次，我们接住 7 次。</p>
+
+  <p class="cue">停两秒，让他们自己算</p>
+  <p class="say">那没成的呢？不是他们没递，是递了没人接。</p>
+  <p class="say">我举个最典型的。客户说「我是纠结去找我老师重新给我辅导还是直接报课」「等我考虑考虑吧 明年再说」「勿回」。他其实把纠结说得清清楚楚了。我们回的是「没问题，我把最重要的推荐就业给你介绍完需要不？」——他回「不用…不说了，勿回」。</p>
+  <p class="say">这不是客户没需求。<b>是他递了一次，我们没接，他又把门关上了。</b></p>
+
+  <p class="cue">这里放慢，下面三句就是今天四个要点要救的三种「当成句号」</p>
+  <p class="say">他说「家里人不支持」，我们回「好了，没事嘞」——他听成「老师也没办法，那我先不报了」。</p>
+  <p class="say">他说「我理论学得慢、包过就行吗」，我们回「不会很难的」——他听成「你根本没听清我怕什么」。</p>
+  <p class="say">他说「年前不行了、年后再说」，我们回「明年有优惠啥的好跟你说」——他听成「那今年就聊到这吧」。</p>
+
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>客户说异议，像在路口踩了一脚刹车——<b>不是掉头，是想问一句「这条道到底通不通」。</b><br>
+    我们很多时候，一听见刹车就当他要掉头，还冲他挥手「慢走啊」。<b>他其实在等一个人上前，告诉他前面还差哪个路口。</b></p>
+  </div>
+
+  <p class="say">所以今天不讲怎么逼单、不讲怎么砍价。就讲：<b>客户把「再想想」说出口之后，我们怎么把它接回来。</b></p>
+
+  <div class="drop"><b>这一节要落下的</b><span>不是客户不想报，是他把卡点说出来了，我们回成了句号。</span></div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="sec" id="s2">
+  <div class="sh"><span class="no">02</span><h2>① 先接住：先接住人，再谈事</h2><span class="min">7 分钟</span></div>
+  <p class="goal">这一段要解决：<b>把「共情」翻译成两个具体动作。</b>先认下他那句顾虑，再把「怕、贵、再想想」还原成具体卡点——不是「没事的」带过，也不是马上讲方案。</p>
+
+  <p class="say">第一个要点：<b>先接住。</b></p>
+  <p class="say">听起来像「态度好一点就行」。不是。先接住，是<b>先处理人、再谈事</b>——把客户说出口的顾虑认下来，再帮他把模糊的那句「怕、贵、再想想」还原成一个具体卡点。</p>
+
+  <div class="rule">
+    <p class="rt">记住这四句（客户说出口的 → 你要做的）</p>
+    <p><b>他说「家里人不支持」</b>——决定你接住的是「家人这一关」，不是马上给他出主意。<em>先站他这边，再想办法把父母请进来。</em></p>
+    <p><b>他说「太贵了」</b>——决定你接住的是「贵」这个感觉，不是掉头去讲性价比。<em>先认下「确实是一笔不小的支出」，再问清他跟什么比。</em></p>
+    <p><b>他说「我再考虑考虑」</b>——决定你接住的是「他在纠结什么」，<em>不是把还没讲完的就业保障继续讲完。</em></p>
+    <p><b>他说「家里有事、年前不行」</b>——决定你接住的是「他现在的难」，不是催他现在就定。</p>
+  </div>
+
+  <p class="cue">第一个案例，语速放慢，念完停两秒</p>
+  <p class="say">客户说「家里人不支持，等我钱存够了再来找你」，老师回了两句安慰。</p>
+  <div class="case">
+    <p class="ct">客户说家里人不支持，老师只回「好了，没事嘞」<em>卡 01 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>现在家里人不太支持 / 感觉干健身没有前途</p>
+    <p class="bub c"><span class="who">客户</span>家里人不支持我干健身 / 等我什么时候钱存够了再来找你吧</p>
+    <p class="bub s"><span class="who">老师</span>好了，没事嘞</p>
+    <p class="bub s"><span class="who">老师</span>起码你是有目标呀</p>
+    <p class="fix">客户都把「家里不支持 + 等钱攒够」两条说出来了。老师两句都是安慰——听着不刺人，但<b>「没事嘞」等于把话收尾了</b>：那好吧。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 先把父母请进来，再把「先定」的门槛拆掉<em>卡 01 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我父母说想二十多号一起去看看 / 咱们 28 号有名额是吧</p>
+    <p class="bub s"><span class="who">老师</span>可以呀，有的呢</p>
+    <p class="bub s"><span class="who">老师</span>先预定是怕空降的学位比较紧张；名额可以延期改期，到校觉得不合适也是可以退的定金</p>
+    <p class="bub s"><span class="who">老师</span>28 号赶得及就直接 28 的，来不及就定 11 号 / 不要有压力噢，不是说咨询了就一定要来的</p>
+    <p class="fix">没催单、没让他「自己拿主意」。<b>先接住「爸妈想一起看」</b>，再把退路说足，最后给两条路让他挑。隔天不回音也不施压——两天后客户自己回来「11月11号那一期吧」，当天交了 500 定金。</p>
+  </div>
+
+  <p class="cue">第二个案例：客户说「得和家里商量」，这是一句待办，不是拒绝</p>
+  <div class="case">
+    <p class="ct">客户说「得和家里商量」，第二天只回「好滴」<em>卡 02 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>我再考虑一下报不报，费用也不少</p>
+    <p class="bub c"><span class="who">客户</span>我得和家里商量一下</p>
+    <p class="bub s"><span class="who">老师</span>（次日 09:32）好滴</p>
+    <p class="fix">客户说的是「商量一下」——这是<b>一句待办，不是一句拒绝</b>。「好滴」两个字，把球原样丢回去了，会话就停在这。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 站他这边，再递过去一个「能带回去」的办法<em>卡 02 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我明天商量一下 / 之前就跟他说过这个事，我妈也是支持的，但是费用他们不知道</p>
+    <p class="bub s"><span class="who">老师</span>有些时候，爸妈考虑的角度跟咱自己考虑的角度不一样</p>
+    <p class="bub s"><span class="who">老师</span>也可以拉个群，我直接进行解答～</p>
+    <p class="bub s"><span class="who">老师</span>（次日没提商量的事，照常发上课视频）</p>
+    <p class="bub c"><span class="who">客户</span>你帮我约一下南京的 28 号吧</p>
+    <p class="bub s"><span class="who">老师</span>先候补上，不过我们是定金顺序哦 / 可退可延期</p>
+    <p class="fix">他没讲什么大道理，就两句：<b>「爸妈的角度跟咱不一样」「也可以拉个群，我直接解答」</b>。客户知道回去怎么开口，第二天自己把班定了，还回了句「商量过了」。</p>
+  </div>
+
+  <p class="cue">第三个案例：客户都「勿回」了，老师还在推就业</p>
+  <div class="case">
+    <p class="ct">客户说「勿回」，老师还在讲就业<em>卡 05 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>我是纠结去找我老师重新给我辅导还是直接报课 我在纠结这个事情</p>
+    <p class="bub c"><span class="who">客户</span>等我考虑考虑吧 明年再说 / 就这样 先不用把希望放我身上 / 勿回</p>
+    <p class="bub s"><span class="who">老师</span>没问题，我把最重要的的推荐就业给你介绍完需要不？</p>
+    <p class="bub c"><span class="who">客户</span>不用 我到时候回来会问 我现在还在单位 不太有那么多时间有手机 / 回来我会联系 不说了 勿回</p>
+    <p class="bub s"><span class="who">老师</span>好，有问题随时沟通就好</p>
+    <p class="fix">客户把纠结说得清清楚楚，还交了底「时间金钱不够」。老师<b>一句都没接，接着推就业</b>，换来两个「勿回」。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 「我什么时候去还不确定」→ 名额能留、定金可延可退<em>卡 05 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>那广州校区可以预留吗？我什么时候去，我也不太确定，有可能也是毕业以后或者是大三这样子</p>
+    <p class="bub s"><span class="who">老师</span>这个是可以预留的，因为这个是大学生优惠可以给你申请 / 你不是说大三再来嘛</p>
+    <p class="bub c"><span class="who">客户</span>（半个月后）哥，在吗 / 定金直接发给你嘛</p>
+    <p class="bub s"><span class="who">老师</span>我给你发我们公司对公账户的收款码…付款截图发我一下呗 / 好的兄弟，收到了 / 你可以用这个线上课一直学到你入学为止</p>
+    <p class="fix">客户不确定的是「什么时候去」。老师没催，也没只谈优惠——<b>先答「名额能留」，再给「线上课一直学到入学」</b>。半个月后客户主动回来交定金。</p>
+  </div>
+
+  <p class="cue">第四个案例：客户说「太贵了」，我们第一反应是替价格辩护</p>
+  <div class="case">
+    <p class="ct">客户说「太贵了亚」，老师回「性价比挺高的兄弟」<em>卡 04 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>我是新疆的，三个月费用怎么算 / 我不教练 / 减肥可以</p>
+    <p class="bub s"><span class="who">老师</span>三个月如果不考证的话价格是19300</p>
+    <p class="bub c"><span class="who">客户</span>太贵了亚</p>
+    <p class="bub s"><span class="who">老师</span>这个价格平均下来三个月其实性价比挺高的兄弟 / 学完以后你自己就可以系统的训练了</p>
+    <p class="fix">客户说「贵」，老师第一反应是<b>替价格辩护</b>——「性价比挺高」「学完就能自己练」。道理都对，但客户那句「贵」没被接住，他就不回了。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 接住「想在家多练练再去」的犹豫，把退路讲清<em>卡 04 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>想着到了学校学习，肯定是多以理论为主的，我是想在家里多练一练再去</p>
+    <p class="bub s"><span class="who">老师</span>你现在反正也有时间，就近期学吧，这样能在年前毕业的~ / 你是刚毕业哈，家里人也支持你学健身吧</p>
+    <p class="bub s"><span class="who">老师</span>需要提前交500预定金，如果临时有事可以延期后面班级或者退款（会原路退回）；这个预定金是包含学费在内的</p>
+    <p class="bub c"><span class="who">客户</span>十一号的吧 / 价格可以 / 需要先交定金预约名额吗</p>
+    <p class="fix">客户犹豫的是「现在去还是先在家练」。老师顺着这句犹豫接：<b>先认他的时间，再给「可延期可退款」的定金</b>。当晚 500 定金就到账了。</p>
+  </div>
+
+  <p class="cue">第五个案例：客户说「攒够钱再联系你」，老师聊起了瑞幸咖啡</p>
+  <div class="case">
+    <p class="ct">客户说「攒够钱再联系你」，老师接的是「咖啡自由」<em>卡 03 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>还差点钱攒够了就想离职 / 瑞幸 / 感觉很迷茫 / 看不到未来</p>
+    <p class="bub s"><span class="who">老师</span>那不是可以实现咖啡自由 / 后面如果做教练，结合一下又是一个特色</p>
+    <p class="bub c"><span class="who">客户</span>没事等我攒够钱我会联系你的 / 还是得干好眼前事攒点钱才能做其他的</p>
+    <p class="fix">客户说「迷茫」「攒够钱再联系」，这是把<b>时间和钱的难</b>递过来了。老师接了个玩笑，又顺着开玩笑——客户最后那句「先干好眼前事」，就是把门关上了。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 「一时半会来不了、只是先咨询」→ 不催，把住宿和作息一件件办<em>卡 03 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我要处理好家里的事情，才能来学习 / 我一时半会都来不了，可能快要到年底去了，我只是先咨询一下</p>
+    <p class="bub s"><span class="who">老师</span>好滴😉 / 我找了几个上课的视频咱到家了可以瞅瞅</p>
+    <p class="bub s"><span class="who">老师</span>（帮问合租的主卧、谈下附近酒店的团购价，11-10 陪他对接入住）</p>
+    <p class="bub c"><span class="who">客户</span>（11-02）今年的培训是在什么时候？</p>
+    <p class="bub s"><span class="who">老师</span>（11-06 到校）24000，退伍军人优惠1000+11月跨年班1200</p>
+    <p class="fix">客户说「年底才来、只是先咨询」。老师不催，<b>把作息、住宿、视频这些「来了以后的事」先办实</b>。客户 11-02 自己回来问班期，11-06 到校，11-12 已经在校上课。</p>
+  </div>
+
+  <p class="cue">接住他们的反驳</p>
+  <p class="say">有人会说：客户都说「家里人不支持」了，我还能怎么办？总不能劝他跟家里吵吧？</p>
+  <p class="say">对，所以「先接住」不是让你去解决家里，是让你别把这句话当终点。<b>「没事嘞」是收尾；「爸妈考虑的角度跟咱不一样」「也可以拉个群」才是接住。</b>你不接，他连家门都出不来；你接一句，他才知道下一步往哪儿走。</p>
+
+  <div class="gain">
+    <b>对你有什么用</b>
+    <ol>
+      <li>不用猜。他说的第一句顾虑，就是今天谈单的主线；接住它，后面每句话都打在点上。<em>少绕十分钟。</em></li>
+      <li>客户愿意继续聊。他要的不是你同意他，是你听懂他。<em>少一个「勿回」。</em></li>
+      <li>反对变成理由。接住了，你手里的举证、班期、定金才递得出去。<em>少一个「聊不动」。</em></li>
+    </ol>
+  </div>
+
+  <div class="drop"><b>这一节要落下的</b><span>客户说出的第一句顾虑，不是结束语，是开场白。先接住，天才能往下聊。</span></div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="sec" id="s3">
+  <div class="sh"><span class="no">03</span><h2>② 识别真正卡点：先诊断，再开方</h2><span class="min">5 分钟</span></div>
+  <p class="goal">这一段要解决：<b>让老师信一件事——嘴上说的常不是真卡点。</b>先分清钱、时间还是家人，只回应那一个点，再用「客户有没有继续聊」来验收。</p>
+
+  <p class="say">第二个要点：<b>识别真正卡点。</b>为什么从最后挪到第二？接住之后先别急着举证——方向错了，举证越准越像辩解。这一条是诊断，后面的举证和下一步，都拿它当准星。</p>
+  <p class="say">一句话：<b>嘴上说的，常常不是真卡点。</b>说「没钱」的可能已经攒够了；说「再考虑」的可能是要陪女朋友；说「太远了」的可能是没人告诉他近的也能学。</p>
+
+  <div class="rule">
+    <p class="rt">记住这三句（他嘴上说的 → 先问什么）</p>
+    <p><b>「没钱 / 太贵」</b>——可能是差一点首付、月供压力，或在拿别家比价。<em>问一句「跟什么比、差多少」才知道。</em></p>
+    <p><b>「再考虑 / 年后再说」</b>——可能是时间凑不开、要陪对象、妈妈不放心。<em>别急着发课程，先问一句他在纠结哪一条。</em></p>
+    <p><b>「太远 / 只想 7 天拿证」</b>——可能只是没人告诉他「近的也能学、单考证也能考」。<em>问清用途，再给就近方案和日期。</em></p>
+  </div>
+
+  <p class="cue">第一个案例：「年前家里不让折腾，年后再说」</p>
+  <div class="case">
+    <p class="ct">「年前家里不让折腾，年后有考虑再联系」→ 老师继续发课程<em>卡 07 / 08 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>哥年前不考虑做了，忘了跟你联系了 / 跟家里商量了一下，然后年前不让折腾了，然后年后如果有考虑的话，嗯，我再跟你联系</p>
+    <p class="bub s"><span class="who">老师</span>好呢 / 没关系哈 / 因为年前是健身行业的淡季，这个时候来学你年后上岗的话，就刚好到旺季了</p>
+    <p class="bub s"><span class="who">老师</span>那我先把课程发你看一下咯 / 这是咱们学生上课的时候…</p>
+    <p class="fix">一边是「家里不让」，一边是「年后」。真卡点是<b>家人这一关 + 凑不出的三个月</b>。老师讲的是「年前淡季年后旺季」的行业规律，再发课程——两句话都不在客户那个点上。客户此后再没回。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 寒假只有两个月 + 妈妈出差 → 排期拆开，主动接「视频见妈妈」<em>卡 07 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>明年六月开始 / 寒假有两个月但是不够 / 我妈去上海出差了等她回来我和她说一下</p>
+    <p class="bub s"><span class="who">老师</span>寒假两个月 暑假一个月 / 我们 可以分阶段学习</p>
+    <p class="bub s"><span class="who">老师</span>如果到时候方便 我可以视频线上给你妈妈 介绍一下看看</p>
+    <p class="bub s"><span class="who">老师</span>那就成都1月6号的班级 / 你妈妈这边意思偏向于成都1月份的班级，你看你这边可以不</p>
+    <p class="bub c"><span class="who">客户</span>（12-02）你好，我把你推给我妈妈你们聊 → 那你跟你妈妈说声，我就先预定1.6号成都名额 → 16:47 生成预定二维码 → 付款图</p>
+    <p class="fix">「时间不够」不是拒绝，是一道算术题——老师给的是<b>「寒假两个月 + 暑假一个月」的排法</b>；「妈妈」不是障碍，是一句<b>「我可以视频给她介绍」</b>。第二天客户把老师推给了妈妈，当天定下 1.6 成都班。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 只问了一句「家里支持不」，就问出了真卡点<em>卡 08 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我自己的计划是明年六月份去培训 / 预期薪资我大概也有心理准备</p>
+    <p class="bub s"><span class="who">老师</span>家里人是支持你做这一块的不</p>
+    <p class="bub c"><span class="who">客户</span>我妈最多顾虑一下健身教练是青春饭</p>
+    <p class="bub s"><span class="who">老师</span>哈哈，青春饭的 倒是不存在的 除非是混日子 没有真本事的那种的 / 那生命周期就很短，但如果是专业过硬 会员的累积，越做越吃香，像医生一样</p>
+    <p class="bub s"><span class="who">老师</span>那可以咧 先好好打磨身材 积攒一些资金</p>
+    <p class="bub c"><span class="who">客户</span>那我要是定了25200的课程，现在交500定金，我可以定大概明年六月份去成都培训吗 → 13:44 扫码付款 → 收到</p>
+    <p class="fix">客户自己说的是「明年六月」「薪资有心理准备」——<b>真卡点是妈妈那句「青春饭」</b>。一句「家里支持不」问出来，只回应这一个点，不催他来。客户自己把明年 6 月的名额占了。</p>
+  </div>
+
+  <p class="cue">第二个案例：「先挣钱、处理完再联系」，老师还在讲就业保障</p>
+  <div class="case">
+    <p class="ct">「先挣钱、以后再说」→ 老师继续讲就业保障<em>卡 09 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>主要现在还有工作 / 挣点学费，来找你们 / 等后面我这边的事情都处理完了再来联系你</p>
+    <p class="bub s"><span class="who">老师</span>其实呢，你自己也是有基础的，可以年后就过来… / 好嘞，我继续把就业的保障给你介绍完</p>
+    <p class="bub s"><span class="who">老师</span>我们是推荐就业，就是第三个月的时候班主任会征集大家的就业意向，然后做好就业推荐表…</p>
+    <p class="fix">客户说「先挣学费、处理完再联系」，老师还在讲「推荐就业的流程」。钱差多少、什么时候能走——<b>没问；客户也没听。</b></p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 唯一犹豫是「寒假想陪女朋友」→ 跨校区把两头都保住<em>卡 09 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我女朋友放寒假我也想陪陪她，我怕到时候也回不来啥的，所以才打算过完年去的</p>
+    <p class="bub s"><span class="who">老师</span>你也可以回去陪陪你女朋友 / 我们可以跨校区学习 / 你可以年前在长沙，年后去成都校区学习也是可以的</p>
+    <p class="bub s"><span class="who">老师</span>现在只收 500定金 / 有特殊情况需要退定金，会直接退到你现在交款的账户</p>
+    <p class="bub s"><span class="who">老师</span>（12-02）12.16号来学习，学完阶段一回去好好陪你女朋友，之后再过来学阶段二三四，过个寒假</p>
+    <p class="fix">19 岁、送外卖攒了两万多来学，妈妈要替他出钱「我没要」。他的真卡点不是钱，是<b>寒假要陪女朋友</b>。老师没让他二选一，给了「年前学阶段一、年后学阶段二三四」的排法，顺手把 500 定金可退讲清。12-01 付了定金。</p>
+  </div>
+
+  <p class="cue">第三个案例：「太远了」「想考个 7 天新国职」</p>
+  <div class="case">
+    <p class="ct">「太远了」「想考 7 天新国职」→ 老师劝「值得克服这个距离」<em>卡 10 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>体德在山东有基地吗 / 好吧太远了都 / 可惜都太远了来回啥的不方便 / 我心思考个新国职七天完事呢</p>
+    <p class="bub s"><span class="who">老师</span>我们体德还是很值得你克服这个距离的 / 没事没事，那我先把我们体德的课程内容，还有证书费用这些给你介绍一下嘛兄弟</p>
+    <p class="bub s"><span class="who">老师</span>你说的这种是单考证吧兄弟，4～7天.3000多块钱 / 但是这种确实学不到什么东西哦，去做教练完全不够的</p>
+    <p class="fix">客户说「远」「想 7 天拿证」，真问题是<b>没找到就近的办法、不确定自己该考哪种</b>。老师劝他「克服距离」，又把 7 天考证说成「学不到东西」——两下都顶在客户身上。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 退伍兵纠结「价格、距离、通勤」→ 本地学员 + 邀参观<em>卡 10 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>反正还有时间嘛，所以再考虑一下</p>
+    <p class="bub s"><span class="who">老师</span>宁乡有个健匠很有名的 / 他自己也是体德毕业的 / 他们都是找体德要人的</p>
+    <p class="bub s"><span class="who">老师</span>你到时候要回宁乡工作，我都可以推荐去他那里</p>
+    <p class="bub s"><span class="who">老师</span>你到长沙可以先参观一下嘛 / 有时间来学校参观一下咯，实地看一下嘛</p>
+    <p class="bub c"><span class="who">客户</span>距离近一点我也果断报了</p>
+    <p class="bub s"><span class="who">老师</span>（11-10）如果是11号的，还有禁忌表，体检，定金，信息搜集表 / 你要是要进这个班，今天就先定好 → 500 预定码 → 拉群、发信息搜集表，次日开学</p>
+    <p class="fix">客户卡的是「太远、不熟」。老师没劝，给的是<b>本地的证据</b>：「宁乡有个健匠，老板自己就是体德毕业的，他们都找体德要人」，再把门槛降到「先来参观」。11-10 客户说「距离近一点我也果断报了」，当天定 11 号班，次日开学。</p>
+  </div>
+
+  <p class="cue">第四个案例：一口气问三个问题，被一句反问问回去</p>
+  <div class="case">
+    <p class="ct">「好考吗、这么贵啊、有证能做什么」→ 老师反问「有想法转行当健身教练吗」<em>卡 06 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>好考吗 / 这么贵啊 / 有证能做什么</p>
+    <p class="bub s"><span class="who">老师</span>这个证书是当教练的呢 / 如果咱们不当教练就不用考来着 / 咱们有想法转行当健身教练嘛 / 那咱们有意向的入行证书波 哥</p>
+    <p class="fix">客户连问三个问题——难不难、为什么贵、考了能干嘛。老师一句没答，<b>用反问把球踢了回去</b>。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 银行 29 岁想转行，怕「小城市没环境、花了钱没就业」→ 给路径和证据<em>卡 06 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>主要是担心小城市健身环境不好 / 怕花了钱花了时间，最后没有就业，或者说混得很差</p>
+    <p class="bub s"><span class="who">老师</span>有学生回自己家三四线城市工作，也有做自由教练、回老家也做得很好</p>
+    <p class="bub s"><span class="who">老师</span>先在一线城市待半年到一年积累资源和上课经验，再回到柳州，你的教学经验和执教水平就是比较拔尖的</p>
+    <p class="bub s"><span class="who">老师</span>你有这个顾虑是正常的（再用行业现状和刚毕业学生的就业反馈回应）</p>
+    <p class="bub c"><span class="who">客户</span>（10-13）预计四点到 → 我去拿房卡下来等你</p>
+    <p class="fix">客户嘴上是「环境不好」，真卡点是<b>「怕花了钱没结果」</b>。老师没劝他来大城市，给的是「先积累、再回去」的路径和别人走通过的证据。10-13 他自己开车到校报到。</p>
+  </div>
+
+  <div class="gain">
+    <b>对你有什么用</b>
+    <ol>
+      <li>不对着假卡点使劲。客户要陪女朋友，你讲半天就业保障；他妈妈怕青春饭，你讲行业前景——力气花了，门没动。<em>少白费一轮口水。</em></li>
+      <li>只回应一个点，客户才觉得你听懂了。「你有这个顾虑是正常的」+ 一条能核对的事，比十句全面介绍有用。<em>少一次「答非所问」。</em></li>
+      <li>有验收标准。回完这一句，看客户有没有继续聊、有没有给日期、有没有要名额——有，就是接住了；没有，换个问法再来。<em>不用瞎猜自己在不在点上。</em></li>
+    </ol>
+  </div>
+
+  <div class="drop"><b>这一节要落下的</b><span>先诊断，再开方。嘴上说的常不是真卡点——分清钱、时间、家人，只回那一个。</span></div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="sec" id="s4">
+  <div class="sh"><span class="no">04</span><h2>③ 再举证回应：只回他那句卡点</h2><span class="min">6 分钟</span></div>
+  <p class="goal">这一段要解决：<b>只回应他那句卡点，拿能核对的事实说话。</b>不是讲道理、不是争对错、不是甩一句「肯定可以」。</p>
+
+  <p class="say">第三个要点：<b>再举证回应。</b>接住、认准卡点之后，很多人下一句就滑回了老习惯——安慰、讲道理、表决心。</p>
+  <p class="say">举证回应只干一件事：<b>他说卡在哪，你就拿能核对的事回那一个点。</b>别的一概不多讲。</p>
+
+  <div class="rule">
+    <p class="rt">记住这四句（卡在哪 → 拿什么回应）</p>
+    <p><b>卡在钱</b>——给课程价值、费用结构，不是「性价比挺高」；<em>嫌贵就拆账，别争贵不贵。</em></p>
+    <p><b>卡在能力 / 就业</b>——给学员案例、就业数据、真实薪资区间，不是「肯定好找」。</p>
+    <p><b>卡在年龄 / 考不过</b>——给通过率、考试形式、怎么教、能不能休学，<em>不是「不会很难的」。</em></p>
+    <p><b>卡在距离 / 时间</b>——给排期、分阶段、跨校区、就近方案，不是「值得克服」。</p>
+  </div>
+
+  <p class="cue">第一个案例：客户说「学得慢、包过就行」，老师只回了「不会很难的」</p>
+  <div class="case">
+    <p class="ct">客户说「学得慢、怕考不过」，老师只安慰「不会很难的」<em>卡 11 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>我理论这方面可能学的慢一点 / 明年过年28喽，记忆力有所衰退</p>
+    <p class="bub s"><span class="who">老师</span>不会很难的</p>
+    <p class="bub c"><span class="who">客户</span>包过就行</p>
+    <p class="bub s"><span class="who">老师</span>而且你还有两年的健身基础 / 口碑你可以在网上查查，都能查的到</p>
+    <p class="fix">「不会很难的」是安慰，不是举证。客户问「我学得慢怎么办、包过吗」，老师<b>一句能核对的事都没给</b>——考什么、考几次、怎么教，全没有。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 客户「我怕我考不过」→ 三件能核对的事 + 退路<em>卡 11 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我怕我考不过</p>
+    <p class="bub s"><span class="who">老师</span>广州校区带 3 个月的班目前没有考不过的</p>
+    <p class="bub s"><span class="who">老师</span>都是机考的选择题和判断题，系统学习过的同学都说简单，每天都有理论课</p>
+    <p class="bub s"><span class="who">老师</span>上午理论、下午实操验证，哪里不懂一对一讲，课后有作业</p>
+    <p class="bub c"><span class="who">客户</span>中途有事上不了课，课程跟考试时间可以延迟吗</p>
+    <p class="bub s"><span class="who">老师</span>可以先办休学，等有时间了再过来继续学习 / 分了四个阶段，可以一个阶段一个阶段的学</p>
+    <p class="fix">没回「不会的」「很简单」。给的是<b>能核对的事实</b>：没有考不过的、机考选择题判断题、每天有理论、可休学。客户听完，11-12 发来名字电话付了订金。</p>
+  </div>
+
+  <p class="cue">第二个案例：同一句「怕年龄大」，一种回法是「还有 40、50 岁的学生呢」</p>
+  <div class="case">
+    <p class="ct">「28 不至于，我们这还有 40、50 岁的学生呢」<em>卡 12 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>明年过年28喽，记忆力有所衰退</p>
+    <p class="bub s"><span class="who">老师</span>28不至于[捂脸] / 我们这还有40.50岁的学生呢</p>
+    <p class="bub c"><span class="who">客户</span>和20的青年人比不了[捂脸]</p>
+    <p class="bub s"><span class="who">老师</span>不会很难的</p>
+    <p class="fix">「40、50 岁的学生」这句话，客户听完更慌了——他怕的不是「有人比我大」，是<b>「我这个年龄学得慢」没人拿事实回答他</b>。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 35 岁怕年龄最大 → 用这一期的真实人数说话<em>卡 12 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>目前最大年龄报名是多大 / 我挺怕我是那个年龄最大的尴尬</p>
+    <p class="bub s"><span class="who">老师</span>像这个 10 月的班级 35 岁以上会有 5 个 / 开学前 15 天会收集信息，到时可以发给你</p>
+    <p class="bub s"><span class="who">老师</span>35 岁左右还是有的，40 岁以上会少一些 / 这样跟着年轻人也挺好，心态也年轻</p>
+    <p class="bub c"><span class="who">客户</span>（次日）刚忙完 / 这个报名交 500 定金就可以了是吧 → 14:45 付款图</p>
+    <p class="fix">不说「年龄不是问题」。<b>给这一期的人数、给什么时候能发给他</b>，最后接住那句尴尬。第二天客户就回来交了定金。</p>
+  </div>
+
+  <p class="cue">第三个案例：客户拿「半年私教费」来比价</p>
+  <div class="case">
+    <p class="ct">客户说「学半年私教也差不多学会了」，老师只争了一句「系统学习肯定可以」<em>卡 14 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>请私教 / 240一节 / 可以学半年嗷 / 那基本的也学差不多了啊</p>
+    <p class="bub s"><span class="who">老师</span>不是，我的意思来学院系统学习三个月的费用，等于你请半年的私教费用</p>
+    <p class="bub s"><span class="who">老师</span>半年的私教大概率是学不会健身的，但是系统学习肯定可以</p>
+    <p class="fix">客户在算「自己练半年和来学三个月哪个值」。老师只争了一句「系统学习肯定可以」——<b>「肯定可以」四个字，等于没说。</b></p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 被拿来跟减肥营比价：不降价、不贬低，把两笔账拆开<em>卡 14 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>这么贵的吗？我记得我之前去白云区看过，没有这么贵啊 / 我们去减肥训练营一个月才3000块，还包吃住</p>
+    <p class="bub s"><span class="who">老师</span>我们的价格是全国统一的 / 3 个月课程分 4 个阶段，每阶段 3 周</p>
+    <p class="bub s"><span class="who">老师</span>咱们做的不是短期的这种减脂塑形，咱们是一个长期主义，就是把健身作为一个职业发展了</p>
+    <p class="bub s"><span class="who">老师</span>（再摆师资、环境、课程体系、入学保障）</p>
+    <p class="fix">没跟着降价，也没说对方一句不好。<b>把「贵」拆成两样东西：统一价 + 账怎么算</b>：短期减脂是消费，三个月职业班是入行。客户 11-16 付了定金，11-24 到校，11-25 已经坐进教室。</p>
+  </div>
+
+  <p class="cue">第四个案例：应届生问「拿证后交不了社保，好找工作吗」</p>
+  <div class="case">
+    <p class="ct">应届生问社保与就业，老师回「肯定好找」「看门店」<em>卡 15 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>我是应届生，现在属于实习期，拿到教练证之后上岗也不能交五险一金，不能交社保，这种情况好找工作吗？</p>
+    <p class="bub s"><span class="who">老师</span>现在健身房基本入职就会买五险一金啦 / 找工作肯定好找，你再体德时候之后就有就业推荐的</p>
+    <p class="bub c"><span class="who">客户</span>但是你们这有应届生，学完之后去找工作的吗？</p>
+    <p class="bub s"><span class="who">老师</span>一般实习期都是没有的 / 五险通常只针对正式员工 / 所以具体还是看门店</p>
+    <p class="fix">客户问的是「像我这种情况，到底有没有人要」。老师回了三句「肯定好找」「看门店」「一般实习期都是没有的」——<b>一句数据、一个学员案例都没给。</b></p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 「零基础、职高，毕业能直接进么」→ 把就业的底摊开<em>卡 15 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>主要是没在健身房干过也 / 像小白一样，毕业能直接进么</p>
+    <p class="bub s"><span class="who">老师</span>那来这边的基本都是零基础，我们毕业会推荐就业的</p>
+    <p class="bub s"><span class="who">老师</span>目前国内是有两千多家合作单位在合作 / 咱们就业的话存留率在 87% / 还有自己的直营店健萌健身 / 如果不适配这个健身房，可以再次推荐就业</p>
+    <p class="bub s"><span class="who">老师</span>毕业前做简历、拍形象照，按城市和健身房、工作室推荐，过几个月还会回访</p>
+    <p class="fix">客户担心「零基础没人要」。老师给的是<b>能数出来的底</b>：两千多家合作单位、留存率 87%、自营店、不适配再推荐。学历职高也没卡他——11-10 他带着家里人来看校，当天入住，次日开学。</p>
+  </div>
+
+  <p class="cue">第五个案例：22 岁大专问就业，也是「条件行不行」</p>
+  <div class="case">
+    <p class="ct">客户说「没证没人要」，老师只回「可以先参观一下」<em>卡 13 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>面试没证书，基本上都不要 / 我没有证，也没有教学经验 / 很难找到 / 销售可不好干啊</p>
+    <p class="bub s"><span class="who">老师</span>哈哈哈可以先参观一下 / 弟弟咱们16号有新班开班 / 你们啥时候有假啊，要不要来瞅瞅</p>
+    <p class="fix">客户把「没证、没经验、不好干」三个怕都说了。老师没举证，<b>只给了一个参观的邀约，还没约到哪天几点。</b></p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 22 岁大专问就业 → 给薪资区间、给就业边界，再算账<em>卡 13 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>你们自己的学员毕业后一般的薪资情况是怎么样的 / 那个的招聘要求怎么样的</p>
+    <p class="bub s"><span class="who">老师</span>年龄学历身高体重都没问题的</p>
+    <p class="bub s"><span class="who">老师</span>前三个月3-5k左右，需要积累客户和经验；3-6个月，薪资大概在6000-8000左右；一年以上的，1W-1.5W左右</p>
+    <p class="bub s"><span class="who">老师</span>不是那种随便给你丢一家健身房就不管你了的「包就业」，毕业一年都还有持续的就业帮扶和跟踪反馈，不满意，帮找下家</p>
+    <p class="bub s"><span class="who">老师</span>新国职原价21800，交完定金500可以抵2000，21800-2000=19800</p>
+    <p class="fix">客户问「我这样行不行、毕业挣多少」。老师逐条对条件，<b>把三个阶段的薪资和「帮到哪一步」都摊开</b>，最后落到 19800 的账。11-09 付款，12-08 到校。</p>
+  </div>
+
+  <p class="cue">接住他们的反驳</p>
+  <p class="say">有人会说：我讲了呀，这些数据我都发过，他不信。</p>
+  <p class="say">你发的是「我们很好」，他要听的是「<b>对我这个情况</b>怎么样」。他说 35 岁怕年龄大，你回「我们这还有 40、50 岁的学生呢」——那是「我们很好」；你回「这个 10 月的班 35 岁以上有 5 个」，才是「对你」。<b>举证要对得上他那句卡点，不对点的，都算辩解。</b></p>
+
+  <div class="gain">
+    <b>对你有什么用</b>
+    <ol>
+      <li>不用降价。大部分「贵」「怕」「不好找」，靠能核对的事实就能接，不是靠让价。<em>少让一次优惠。</em></li>
+      <li>不用争输赢。你说「肯定可以」他不信；你说「带 3 个月的班目前没有考不过的」，他没法反驳。<em>少一轮拉扯。</em></li>
+      <li>他能拿去转述。「两千多家合作单位、87% 留存、前三个月 3-5k」这种话，客户是能带回家讲给爸妈听的。<em>你不在场，事实替你说话。</em></li>
+    </ol>
+  </div>
+
+  <div class="drop"><b>这一节要落下的</b><span>只回他那句卡点，拿能核对的事说话。举证，不是辩解。</span></div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="sec" id="s5">
+  <div class="sh"><span class="no">05</span><h2>④ 给出可执行的下一步：时间、动作、退路</h2><span class="min">6 分钟</span></div>
+  <p class="goal">这一段要解决：<b>把「再想想」落成今天或这周就能做的一个动作。</b>报准班期、锁名额、交定金扫码、到校体检——并且说清可延期、可退的退路。</p>
+
+  <p class="say">第四个要点：<b>给出可执行的下一步。</b>这一条最容易被当成「我最后说了句你考虑好联系我」。不是。</p>
+  <p class="say">可执行的下一步，是三样东西，缺一样客户就悬着：<b>时间、动作、退路。</b></p>
+
+  <div class="rule">
+    <p class="rt">记住这三句（下一步 = 三样东西）</p>
+    <p><b>时间</b>——几号开班、哪天回访、优惠哪天截止。<em>不是「年后再说」「明年有优惠告诉你」。</em></p>
+    <p><b>动作</b>——扫码、交定金、发姓名电话、填信息、体检。<em>不是「随时联系我」。</em></p>
+    <p><b>退路</b>——可延期、可退、可休学、可跨校区、分阶段。<em>没有退路，客户不敢当场定。</em></p>
+  </div>
+
+  <p class="cue">第一个案例：客户说「等毕业再去」，老师只回了「没问题」</p>
+  <div class="case">
+    <p class="ct">「我先问问，等毕业再去」→「没问题 那我继续给你介绍课程内容吧」<em>卡 16 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>我先问问 / 等毕业再去</p>
+    <p class="bub s"><span class="who">老师</span>没问题 那我继续给你介绍课程内容吧</p>
+    <p class="bub s"><span class="who">老师</span>（四个阶段、四个校区、不考证 19300 443节课 / 考证 2.18 到 2.62）</p>
+    <p class="fix">客户给了一个时间点「等毕业」。几月毕业、毕业那期哪天开班、什么时候再联系——<b>一个都没问、没约。</b></p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 「今晚跟家里说」→ 把商量和定班接成一天的事<em>卡 16 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我晚上在跟家里说一声就行</p>
+    <p class="bub s"><span class="who">老师</span>可以啊，你今天晚上跟家里人说好了，就可以把班次定下来了</p>
+    <p class="bub s"><span class="who">老师</span>你预定好班次以后，我可以帮你开通这个线上课，提前学习，到时候过来上手也快</p>
+    <p class="bub s"><span class="who">老师</span>（次日）那就等你跟家里沟通完，没问题的话，我们明天就把班次定下来</p>
+    <p class="bub c"><span class="who">客户</span>（10-16）老师我跟家里商量好了，家里让我干到12月再去…我还是报名12月16号的班吧</p>
+    <p class="bub s"><span class="who">老师</span>可以的，那先预定南京校区12.16号的班次 / 付完截图给我哈 → 好滴，收到啦</p>
+    <p class="fix">没催单，也没说「商量好再说」。<b>把「商量」和「定班」接成一天的事</b>，再给一个「开通线上课提前学」的理由。客户 10-16 自己回来把班定了。</p>
+  </div>
+
+  <p class="cue">第二个案例：「年前不行」的收尾，是「明年有优惠告诉你」</p>
+  <div class="case">
+    <p class="ct">「时间上年前是不行了」→「明年有优惠啥的好跟你说」<em>卡 17 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>费用呢 时间上年前是不行了</p>
+    <p class="bub s"><span class="who">老师</span>年前确实紧张这都马上过年啦hhh / 我们三个月的培训加考证的费用是21800</p>
+    <p class="bub c"><span class="who">客户</span>好的 有不懂的再联系你</p>
+    <p class="bub s"><span class="who">老师</span>好叻哥 / 明年有优惠啥的好跟你说</p>
+    <p class="fix">客户说「年前不行」，老师顺着说「是挺紧张的」，最后一句是<b>「明年有优惠告诉你」</b>——年后第一期几号开、能不能先占名额，全悬着。客户「有不懂的再联系你」，就结束了。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 客户回来那一刻，把动作链一次说全<em>卡 18 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我可能得晚两天，我家里还有点点事</p>
+    <p class="bub s"><span class="who">老师</span>好呢，没问题呀</p>
+    <p class="bub c"><span class="who">客户</span>（两天后）可以，我晚上考虑一下就交订金</p>
+    <p class="bub s"><span class="who">老师</span>我后台给你生成报名码 / 你这个二级运动员证可以减免1000学费 / 你先交定金，然后安排一下入学体检，填一下入学信息 / 付款后截图发我就行</p>
+    <p class="bub c"><span class="who">客户</span>（20:13）OK了 + 付款图 → 好呐。感谢信任噢</p>
+    <p class="fix">客户说「晚两天」，先答「好呢，没问题呀」把他的心放下；<b>等客户说「今晚交订金」，当场把五步讲完</b>：报名码、减免、定金、体检、填信息。当晚 20:13 付款，后面按步骤体检、填表，11-10 已经入住。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 客户「考虑一下」→ 先把班期报准，再主动帮留名额<em>卡 17 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我考虑一下，计划好了应该就参加11月的</p>
+    <p class="bub s"><span class="who">老师</span>可以的，11月是25号开班</p>
+    <p class="bub s"><span class="who">老师</span>大概什么时候能确定下来，我帮你留意下名额</p>
+    <p class="bub c"><span class="who">客户</span>（11-22）我这个报名缴费就可以入住宿舍了吧</p>
+    <p class="bub s"><span class="who">老师</span>提前1-2天到校，填一个住宿信息就可以 / 25号开学，你明后天到都可以</p>
+    <p class="bub s"><span class="who">老师</span>（11-23）今天安排好，明天早上去做体检，25号开学 → 11-24 到校「到了」「我在食堂了」</p>
+    <p class="fix">没只回「好的」。先<b>把日期报准（25 号开班）</b>，再<b>主动帮留名额</b>。客户 11-22 回来，三天后已经在校吃食堂了。</p>
+  </div>
+
+  <p class="cue">第三个案例：「那个太贵了」之后，老师说「根据自己的情况选择就可以」</p>
+  <div class="case">
+    <p class="ct">客户说「那个太贵了」，老师回「根据自己的情况选择就可以」<em>卡 19 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>那个太贵了</p>
+    <p class="bub s"><span class="who">老师</span>三个月的时间和2.5W左右的费用，确实是一笔不少的支出，根据自己的情况选择就可以</p>
+    <p class="bub s"><span class="who">老师</span>如果单考一个证书上岗，说实话很难挣到钱 / 这个还是提前跟你说下</p>
+    <p class="fix">这句话说得很诚恳，也很客气——但「根据自己的情况选择」等于<b>把选择推回给客户，还没给任何可选的路</b>：预算多少、能不能拆开、有没有台阶，一个没有。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 客户定下「成都首批 12.9 ACE」→ 金额、减免、补款一步算清<em>卡 19 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>成都首批的 / 老师我报名12.9 / 那就ace</p>
+    <p class="bub s"><span class="who">老师</span>新国职和 ACE 首期班减 1500，ACE-APT 24800-1500=23300，退役军人再减 1000</p>
+    <p class="bub s"><span class="who">老师</span>需要你发一下姓名和电话号码给我哈，我去后台生成一个报名码噢</p>
+    <p class="bub s"><span class="who">老师</span>500定金呢 → 发收款码 → 你付完了截图发给我就行哈，我发给财务老师噢~</p>
+    <p class="bub s"><span class="who">老师</span>24800-首期班优惠1500-退役军人优惠1000=22300，22300-定金500=21800</p>
+    <p class="fix">客户先前担心的是「去大连就业怎么办」，老师答了「你去其他城市，我们也免费推荐就业的」。客户一给信号，<b>当场把优惠、定金、补款算到分</b>。17:05 付款图到。</p>
+  </div>
+
+  <p class="cue">第四个案例：「过段时间来了解」</p>
+  <div class="case">
+    <p class="ct">「那我再挣点钱吧」「过段时间来了解」→「有不懂的随时联系我」<em>卡 20 · 未达标</em></p>
+    <p class="bub c"><span class="who">客户</span>那我再挣点钱吧 / 过段时间来了解</p>
+    <p class="bub s"><span class="who">老师</span>嗯呢，您有不懂的可以随时联系我 / 正好也可以先自己接触一下健身，练一下呀</p>
+    <p class="fix">客户说「过段时间」，老师回「随时联系我」——<b>「过段时间」是哪天，没人知道</b>；「挣点钱」差多少、要多久，也没人问。</p>
+  </div>
+  <div class="case">
+    <p class="ct">接住的 · 「时间不太够、要去新疆」→ 分阶段学 + 1 月 13 号班 + 定金退路<em>卡 20 · 右栏成交</em></p>
+    <p class="bub c"><span class="who">客户</span>我大概想了解一下价格方面的 / 我得考虑一下，就是包含课程的费用之后</p>
+    <p class="bub s"><span class="who">老师</span>住宿费750-850一个月包水电，2500左右3个月，学费23600+2550+3600吃=29750</p>
+    <p class="bub c"><span class="who">客户</span>对于我来说，时间不太够 / 去新疆忙一会儿 / 因为新疆我对象在那里</p>
+    <p class="bub s"><span class="who">老师</span>可以的，咱们是支持分阶段学习的 / 那你1月份报名入学的话就可以报1月13号这个班</p>
+    <p class="bub s"><span class="who">老师</span>定金是500，可以开通线上课提前预习 / 定金提前报名也可以锁定班期和优惠，如果不来可以延期或者退款</p>
+    <p class="bub c"><span class="who">客户</span>那就29号的吧 → 14:21 付定金「好了」</p>
+    <p class="fix">客户担心「时间不够、要去新疆」。老师没劝他放弃，<b>给的是排得开的办法（分阶段 + 1 月 13 号班）和敢交定金的理由（500、线上课、可延期可退）</b>。客户当场就定了。</p>
+  </div>
+
+  <p class="cue">收尾前，三个空填满没有</p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>客户说</th><th>别这么收尾</th><th>换成这么收</th></tr></thead>
+      <tbody>
+        <tr><td>「我先问问，等毕业再去」</td><td>「没问题，那我继续介绍课程」<em>（卡 16）</em></td><td class="to">问清几月毕业，报毕业那期的开班日，约好回访日（卡 16 右）</td></tr>
+        <tr><td>「年前不行，年后再说」</td><td>「明年有优惠告诉你」<em>（卡 17/18）</em></td><td class="to">报年后第一期开班日，给先占可退名额（卡 18 右）</td></tr>
+        <tr><td>「那个太贵了」</td><td>「根据自己的情况选择」<em>（卡 19）</em></td><td class="to">问清预算，给可退的台阶和具体日期（卡 19 右）</td></tr>
+        <tr><td>「过段时间来了解」</td><td>「有不懂的随时联系我」<em>（卡 20）</em></td><td class="to">推出分阶段班期 + 可延期可退定金（卡 20 右）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="gain">
+    <b>对你有什么用</b>
+    <ol>
+      <li>把「以后」变成「哪天」。班期、回访日一说准，客户就不用自己惦记着。<em>少一次「改天再说」。</em></li>
+      <li>退路讲清，客户才敢当场定。500 定金可延期可退、线上课先学——这句话不是让步，是替他卸下顾虑。<em>少一个「我再想想」。</em></li>
+      <li>客户不走，名单才是活的。哪怕这次没定，你约好回访日，他还在你的表里。<em>少一个死名单。</em></li>
+    </ol>
+  </div>
+
+  <div class="drop"><b>这一节要落下的</b><span>「考虑好联系我」不是下一步。有日期、有动作、有退路，客户才敢说「那就现在定」。</span></div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="sec" id="s6">
+  <div class="sh"><span class="no">06</span><h2>收口：这周只做一件事</h2><span class="min">2 分钟</span></div>
+  <p class="goal">这一段要解决：<b>收成一句能带走的口诀，和一个这周就能做的动作。</b></p>
+
+  <p class="say">四个要点，其实是一条路。</p>
+  <p class="say"><b>先接住</b>，是让你听清他卡在哪——先处理人，再谈事。</p>
+  <p class="say"><b>识别真正卡点</b>，是让你认准方向——嘴上说的常不是真卡点，先诊断，再开方。</p>
+  <p class="say"><b>再举证回应</b>，是让你只回那一个点——拿能核对的事说话。</p>
+  <p class="say"><b>给出可执行的下一步</b>，是让你把「再想想」落到一个日子、一个动作、一条退路。</p>
+  <p class="say">听清、认准、回准、落定。就这八个字——做没做到，拿他有没有继续聊、有没有给下一步来验收。</p>
+
+  <div class="meta">
+    <span class="mt">这么比方</span>
+    <p>这四个不是四条规矩，是<b>一张问诊单</b>。<br>
+    你不用背它。它只在你准备回一句「好的」「没事的」「有需要再联系我」的时候，提醒你一句：<b>等一下，他刚才说的是疼，不是再见。</b></p>
+  </div>
+
+  <div class="tbl">
+    <table>
+      <thead><tr><th>习惯这么讲</th><th>客户听到的</th><th>换成这么讲</th><th>客户听到的</th></tr></thead>
+      <tbody>
+        <tr><td>「好了，没事嘞」</td><td>老师也没办法</td><td class="to">「爸妈的角度跟咱不一样，也可以拉个群，我直接解答」</td><td>老师愿意帮我跟家里说</td></tr>
+        <tr><td>「不会很难的，还有 40、50 岁的学生呢」</td><td>他没听清我怕什么</td><td class="to">「带 3 个月的班目前没有考不过的，机考选择题判断题」</td><td>他在拿事实回答我</td></tr>
+        <tr><td>「明年有优惠啥的好跟你说」</td><td>那今年就算了吧</td><td class="to">「年后第一期几号开班，先帮你占个可退的名额」</td><td>现在就能办一件事</td></tr>
+        <tr><td>「有不懂的随时联系我」</td><td>那我慢慢想吧</td><td class="to">「500 定金可延期可退，现在就能先上线上课」</td><td>敢现在就定</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="cue">最后一段，慢，看着他</p>
+  <p class="say">这周我不要求大家全做到。就一件事——</p>
+  <p class="say">把手上那些「再想想」「跟家里商量」「年后再说」之后就没下文的客户，翻一遍。</p>
+  <p class="say">看他当时那句卡点，你接没接；接下来那句，你是举证了，还是安慰了；收尾那句，有没有日期、动作、退路。</p>
+  <p class="say">补一句过去。不用改话术，不用背东西。你会发现，有些客户不是走了，<b>是你那句「好的」把他送走的。</b></p>
+  <p class="say">这些不是用来要求大家的，是用来帮大家的。下周不看谁背得熟，<b>就看谁把一个「再想想」聊回了下一句。</b></p>
+
+  <div class="drop"><b>全场只记这一句</b><span>客户说「再想想」，不是句号，是逗号。</span></div>
+</section>
+
+<!-- ============ Q&A ============ -->
+<section class="app" id="qa">
+  <span class="tag">不讲，备着</span>
+  <h2>可能被问到</h2>
+  <p class="note">这四句现场大概率有人问。答的时候先认他的难，再给一句能用的。</p>
+
+  <div class="qa">
+    <p class="qq">「客户都说再想想了，我再追会不会烦？」</p>
+    <p class="aa">追的不是「考虑好了吗」，是<b>帮他把卡点拆开，或者给一个可退的动作</b>。<br>
+    问一句「你主要是在纠结时间、费用，还是家里人那块？」——客户一般不烦这个，烦的是你什么都不问，只催结果。</p>
+  </div>
+  <div class="qa">
+    <p class="qq">「我每一句都回了呀，怎么还叫没接住？」</p>
+    <p class="aa">回话不等于接住。他问「学得慢怎么办」，你回「不会很难的」——<b>回了，但没接。</b><br>
+    接住是：认下他那句顾虑，再还原成具体卡点（怕理论考不过、怕年龄大、怕钱不够）。他听完能往下说，才叫接住。</p>
+  </div>
+  <div class="qa">
+    <p class="qq">「四个要点是不是每句话都得走一遍？」</p>
+    <p class="aa">不用。四要点是<b>顺序，不是流程表</b>。大部分时候，先接住、认准他真卡在哪、只回那一个点、给一个日期就够了。<br>
+    只有当你发现「我照着他说的回应了，他还在绕」，才回头查第二步：<b>一开始是不是认错了真卡点。</b></p>
+  </div>
+  <div class="qa">
+    <p class="qq">「下一步我也给了，他还是不回？」</p>
+    <p class="aa">对照三样：<b>时间、动作、退路。</b>「年前不行」你回「明年有优惠告诉你」——三样都没给；<br>
+    回「年后第一期班几号开，先交 500 定金可延期可退，帮你先把名额占上，周几我再跟你确认」——三样都在。<b>缺哪样，客户就悬在哪样。</b></p>
+  </div>
+</section>
+
+<!-- ============ 随身卡 ============ -->
+<section class="app" id="card">
+  <span class="tag">打印一页</span>
+  <h2>随身卡</h2>
+  <p class="note">贴在工位上那一张。不讲，只发。</p>
+
+  <div class="card">
+    <h3>每次收尾前看一眼，遇到「再想想」对一遍</h3>
+    <p class="k">不用背术语，记住「先接住、认准真卡点、再举证、给下一步」</p>
+    <dl class="kv">
+      <dt>先接住</dt>
+      <dd>他说「家里不支持」→ 先站他这边，再<b>把父母请进来</b>（拉群 / 视频）<br>
+      他说「太贵了」→ 先认下，再问「<b>跟什么比</b>」<br>
+      他说「再想想 / 勿回」→ 别推课程，问一句<b>在纠结哪一条</b><br>
+      他说「年前不行」→ 别催，接住他现在的难</dd>
+      <dt>认准真卡点</dt>
+      <dd>他说「没钱」→ 问差多少、什么时候能凑齐<br>
+      他说「明年 / 年后」→ 问是时间排不开，还是要陪对象、等家人点头<br>
+      他说「太远 / 只考 7 天」→ 问清是自用还是从业，给就近方案</dd>
+      <dt>再举证</dt>
+      <dd>卡钱 → 拆账：全国统一价、3 个月 4 阶段、长期职业 vs 短期减脂<br>
+      卡考不过 / 年龄 → 「带 3 个月的班目前没有考不过的」、这期 35 岁以上有几个<br>
+      卡就业 → 2000 多家合作单位、留存率 87%、前三个月 3-5k、一年以上 1W-1.5W<br>
+      卡零基础 / 学历 → 「来这边的基本都是零基础」、职高也收</dd>
+      <dt>给下一步</dt>
+      <dd>时间 → 几号开班、哪天回访（11 月 25 号、1 月 13 号、1 月 6 号、12.16）<br>
+      动作 → 报名码、500 定金、发姓名电话、体检、填信息<br>
+      退路 → 可延期、可退、可休学、可跨校区、分阶段</dd>
+      <dt>验收</dt>
+      <dd>回完这一句，看他有没有<b>继续聊、给日期、要名额</b>。有 → 接住了；没有 → 换个问法</dd>
+      <dt>一句话</dt>
+      <dd><b>客户说「再想想」，别回「好的」。</b>先接住，认准他真卡在哪，再只回那一个点，给一个能办的动作和退路。</dd>
+      <dt>这周</dt>
+      <dd>翻 10 个「再想想」之后没下文的客户，补一句接住 + 一个日期。</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <b>数据出处</b>　漏斗 36 / 36 / 35 / 28 / 11 / 7（110 组进线）为团队月度口径；48 个已成交会话、5376 条客户消息、客户主动递顾虑 123 次、接住并往下问 7 次（不到 6%）为此前盘点口径。四个要点的全部原话与数字（500 定金、可延期可退、19300／19800／21800／29750、24800－1500－1000＝22300、2000 多家合作单位、87% 留存、3-5k／6-8k／1W-1.5W、11 月 25 号、1 月 13 号、1 月 6 号、12.16 等）逐句取自异议处理案例页当前展示的 20 组卡（① 01–05／② 06–10／③ 11–15／④ 16–20）的正反例原话与批注。<br>
+  <b>案例出片</b>　全部逐句取自案例页展开卡的原话；页面上不写线索号，稿子里也一律不报。演讲时如需指定某一条，按「画像 + 在讲哪个要点」说，例如「家里人不支持那位」「怕年龄最大那位」「爸妈想一起看那条」。
+</footer>
+
+</div>
+
+</body>
+</html>

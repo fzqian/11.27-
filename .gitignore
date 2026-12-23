@@ -1,0 +1,19 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# 临时与日志
+*.tmp
+*.log
+*.bak
+~$*
+_备份/
+_快照/
+_状态/
+_接口探测/
+_归档/
+.埋点备份_*/
+node_modules/

@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>异议处理｜体德智训 · 阶段 5</title>
+<meta name="description" content="异议处理教材版：达到标准四个要点（① 先接住 / ② 识别真正卡点 / ③ 再举证回应 / ④ 给出可执行的下一步）+ 按四要点分四块、每块 5 组共 20 组正反案例，聊天记录整段标色，逐字可查。">
+<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/manual.css?v=2">
+<link rel="stylesheet" href="assets/livechat.css?v=5">
+<link rel="stylesheet" href="assets/kit.css?v=1">
+<link rel="stylesheet" href="assets/qrail.css?v=3">
+<style>
+/*XREF-CSS-BEGIN*/
+/* 案例内对照块（由 _状态/建异议处理页.py 从配置生成，改配置重跑即可，勿手改）
+   视觉与《价值传递-正反对照》页保持一致：白卡 + 微信式气泡。 */
+.xref{margin:30px 0 10px}
+.xref-hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:0 2px 12px;border-bottom:1px solid var(--line2)}
+.xref-hd .xt{font-size:11px;font-weight:700;letter-spacing:.1em;color:#A33F31;
+  background:#FAF0ED;border:1px solid #F0DAD3;border-radius:999px;padding:2px 9px;line-height:17px}
+.xref-hd .xtt{font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:.01em}
+.xref-hd .xtt em{font-style:normal;color:#A33F31;font-family:var(--mono);font-size:14px}
+.xref-hd .xn{margin-left:auto;font-size:11.5px;color:var(--ink3);line-height:1.5;text-align:right;
+  max-width:58%;flex:0 1 auto}
+.xref-body{margin-top:16px}
+
+/* ---------- 单组：一张白卡 ---------- */
+.xr{background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:20px 22px 22px;margin:0 0 16px;box-shadow:0 1px 2px rgba(22,32,44,.04)}
+.xr:last-child{margin-bottom:4px}
+.xr-h{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.xr-no{font:700 13px/1 var(--mono);color:var(--ink3);letter-spacing:.08em}
+.xr-type{background:#FAF0ED;color:#A33F31;border:1px solid #F0DAD3;border-radius:999px;
+  padding:2px 10px 3px;font-size:12.5px;font-weight:700}
+.xr-who{color:var(--ink2);font-size:13.5px}
+.xr-st{font-size:12px;font-weight:700;color:#fff;padding:2px 9px 3px;border-radius:999px;letter-spacing:.02em}
+.xr-meta{margin-left:auto;display:flex;align-items:center;gap:8px}
+.xr-lv{font:700 12px/1 var(--mono);color:var(--ink2);background:#EFF4F3;
+  border:1px solid var(--line);border-radius:999px;padding:3px 9px 4px;letter-spacing:.04em}
+.xr-lv i{font-style:normal;color:var(--ink3);font-weight:600;margin-right:3px}
+.xr-id{font:600 12.5px/1 var(--mono);color:var(--ink3);border:1px dashed var(--line);
+  border-radius:6px;padding:4px 8px;background:#FCFBF7}
+.xr-scene{margin:14px 0 16px;font-size:15px;line-height:1.72;color:#3C4553}
+.xr-scene b{color:var(--ink);font-weight:700}
+
+/* ---------- 两栏 ---------- */
+.xr-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.xr-col{border:1px solid var(--line);border-radius:12px;padding:15px 16px 16px;
+  background:#FCFBF8;display:flex;flex-direction:column;min-width:0}
+.xr-col.bad{background:#FDF8F6;border-color:#F0DAD3}
+.xr-col.good{background:#F7FBFA;border-color:#D6E8E2}
+.xr-col h3{margin:0 0 2px;font-size:13px;letter-spacing:.09em;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700}
+.xr-col.bad h3{color:#A33F31}
+.xr-col.good h3{color:#0E9F6E}
+.xr-col h3 span{font-weight:400;letter-spacing:0;color:var(--ink3);font-size:12.5px}
+/* 「✓ 已成交」：正例是不是真成交，决定了老师敢不敢照着讲。
+   目录名不作数（里面混着退单的），所以每一组都按原文核过再标，鼠标悬停给出依据。 */
+.xr-col h3 .xr-deal{background:#E6F9F1;color:#0B7A55;border:1px solid #7FC4AE;border-radius:999px;
+  padding:1px 8px 2px;font-size:11.5px;font-weight:700;letter-spacing:.02em;cursor:help;
+  font-weight:700;white-space:nowrap}
+
+/* ---------- 气泡（微信观感） ---------- */
+.xr-ms{margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.xr-row{display:flex;flex-direction:column;max-width:100%}
+.xr-row.c{align-items:flex-start}
+.xr-row.s{align-items:flex-end}
+.xr-w2{font-size:11.5px;color:var(--ink3);margin:0 4px 3px;letter-spacing:.02em}
+.xr-bub{max-width:94%;padding:8px 12px 9px;border-radius:10px;font-size:14.5px;line-height:1.68;
+  color:#111;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.xr-row.c .xr-bub{background:#fff;border:1px solid #DCDCDC}
+.xr-row.s .xr-bub{background:#95EC69;border:1px solid #7FD254}
+.xr-row.s .xr-bub.img{background:#EAF2FB;border-color:#CFE0F5;color:#4A6B8F;font-size:13.5px}
+.xr-bub.bad{box-shadow:0 0 0 2px #E8A79B}
+.xr-bub.good{box-shadow:0 0 0 2px #7FC4AE}
+
+/* ---------- 要点条（照《接通建联》页：①说明 + 圈号 + 竖色条） ---------- */
+.xr-band{border-left:3px solid var(--line);border-radius:3px 6px 6px 3px;
+  padding:5px 10px 6px;font-size:12.5px;line-height:1.62;font-weight:600;margin:2px 0 0}
+.xr-band b{font-weight:800;margin-right:5px}
+.xr-chips{display:flex;gap:3px;margin:0 4px 3px}
+.xr-row.s .xr-chips{justify-content:flex-end}
+.xr-row.c .xr-chips{justify-content:flex-start}
+.xr-chip{color:#fff;font-size:10px;line-height:1.35;padding:1px 4px 2px;border-radius:3px;
+  font-weight:700;letter-spacing:.02em}
+.xr-row .xr-bub{position:relative}
+.xr-bar{position:absolute;top:6px;bottom:6px;left:0;width:3px;border-radius:2px}
+.xr-row.s .xr-bar{left:auto;right:0}
+.xr-row.c .xr-bub.tg{padding-left:17px}
+.xr-row.s .xr-bub.tg{padding-right:17px}
+
+/* ---------- 结论 ---------- */
+.xr-note{margin:15px 0 0;padding:10px 0 0 12px;margin-top:auto;
+  border-left:3px solid var(--line);font-size:14px;color:#3C4553;line-height:1.78}
+.xr-col.bad .xr-note{border-left-color:#E8A79B}
+.xr-col.good .xr-note{border-left-color:#7FC4AE}
+.xr-col.bad .xr-note b{color:#A33F31}
+.xr-col.good .xr-note b{color:#0E9F6E}
+.xr-vd{margin:11px 0 0;font:12.5px/1.6 var(--mono);color:var(--ink3)}
+.xr-vd em{font-style:normal;color:#A33F31;font-weight:700}
+.xr-jg{margin:18px 0 0;padding-top:15px;border-top:1px dashed var(--line);
+  font-size:14.5px;line-height:1.78;color:#26303C}
+.xr-jg b{color:#8A6A1F;letter-spacing:.04em;margin-right:4px}
+
+@media (max-width:880px){
+  .xref-hd .xn{margin-left:0;width:100%;text-align:left}
+  .xr-cols{grid-template-columns:1fr}
+  .xr{padding:16px 15px 18px;border-radius:13px}
+  .xr-meta{margin-left:0;flex-wrap:wrap}
+  .xr-bub{font-size:14px}
+}
+
+/* ---------- 卡内切换：要点版 / 完整版 ----------
+   不弹层。点「完整版」就在卡片里把左右两栏换成整段会话，两栏并排、
+   各自滚动 —— 同一屏里能对着看「同一个问题两边怎么答」。 */
+.xrmodes{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 13px}
+.xrmode{appearance:none;font:inherit;font-size:13px;line-height:1;display:inline-flex;align-items:baseline;
+  padding:8px 14px 9px;border-radius:999px;cursor:pointer;background:#fff;
+  border:1px solid rgba(31,58,95,.22);color:#3F5675;
+  transition:background .15s,color .15s,border-color .15s,box-shadow .15s}
+.xrmode b{font-weight:700;margin:0 2px 0 5px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.xrmode:hover{background:#FBF9F3}
+.xrmode:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.xrmode.on{background:#1F3A5F;border-color:#1F3A5F;color:#fff;box-shadow:0 1px 4px rgba(31,58,95,.28)}
+.xrmode.on b{color:rgba(255,255,255,.72)}
+.xrmtip{margin-left:auto;font-size:11.5px;color:var(--ink3);letter-spacing:.01em}
+[data-xmode-pane][hidden]{display:none !important}
+
+/* ---------- 完整版：两栏并排，各自滚动 ---------- */
+.xfcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.xfcol{border:1px solid var(--line);border-radius:12px;padding:12px 13px 13px;background:#FCFBF8;
+  display:flex;flex-direction:column;min-width:0}
+.xfcol.bad{background:#FDF8F6;border-color:#F0DAD3}
+.xfcol.good{background:#F7FBFA;border-color:#D6E8E2}
+.xfchd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.xfchd b{font-size:13px;letter-spacing:.08em;font-weight:700}
+.xfcol.bad .xfchd b{color:#A33F31}
+.xfcol.good .xfchd b{color:#0E9F6E}
+.xfchd span{font-size:12px;color:var(--ink3)}
+.xfjump{margin-left:auto;appearance:none;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:5px 10px 6px;font:inherit;font-size:12px;color:var(--ink2);
+  cursor:pointer;line-height:1.2;white-space:nowrap}
+.xfjump:hover{border-color:#D9D2C2;color:var(--ink)}
+.xfchat{height:clamp(340px,54vh,560px);overflow:auto;-webkit-overflow-scrolling:touch;
+  border-radius:9px;padding:12px 10px 16px;color:#111;overscroll-behavior:contain;
+  /* 上下渐隐：滚到中段时提示「上面/下面还有」，不靠滚动条也知道能滚 */
+  background:
+    linear-gradient(#EDEDED 40%,rgba(237,237,237,0)) center top,
+    linear-gradient(rgba(237,237,237,0),#EDEDED 60%) center bottom,
+    radial-gradient(farthest-side at 50% 0,rgba(0,0,0,.15),rgba(0,0,0,0)) center top,
+    radial-gradient(farthest-side at 50% 100%,rgba(0,0,0,.15),rgba(0,0,0,0)) center bottom,
+    #EDEDED;
+  background-repeat:no-repeat;
+  background-size:100% 44px,100% 44px,100% 15px,100% 15px;
+  background-attachment:local,local,scroll,scroll;
+  scrollbar-width:thin;scrollbar-color:#C4C9D0 #EDEDED}
+.xfchat::-webkit-scrollbar{width:11px}
+.xfchat::-webkit-scrollbar-thumb{background:#C4C9D0;border:3px solid #EDEDED;border-radius:6px}
+.xfchat::-webkit-scrollbar-thumb:hover{background:#AEB4BC}
+.xfchat::-webkit-scrollbar-track{background:transparent}
+.xffoot{margin:9px 0 0;font-size:11.5px;color:var(--ink3);line-height:1.55}
+.xfnote{margin:11px 0 0;padding:9px 0 0 11px;border-left:3px solid var(--line);
+  font-size:13.5px;color:#3C4553;line-height:1.75}
+.xfcol.bad .xfnote{border-left-color:#E8A79B}
+.xfcol.good .xfnote{border-left-color:#7FC4AE}
+.xfcol.bad .xfnote b{color:#A33F31}
+.xfcol.good .xfnote b{color:#0E9F6E}
+.xfvd{margin:9px 0 0;font:12px/1.6 var(--mono);color:var(--ink3)}
+.xfvd em{font-style:normal;color:#A33F31;font-weight:700}
+.xflegend{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:12px 0 0;
+  font-size:11.5px;color:var(--ink3)}
+.xflegend i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.xflegend i.l1{background:#fff;box-shadow:0 0 0 2px rgba(206,158,44,.62) inset}
+.xflegend i.l2{background:#fff;box-shadow:0 0 0 2px #D9534F inset;margin-left:6px}
+.xflegend span{margin-left:auto}
+
+/* ---------- 完整版里的气泡（微信观感） ---------- */
+.xf-day{text-align:center;margin:14px 0 12px}
+.xf-day span{font-size:11px;color:#8A8A8A;background:rgba(0,0,0,.06);
+  border-radius:4px;padding:2px 8px 3px;letter-spacing:.02em}
+.xf-r{display:flex;flex-direction:column;margin:0 0 9px}
+.xf-r.m{margin-bottom:4px}
+.xf-r.m .xf-nm{display:none}
+.xf-r.c{align-items:flex-start}
+.xf-r.s{align-items:flex-end}
+.xf-nm{font-size:11px;color:#8A8A8A;margin:0 5px 3px;letter-spacing:.02em}
+.xf-bub{position:relative;max-width:90%;padding:7px 11px 8px;border-radius:8px;
+  font-size:14px;line-height:1.62;color:#111;white-space:pre-wrap;
+  word-break:break-word;overflow-wrap:anywhere;user-select:text}
+.xf-r.c .xf-bub{background:#fff;border:1px solid #DCDCDC}
+.xf-r.s .xf-bub{background:#95EC69;border:1px solid #7FD254}
+.xf-bub.media{background:#EAF2FB !important;border-color:#CFE0F5 !important;
+  color:#4A6B8F;font-size:12.5px}
+/* 卡里用到的原话：黄框；卡里标红/绿的那句：粗框 +「对照句」角标 */
+.xf-r.hit1 .xf-bub{box-shadow:0 0 0 2px rgba(206,158,44,.62)}
+.xf-r.hit1 .xf-nm{color:#9A6B14}
+.xfcol.bad .xf-r.hit2 .xf-bub{box-shadow:0 0 0 3px #D9534F}
+.xfcol.good .xf-r.hit2 .xf-bub{box-shadow:0 0 0 3px #17916A}
+.xf-r.hit2 .xf-nm{font-weight:700}
+.xfcol.bad .xf-r.hit2 .xf-nm{color:#A33F31}
+.xfcol.good .xf-r.hit2 .xf-nm{color:#0B7A55}
+.xf-r.hit2 .xf-bub{margin-top:11px}
+.xf-r.hit2 .xf-bub::after{content:"对照句";position:absolute;top:-11px;
+  font-size:10px;line-height:1;padding:2px 5px 3px;border-radius:4px;color:#fff;
+  letter-spacing:.04em;font-weight:700}
+.xf-r.c.hit2 .xf-bub::after{right:-2px;background:#D9534F}
+.xf-r.s.hit2 .xf-bub::after{left:-2px;background:#17916A}
+.xf-band{border-left:4px solid #9AA6B2;background:rgba(255,255,255,.72);color:#3F5675;
+  border-radius:2px;padding:4px 10px 6px;margin:14px 0 10px;font-size:13px;
+  font-weight:600;line-height:1.55}
+/* ---------- 要点彩标（与《接通建联》页同一套 ①②③④） ----------
+   色条贴气泡内侧、圈号挂在气泡上方，栏头一行图例说明每个号是什么。
+   只标「这句在完成哪一项」，不改判定、不改文字。 */
+.xf-tgbar{position:absolute;top:5px;bottom:5px;width:4px;border-radius:2px;pointer-events:none}
+.xf-r.s .xf-tgbar{right:3px}
+.xf-r.c .xf-tgbar{left:3px}
+.xf-r.tg.c .xf-bub{padding-left:18px}
+.xf-r.tg.s .xf-bub{padding-right:18px}
+.xf-chips{display:flex;gap:4px;margin:0 5px 3px}
+.xf-r.s .xf-chips{justify-content:flex-end}
+.xf-chip{color:#fff;font-size:10.5px;line-height:1.3;padding:1px 5px 2px;border-radius:4px;
+  font-weight:700;letter-spacing:.02em}
+.xf-tags{display:flex;flex-wrap:wrap;gap:9px 12px;margin:0 0 9px;padding:5px 9px 6px;
+  border-radius:7px;background:rgba(255,255,255,.7);border:1px solid #E3E8EA;
+  font-size:11.5px;color:var(--ink2)}
+.xf-tags span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.xf-tags i{width:9px;height:9px;border-radius:2px;flex:none}
+.xf-band.xf-note{border-left:3px solid;border-radius:3px 6px 6px 3px;font-weight:600;
+  font-size:12.5px;line-height:1.62;padding:5px 10px 6px;margin:10px 0 2px}
+.xf-empty{padding:40px 10px;text-align:center;color:#8A8A8A;font-size:13px}
+
+@media print{
+  .xrmodes,.xfwrap{display:none !important}
+}
+
+@media (max-width:880px){
+  .xfcols{grid-template-columns:1fr}
+  .xfchat{height:min(52vh,420px)}
+  .xrmtip{display:none}
+  .xf-bub{font-size:14px;max-width:92%}
+}
+/*XREF-CSS-END*/
+/*B2CSS-BEGIN*/
+.b2sep{max-width:none;margin:0;padding:78px 0 10px;border-top:1px dashed var(--line2)}
+.b2sep .b2no{display:inline-block;font:700 11px/1 var(--mono);letter-spacing:.1em;color:#A33F31;
+  background:#FAF0ED;border:1px solid #F0DAD3;border-radius:999px;padding:5px 11px 6px;margin-bottom:14px}
+.b2sep h2{font-size:clamp(25px,2.6vw,33px);line-height:1.3;letter-spacing:-.01em;margin:0 0 12px;
+  font-weight:800;color:var(--ink)}
+.b2sep p{margin:0 0 8px;color:var(--ink2);font-size:15px;max-width:820px;line-height:1.85}
+.b2sep p b{color:var(--ink);font-weight:700}
+.b2sep .b2tip{color:var(--ink3);font-size:13.5px}
+@media (max-width:640px){.b2sep{padding:56px 0 8px}}
+/*B2CSS-END*/
+/*B3CSS-BEGIN*/
+.b3sep{max-width:none;margin:0;padding:78px 0 10px;border-top:1px dashed var(--line2)}
+.b3sep .b3no{display:inline-block;font:700 11px/1 var(--mono);letter-spacing:.1em;color:#2563EB;
+  background:#EEF3FD;border:1px solid #D9E5F8;border-radius:999px;padding:5px 11px 6px;margin-bottom:14px}
+.b3sep h2{font-size:clamp(25px,2.6vw,33px);line-height:1.3;letter-spacing:-.01em;margin:0 0 12px;
+  font-weight:800;color:var(--ink)}
+.b3sep p{margin:0 0 8px;color:var(--ink2);font-size:15px;max-width:820px;line-height:1.85}
+.b3sep p b{color:var(--ink);font-weight:700}
+.b3sep .b3tip{color:var(--ink3);font-size:13.5px}
+@media (max-width:640px){.b3sep{padding:56px 0 8px}}
+/*B3CSS-END*/
+/*B4CSS-BEGIN*/
+.b4sep{max-width:none;margin:0;padding:78px 0 10px;border-top:1px dashed var(--line2)}
+.b4sep .b4no{display:inline-block;font:700 11px/1 var(--mono);letter-spacing:.1em;color:#7C3AED;
+  background:#F3EEFD;border:1px solid #E3D9F8;border-radius:999px;padding:5px 11px 6px;margin-bottom:14px}
+.b4sep h2{font-size:clamp(25px,2.6vw,33px);line-height:1.3;letter-spacing:-.01em;margin:0 0 12px;
+  font-weight:800;color:var(--ink)}
+.b4sep p{margin:0 0 8px;color:var(--ink2);font-size:15px;max-width:820px;line-height:1.85}
+.b4sep p b{color:var(--ink);font-weight:700}
+.b4sep .b4tip{color:var(--ink3);font-size:13.5px}
+.xf-tags .off{opacity:.42}
+.xf-tags .on{font-weight:700}
+@media (max-width:640px){.b4sep{padding:56px 0 8px}}
+/*B4CSS-END*/
+
+/*FOLD24-BEGIN*/
+.xr[data-xno="23"] .xr-h,.xr[data-xno="24"] .xr-h{cursor:pointer;user-select:none}
+.xr[data-xno="23"] .xr-h:hover,.xr[data-xno="24"] .xr-h:hover{opacity:.82}
+.xr[data-xno="23"] .xr-fold-hint,.xr[data-xno="24"] .xr-fold-hint{font-size:12px;color:var(--ink3);margin-left:auto;font-weight:400;opacity:.75}
+.xr[data-xno="23"] details.fold24>summary,.xr[data-xno="24"] details.fold24>summary{list-style:none}
+.xr[data-xno="23"] details.fold24>summary::-webkit-details-marker,.xr[data-xno="24"] details.fold24>summary::-webkit-details-marker{display:none}
+.xr[data-xno="23"] details.fold24>summary .xr-h,.xr[data-xno="24"] details.fold24>summary .xr-h{margin-bottom:0}
+/*FOLD24-END*/
+
+
+
+
+
+
+
+
+/* ---------- 达到标准四要点 + 每项最符合案例（2026-12-20） ---------- */
+.four-sec{padding-top:44px;padding-bottom:8px}
+.four-hd{margin-bottom:20px}
+.four-hd h2{font-size:clamp(22px,2.3vw,29px);margin:0 0 8px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+.four-lead{margin:0;font-size:14px;color:var(--ink2);line-height:1.82;max-width:1040px}
+.four-lead b{color:var(--ink)}
+.four-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.four-it{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px 16px 22px;position:relative;overflow:hidden;box-shadow:0 1px 2px rgba(22,32,44,.04)}
+.four-it::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c,#2563EB)}
+.four-top{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:5px}
+.four-n{flex:0 0 auto;font:800 13px/1 var(--mono);color:#fff;background:var(--c);border-radius:8px;padding:4px 7px}
+.four-it h3{margin:0;font-size:17px;font-weight:800;color:var(--ink);line-height:1.4}
+.four-it h3 em{font-style:normal;font-weight:600;font-size:12.5px;color:var(--ink3);margin-left:8px}
+.four-focus{margin:8px 0 10px;font-size:13.5px;line-height:1.78;color:var(--ink2)}
+.four-focus b{color:var(--ink)}
+.four-picks{display:flex;flex-direction:column;gap:6px}
+.four-pick{display:flex;gap:8px;align-items:flex-start;text-decoration:none;background:#FAF8F4;border:1px solid #EFEAE0;border-radius:10px;padding:7px 10px;color:var(--ink);transition:background .15s,border-color .15s}
+.four-pick:hover{background:var(--bg);border-color:var(--c)}
+.four-pick b{flex:0 0 auto;font:800 12px/1.5 var(--mono);color:var(--c);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.four-pick span{font-size:13px;line-height:1.55;font-weight:700}
+.four-pick i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--ink2);line-height:1.62;margin-top:2px}
+.four-foot{margin:12px 2px 0;font-size:12px;color:var(--ink3);line-height:1.75}
+@media(max-width:820px){.four-grid{grid-template-columns:1fr}}
+/* 卡片上的「四要点·最符合」徽标 */
+.xr-four{margin:11px 0 0;display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.xr-four-k{flex:0 0 auto;margin-top:2px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#8A6A1F;background:#FBF4E4;border:1px solid #EBD9A9;border-radius:999px;padding:1px 8px}
+.xr-four-list{flex:1 1 320px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.xr-four-it{display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;font-size:12.5px;line-height:1.62;color:var(--ink2)}
+.xr-four-chip{flex:0 0 auto;font-size:11.5px;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:1px 8px;text-decoration:none;white-space:nowrap}
+.xr-four-why{flex:1 1 220px;min-width:0}
+/* ---------- 顶部四要点图例改 4 列（覆盖 manual.css 的 3 列；只在本页生效） ---------- */
+.stage3{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stage3 .st.s2{border-left-color:#A78BFA}
+.stage3 .st.s3{border-left-color:#6FBFAF}
+.stage3 .st.s4{border-left-color:#D8B45F}
+@media(max-width:1180px){.stage3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.stage3{grid-template-columns:1fr;gap:9px}}
+/* ---------- ④ 块：真卡点四步条（嘴上说的 → 真卡点 → 回应句 → 客户后来） ---------- */
+.xr-diag{margin:0 0 14px;padding:12px 14px 13px;border:1px solid #E3D8F7;background:#FAF7FF;border-radius:12px}
+.xr-diag-hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;font-weight:800;letter-spacing:.06em;color:#6D28D9;margin:0 0 9px}
+.xr-diag-hd span{font-weight:400;letter-spacing:0;color:var(--ink3)}
+.xr-diag-flow{display:flex;align-items:stretch;gap:6px}
+.dg-it{flex:1 1 0;min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px 9px}
+.dg-it b{display:block;font-size:11.5px;font-weight:800;letter-spacing:.04em;color:var(--ink2);margin:0 0 4px}
+.dg-it b em{font-style:normal;font-weight:700;font-size:11px;color:#6D28D9;background:#F1EBFF;border:1px solid #DDCFF8;border-radius:999px;padding:1px 7px;margin-left:5px;white-space:nowrap}
+.dg-it p{margin:0;font-size:12.5px;line-height:1.65;color:#3C4553;word-break:break-word}
+.dg-it.dg-say{border-color:#E6E1D6;background:#FCFBF8}
+.dg-it.dg-real{border-color:#C9B6F2;background:#F7F2FF}
+.dg-it.dg-real b{color:#6D28D9}
+.dg-it.dg-reply{border-color:#BFD9CF;background:#F6FBF9}
+.dg-it.dg-reply b{color:#0E7A57}
+.dg-it.dg-after{border-color:#EBD9A9;background:#FDF9EF}
+.dg-it.dg-after b{color:#8A6A1F}
+.dg-ar{flex:0 0 auto;align-self:center;font-style:normal;font-size:15px;font-weight:800;color:#B9A8E0}
+@media(max-width:1000px){.xr-diag-flow{flex-direction:column;gap:6px}.dg-ar{display:none}}
+/* ---------- 折叠卡（2026-12-21）：默认收成一行，点头部或「展开」看全部 ---------- */
+.xr.folded{padding:16px 20px;background:#FCFBF8}
+.xr.folded .xr-h{cursor:pointer}
+.xr.folded:not(.open) .xr-h{margin-bottom:0}
+.xr-foldbtn{margin-left:10px;flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;padding:3px 11px 4px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit;line-height:1.3}
+.xr-foldbtn:hover{border-color:#C9BFAE;color:var(--ink)}
+.xr-foldbtn .xr-fa{font-style:normal;font-size:10px;line-height:1;display:inline-block;transition:transform .15s}
+.xr.folded.open .xr-foldbtn .xr-fa{transform:rotate(180deg)}
+.xr.folded:not(.open) .xr-foldbody{display:none}
+.xr.folded.open{background:#fff}
+@media(max-width:640px){.xr-foldbtn{margin-left:0}}
+/* ---------- 07 / 16 反面候补：单栏反面 + 要点版 / 完整版切换；07 的 C1/C3 并排 07 优秀案例双栏，其余折叠 ---------- */
+.xcand-sec .xref-hd .xt{color:#6D28D9}
+.xcand-sec16 .xref-hd .xt{color:#B45309}
+.cand-lead{margin:0 0 14px;font-size:13px;line-height:1.78;color:var(--ink2);max-width:1100px}
+.cand-lead b{color:var(--ink)}
+.xr.xcand .xr-cols{grid-template-columns:1fr}
+.xr.xcand .xfcols{grid-template-columns:1fr}
+.xr.xcand.xcmp .xr-cols{grid-template-columns:1fr 1fr}
+.xr.xcand.xcmp .xfcols{grid-template-columns:1fr 1fr}
+.xr.xcand .xr-h{cursor:default}
+.xr.xcand.folded .xr-h{cursor:pointer}
+@media(max-width:880px){.xr.xcand .xr-cols,.xr.xcand .xfcols,.xr.xcand.xcmp .xr-cols,.xr.xcand.xcmp .xfcols{grid-template-columns:1fr}}
+
+</style>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?508677fc9a192db2a9214e64dc7f669d";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+<body>
+
+<aside class="qrail" id="qrail" aria-label="判分口径">
+  <button class="qrail-v" type="button" aria-label="展开判分口径"><i style="background:#2563EB"></i><i style="background:#7C3AED"></i><i style="background:#0E9F6E"></i><i style="background:#D97706"></i><span>判分口径</span></button>
+  <div class="qrail-in">
+    <div class="qrail-hd"><span>判分口径</span><button class="qrail-x" type="button" aria-label="收起">✕</button></div>
+    <ol class="qrail-list">
+      <li class="qrail-it" style="--c:#2563EB"><b>先接住</b><p>先接住人，再谈事</p><i>共情 + 确认具体卡点<br>不急着解释、不劝退</i></li>
+      <li class="qrail-it" style="--c:#7C3AED"><b>识别真正卡点</b><p>先诊断，再开方</p><i>是钱、是时间、还是家人？<br>针对性回应，看客户有没有继续聊</i></li>
+      <li class="qrail-it" style="--c:#0E9F6E"><b>再举证回应</b><p>回他那句卡点</p><i>排期、学员案例、家人沟通辅助<br>对得上客户说的那句话</i></li>
+      <li class="qrail-it" style="--c:#D97706"><b>可执行下一步</b><p>给时间、动作、退路</p><i>约到具体班期 / 到校 / 定金<br></i></li>
+    </ol>
+    <a class="qrail-f" href="#top">↑ 回到顶部看完整口径</a>
+  </div>
+</aside>
+
+<nav class="nav">
+  <div class="nav-in">
+    <div class="nav-brand"><i></i><span>体德智训 · 异议处理</span></div>
+    <div class="nav-links">
+      <a href="index.html">接通建联</a>
+      <a href="定级探需(可用于案例分享).html">定级探需</a>
+      <a href="价值传递(可用于案例分享).html">价值传递</a>
+      <a href="方案报价(可用于案例分享).html">方案报价</a>
+      <a href="异议处理(可用于案例分享).html" class="on">异议处理</a>
+      <span class="nav-off" aria-disabled="true">逼单收口<em>暂不开放</em></span>
+    </div>
+  </div>
+  <div class="nav-progress"></div>
+</nav>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow">Stage 5 · 异议处理</div>
+    <h1>解决客户真正的卡点 </h1>
+    <div class="stage3">
+      <div class="st s1"><span class="stn">①</span><b>先接住</b>
+        <span class="stk">判销售的行动</span><p>共情 · 确认具体卡点</p>
+        <span class="stq">客户说贵、远、没时间、怕学不会——先当回事，把「怕、再想想」还原成具体卡点</span></div>
+      <div class="st s2"><span class="stn">②</span><b>识别真正卡点</b>
+        <span class="stk">先诊断，再开方</span><p>是钱、是时间、还是家人</p>
+        <span class="stq">客户的嘴上话常不是真卡点——只回应那一个点，看客户有没有继续聊、给出下一步</span></div>
+      <div class="st s3"><span class="stn">③</span><b>再举证回应</b>
+        <span class="stk">判销售的行动</span><p>排期 · 学员案例 · 家人沟通辅助</p>
+        <span class="stq">卡在时间→排期/分阶段；卡在能力→学员案例；卡在家人→拉群、视频、可退定金</span></div>
+      <div class="st s4"><span class="stn">④</span><b>给出可执行的下一步</b>
+        <span class="stk">判销售的行动</span><p>给时间、动作、退路</p>
+        <span class="stq">约到具体班期 / 到校 / 定金</span></div>
+    </div>
+    <div class="hero-meta"><span>四条独立看：有没有先接住、有没有识别出真卡点、举证对不对得上、下一步能不能走；不合并成一个分数</span><span>聊天记录整段可查</span></div>
+  </div>
+</header>
+
+
+
+<section class="sec" id="m-good">
+<div class="sec-head rv"><div class="sec-no">第 2 块 / 做对的</div>
+<h2>参考话术：</h2></div>
+<section class="xref xref-auto" data-for="要点① 先接住">
+<div class="xref-hd"><span class="xt">对照</span><span class="xtt">要点① <em>1</em> 组：先接住 → 共情、确认客户说出口的具体卡点</span><span class="xn">客户说「家里人不支持」「费用也不少，得和家里商量」「还差点钱，攒够再联系你」<br>右栏先接住并确认具体卡点，客户后来自己回来了</span></div>
+<div class="xref-body">
+
+<article class="xr" id="xf-02" data-xno="02">
+<div class="xr-h"><span class="xr-no">02</span><span class="xr-type">场景 4 · 要跟家里商量：给他一个能带回家的说法</span><span class="xr-who">招生老师 × 客户</span><span class="xr-st" style="background:#2563EB">①先接住</span><span class="xr-meta"><span class="xr-lv"><i>意向</i>B</span></span></div>
+<p class="xr-scene">同样的处境：<b>客户说「我再考虑一下报不报，费用也不少」「我得和家里商量一下」；老师次日回「好滴」，会话结束。</b></p>
+
+
+
+<div class="xrmodes"><button type="button" class="xrmode on" data-xmode="slim">要点版<b>22</b>条</button><button type="button" class="xrmode" data-xmode="full">完整版<b>803</b>条</button><span class="xrmtip">完整版左右两栏同时展开，可对着看</span></div>
+<div class="xr-cols" data-xmode-pane="slim">
+<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 客户说费用不少、得和家里商量，次日只回「好滴」</span></h3><div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　10-28 13:20</div><div class="xr-bub">有没有时间上稍微短一点的课程</div></div><div class="xr-row s"><div class="xr-w2">老师　10-28 13:22</div><div class="xr-bub">我们教练培训可以分开学</div></div><div class="xr-row s"><div class="xr-w2">老师　10-28 13:23</div><div class="xr-bub">大学生都是寒暑假来学、</div></div><div class="xr-row c"><div class="xr-w2">客户　10-28 13:26</div><div class="xr-bub">对呀，寒假肯定还有别的事</div></div><div class="xr-row c"><div class="xr-w2">客户　10-28 13:30</div><div class="xr-bub">就是把三个月拆分开是吗，比如说寒假我去学一个月，剩下的两个月我下个暑假再去</div></div><div class="xr-row s"><div class="xr-w2">老师　10-28 13:33</div><div class="xr-bub">“客户： 就是把三个月拆分开是吗，比如说寒假我去学一个月，剩下的两个月我下个暑假再去" ↪ 是的</div></div><div class="xr-row s"><div class="xr-w2">老师　10-28 13:33</div><div class="xr-bub bad">但是你没怎么去过健身房的话，而且你现在来不了，所以建议你先看看线上课，学习规范正确的动作</div></div><div class="xr-row c"><div class="xr-w2">客户　10-28 13:35</div><div class="xr-bub">好的</div></div><div class="xr-row c"><div class="xr-w2">客户　10-28 13:42</div><div class="xr-bub">我再考虑一下报不报，费用也不少</div></div><div class="xr-row c"><div class="xr-w2">客户　10-28 13:42</div><div class="xr-bub">我得和家里商量一下</div></div><div class="xr-row s"><div class="xr-w2">老师　10-29 09:32</div><div class="xr-bub bad">好滴</div></div></div><p class="xr-note"><b>问题在哪　</b>客户不是不想报，是钱和家里两道关：「我再考虑一下报不报，费用也不少」「我得和家里商量一下」。前面老师说「我们教练培训可以分开学」「大学生都是寒暑假来学」，客户也顺着把时间算清楚了（寒假学一个月、暑假再学两个月）；可紧接着老师话锋一转「但是你没怎么去过健身房的话，而且你现在来不了，所以建议你先看看线上课」，又把职业课换成了线上课。等客户说出「费用也不少」「得和家里商量」，只收到次日一句「好滴」——费用怎么算、家里人那一关怎么过、商量完什么时候再来，都没有下文。</p><p class="xr-vd">系统判定：未接住或确认客户顾虑、未针对实际卡点举证回应、未给可执行下一步、客户未继续对话</p></div>
+<div class="xr-col good"><h3>做对的样子 <span>客户·商量过了 · 3 条要点</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span></h3>
+<div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　10-18 20:39</div><div class="xr-bub">我明天商量一下</div></div><div class="xr-row s"><div class="xr-w2">老师　10-18 20:39</div><div class="xr-bub">到时候跟家里人商量商量不</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-18 20:40</div><div class="xr-chips"><span class="xr-chip" style="background:#2563EB">① 先接住</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#2563EB"></i>有些时候，爸妈考虑的角度跟咱自己考虑的角度不一样</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-18 20:40</div><div class="xr-chips"><span class="xr-chip" style="background:#2563EB">① 先接住</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#2563EB"></i>也可以拉个群，我直接进行解答～</div></div><div class="xr-row c"><div class="xr-w2">客户　10-18 20:40</div><div class="xr-bub">那我明天商量完之后再来找你</div></div><div class="xr-row c"><div class="xr-w2">客户　10-18 20:41</div><div class="xr-bub">之前就跟他说过这个事，我妈也是支持的，但是费用他们不知道</div></div><div class="xr-row c"><div class="xr-w2">客户　10-19 13:10</div><div class="xr-bub">你帮我约一下南京的28号吧</div></div><div class="xr-row s"><div class="xr-w2">老师　10-19 13:11</div><div class="xr-bub">好滴，先候补上，不过我们是定金顺序哦</div></div><div class="xr-row s"></div><div class="xr-row s tg"><div class="xr-w2">老师　10-19 13:19</div><div class="xr-chips"><span class="xr-chip" style="background:#2563EB">① 先接住</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#2563EB"></i>咱爸妈是已经商量过了噻</div></div><div class="xr-row c"><div class="xr-w2">客户　10-19 13:19</div><div class="xr-bub">商量过了</div></div></div>
+<p class="xr-note"><b>好在　</b>客户 10-18 晚上说「我明天商量一下」，还交了底：「之前就跟他说过这个事，我妈也是支持的，但是费用他们不知道」。老师没有催，也没有说「那你商量好联系我」，而是先站到客户这边：「到时候跟家里人商量商量不」「有些时候，爸妈考虑的角度跟咱自己考虑的角度不一样」，再给一个具体的帮忙方式：「也可以拉个群，我直接进行解答～」。第二天客户没提商量的事，老师照常发上课视频、接着聊；到 13:10 客户自己开口「你帮我约一下南京的 28 号吧」，老师提醒「先候补上，不过我们是定金顺序哦」，定下 11.11 班，顺带把退路再说一遍「  」。13:19 老师先确认「咱爸妈是已经商量过了噻」，客户回「商量过了」；13:20 客户发来截图，老师「收到定金啦」——前一天那句「得和家里商量」，落成了已经商量过的结果。</p></div>
+</div>
+<div class="xfwrap" data-xmode-pane="full" hidden>
+<div class="xfcols">
+<div class="xfcol bad">
+<div class="xfchd"><b>当时这么说</b><span>完整 37 条</span><button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>
+<div class="xfchat" data-xside="bad"></div>
+<p class="xffoot">来源：鲁班质检会话原文 · 时间按库内记录</p>
+<p class="xfnote"><b>问题在哪　</b>客户不是不想报，是钱和家里两道关：「我再考虑一下报不报，费用也不少」「我得和家里商量一下」。前面老师说「我们教练培训可以分开学」「大学生都是寒暑假来学」，客户也顺着把时间算清楚了（寒假学一个月、暑假再学两个月）；可紧接着老师话锋一转「但是你没怎么去过健身房的话，而且你现在来不了，所以建议你先看看线上课」，又把职业课换成了线上课。等客户说出「费用也不少」「得和家里商量」，只收到次日一句「好滴」——费用怎么算、家里人那一关怎么过、商量完什么时候再来，都没有下文。</p>
+<p class="xfvd">系统判定：未接住或确认客户顾虑、未针对实际卡点举证回应、未给可执行下一步、客户未继续对话</p>
+</div>
+<div class="xfcol good">
+<div class="xfchd"><b>做对的样子</b><span>客户·商量过了 · 完整 766 条</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span><button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>
+<div class="xf-tags"><span><i style="background:#2563EB"></i>①先接住</span><span><i style="background:#7C3AED"></i>②识别真正卡点</span><span><i style="background:#0E9F6E"></i>③再举证回应</span><span><i style="background:#D97706"></i>④可执行下一步</span></div>
+<div class="xfchat" data-xside="good"></div>
+<p class="xffoot">来源：《异议处理》成交案例原文 · 右栏为已成交客户</p>
+<p class="xfnote"><b>好在　</b>客户 10-18 晚上说「我明天商量一下」，还交了底：「之前就跟他说过这个事，我妈也是支持的，但是费用他们不知道」。老师没有催，也没有说「那你商量好联系我」，而是先站到客户这边：「到时候跟家里人商量商量不」「有些时候，爸妈考虑的角度跟咱自己考虑的角度不一样」，再给一个具体的帮忙方式：「也可以拉个群，我直接进行解答～」。第二天客户没提商量的事，老师照常发上课视频、接着聊；到 13:10 客户自己开口「你帮我约一下南京的 28 号吧」，老师提醒「先候补上，不过我们是定金顺序哦」，定下 11.11 班，顺带把退路再说一遍「  」。13:19 老师先确认「咱爸妈是已经商量过了噻」，客户回「商量过了」；13:20 客户发来截图，老师「收到定金啦」——前一天那句「得和家里商量」，落成了已经商量过的结果。</p>
+</div>
+</div>
+<p class="xflegend"><i class="l1"></i>黄框＝卡里用到的原话<i class="l2"></i>红／绿粗框＝卡里标出的那句<span>两栏各自滚动</span></p>
+</div>
+<p class="xr-jg"><b>记这一句</b>客户说「得和家里商量」，别只回「好滴」；替他想好怎么跟爸妈开口（拉个群、把顾虑讲清），第二天主动接上。</p>
+</article>
+
+</div></section>
+<section class="xref xref-auto xcand-sec" id="b07-cands" data-for="07 反面候补">
+<div class="xref-hd"><span class="xt">07 反面候补</span><span class="xtt">C1 并排 07 优秀案例</span><span class="xn">C1 右边直接放 07 卡的优秀案例，要点版 / 完整版都能左右对着看<br>客户只给「考虑一下 / 看看学费 / 家里商量 / 年后再说 / 太贵」，老师没问出真卡点</span></div>
+<p class="cand-lead">这 1 条是 12-21 新批次未达标里筛出来的候补：<b>客户给了明确理由，老师没问出背后真正的卡点</b>。已把 07 卡的优秀案例（客户·先定1月成都班）并排放到右栏，和 07 卡一样左右对着看。</p>
+<div class="xref-body">
+<article class="xr xcand xcmp" id="xf-c1" data-xno="c1">
+<div class="xr-h"><span class="xr-no">C1</span><span class="xr-type">候选 1 · 场景 5 · 「还没放假 我在考虑下」：没问考虑什么，只回「时间安排好跟我说」</span><span class="xr-st" style="background:#7C3AED">②识别真正卡点</span><span class="xr-meta"><span class="xr-id">候补 · 原会话 40 条</span><span class="xr-lv"><i>意向</i>A</span></span></div>
+<p class="xr-scene">同样的处境：<b>客户说「我这边还没有放假呢 我在考虑下」；老师回「可以，没问题的。你时间安排好，随时跟我说就好」，接着发课程大纲，次日只问「你有多久放假时间呀」。</b></p>
+<div class="xrmodes"><button type="button" class="xrmode on" data-xmode="slim">要点版<b>12</b>条</button><button type="button" class="xrmode" data-xmode="full">完整版<b>40</b>条</button><span class="xrmtip">完整版左右两栏同时展开，可对着看</span></div>
+<div class="xr-cols" data-xmode-pane="slim">
+<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 客户说「我这边还没有放假呢 我在考虑下」，老师回「你时间安排好，随时跟我说就好」</span></h3><div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　11-29 16:42</div><div class="xr-bub">提升一下自己 喜欢健身 要是能当工作那更好</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:48</div><div class="xr-bub">刚刚看您前端是想了解国际认证，我把证书先给您介绍一下吧</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:50</div><div class="xr-bub">国际认证我推荐您可以考ACE，含金量高，综合性强~</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:51</div><div class="xr-bub">费用不包含吃住，其他所有学杂费都包含在里面了~</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:52</div><div class="xr-bub">你是有打算啥时候过来学习吗？我们现在有跨年优惠</div></div><div class="xr-row c"><div class="xr-w2">客户　11-29 16:53</div><div class="xr-bub">我这边还没有放假呢 我在考虑下</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:53</div><div class="xr-bub bad">可以，没问题的。你时间安排好，随时跟我说就好</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:53</div><div class="xr-bub">我把刚刚提到的四个阶段课程发给您看一看</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:54</div><div class="xr-bub">这是我们的课程大纲，课程是3+9形式，3个月线下系统学习掌握专业知识，结业后赠送9个月线上课程，处理工作中的问题，持续精进。</div></div><div class="xr-row s"><div class="xr-w2">老师　11-29 16:54</div><div class="xr-bub">如果你考虑好要转行的话，也不用担心。3个月把证书考到手，毕业之后我们会给你进行相应的就是推荐。需要了解一下我们的就业板块吗~</div></div><div class="xr-row s"><div class="xr-w2">老师　11-30 11:29</div><div class="xr-bub">哈喽老乡，昨天你说没放假你有多久放假时间呀，我们现在也在筹备一个月的课程，你看看和你放假时间匹配不[机智]</div></div><div class="xr-row s"><div class="xr-w2">老师　11-30 11:29</div><div class="xr-bub">你有长假</div></div></div><p class="xr-note"><b>问题在哪　</b>客户在河北工作、电话 IP 在湖南衡阳（老乡），170cm/60kg、一年没练，想「提升一下自己 喜欢健身 要是能当工作那更好」。老师介绍四个证书、推荐 ACE、报价格，问「你是有打算啥时候过来学习吗？我们现在有跨年优惠」，客户回「我这边还没有放假呢 我在考虑下」。老师只回「可以，没问题的。你时间安排好，随时跟我说就好」，随后继续发四个阶段课程、3+9 体系，又主动问「需要了解一下我们的就业板块吗~」；第二天只问「你有多久放假时间呀，我们现在也在筹备一个月的课程，你看看和你放假时间匹配不」「你有长假」，客户没回。卡点可能是没假 / 工作走不开 / 学费 / 转行没想好，老师没问「考虑的是时间还是费用」，也没约出放假的具体日子、没给可执行下一步（先看线上课、放假前先来校参观、定个具体再聊时间）。</p><p class="xr-vd">系统判定：未针对实际卡点回应</p></div>
+<div class="xr-col good"><h3>做对的样子 <span>客户·先定1月成都班 · 5 条要点</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span></h3>
+<div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　11-30 15:52</div><div class="xr-bub">明年六月开始</div></div><div class="xr-row c"><div class="xr-w2">客户　11-30 15:54</div><div class="xr-bub">寒假有两个月但是不够</div></div><div class="xr-row s"><div class="xr-w2">老师　11-30 15:55</div><div class="xr-bub">寒假两个月 暑假一个月</div></div><div class="xr-row s tg"><div class="xr-w2">老师　11-30 15:55</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">② 识别真正卡点</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#7C3AED"></i>我们 可以分阶段学习</div></div><div class="xr-row c"><div class="xr-w2">客户　11-30 16:49</div><div class="xr-bub">明年一月份</div></div><div class="xr-row s"><div class="xr-w2">老师　11-30 16:51</div><div class="xr-bub">到时候过来学习需要家里支持不</div></div><div class="xr-row c"><div class="xr-w2">客户　11-30 17:00</div><div class="xr-bub">我妈去上海出差了等她回来我和她说一下</div></div><div class="xr-row s tg"><div class="xr-w2">老师　11-30 17:02</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">② 识别真正卡点</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#7C3AED"></i>客户 如果到时候方便 我可以视频线上给你妈妈 介绍一下看看</div></div><div class="xr-row c"><div class="xr-w2">客户　12-02 09:56</div><div class="xr-bub">你好，我把你推给我妈妈你们聊</div></div><div class="xr-row s"><div class="xr-w2">老师　12-02 10:44</div><div class="xr-bub">你妈妈想着让你一次性学完</div></div><div class="xr-row c"><div class="xr-w2">客户　12-02 10:45</div><div class="xr-bub">我也想一次性学完但是近一年没有时间</div></div><div class="xr-row s tg"><div class="xr-w2">老师　12-02 10:48</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">② 识别真正卡点</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#7C3AED"></i>那就成都1月6号的班级</div></div><div class="xr-row s tg"><div class="xr-w2">老师　12-02 12:04</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">② 识别真正卡点</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#7C3AED"></i>客户，你妈妈这边意思偏向于成都1月份的班级，你看你这边可以不</div></div><div class="xr-row s tg"><div class="xr-w2">老师　12-02 12:36</div><div class="xr-chips"><span class="xr-chip" style="background:#7C3AED">② 识别真正卡点</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#7C3AED"></i>那你跟你妈妈说声，我就先预定1.6号成都名额</div></div><div class="xr-row c"><div class="xr-w2">客户　12-02 12:36</div><div class="xr-bub">可以</div></div></div>
+<p class="xr-note"><b>好在　</b>客户大五实习，明年 6 月才开始，寒假「有两个月但是不够」，想提前了解对比。老师先把「时间不够」变成能执行的排法：四个校区（长沙、南京、成都、广州）随意选，「寒假两个月，暑假一个月」「我们可以分阶段学习」。客户说需要家里支持、妈妈在上海出差，老师主动接一句「如果到时候方便，我可以视频线上给你妈妈介绍一下看看」；第二天客户直接把老师推给妈妈。妈妈想让他一次性学完，客户「近一年没有时间」，老师给折中方案「那就成都 1 月 6 号的班级」，再去和妈妈对齐「你妈妈这边意思偏向于成都 1 月份的班级，你看你这边可以不」，得到「可以」后当场落定「那你跟你妈妈说声，我就先预定 1.6 号成都名额」。12-02 下午生成预定二维码，客户发来付款图，老师「好的」。</p></div>
+</div>
+<div class="xfwrap" data-xmode-pane="full" hidden>
+<div class="xfcols">
+<div class="xfcol bad">
+<div class="xfchd"><b>当时这么说</b><span>完整 40 条</span><button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>
+<div class="xfchat" data-xside="bad"></div>
+<p class="xffoot">来源：鲁班质检会话原文 · 时间按库内记录</p>
+<p class="xfnote"><b>问题在哪　</b>客户在河北工作、电话 IP 在湖南衡阳（老乡），170cm/60kg、一年没练，想「提升一下自己 喜欢健身 要是能当工作那更好」。老师介绍四个证书、推荐 ACE、报价格，问「你是有打算啥时候过来学习吗？我们现在有跨年优惠」，客户回「我这边还没有放假呢 我在考虑下」。老师只回「可以，没问题的。你时间安排好，随时跟我说就好」，随后继续发四个阶段课程、3+9 体系，又主动问「需要了解一下我们的就业板块吗~」；第二天只问「你有多久放假时间呀，我们现在也在筹备一个月的课程，你看看和你放假时间匹配不」「你有长假」，客户没回。卡点可能是没假 / 工作走不开 / 学费 / 转行没想好，老师没问「考虑的是时间还是费用」，也没约出放假的具体日子、没给可执行下一步（先看线上课、放假前先来校参观、定个具体再聊时间）。</p>
+<p class="xfvd">系统判定：未针对实际卡点回应</p>
+</div>
+<div class="xfcol good">
+<div class="xfchd"><b>做对的样子</b><span>客户·先定1月成都班 · 完整 394 条</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span><button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>
+<div class="xf-tags"><span><i style="background:#2563EB"></i>①先接住</span><span><i style="background:#7C3AED"></i>②识别真正卡点</span><span><i style="background:#0E9F6E"></i>③再举证回应</span><span><i style="background:#D97706"></i>④可执行下一步</span></div>
+<div class="xfchat" data-xside="good"></div>
+<p class="xffoot">来源：《异议处理》成交案例原文 · 右栏为已成交客户</p>
+<p class="xfnote"><b>好在　</b>客户大五实习，明年 6 月才开始，寒假「有两个月但是不够」，想提前了解对比。老师先把「时间不够」变成能执行的排法：四个校区（长沙、南京、成都、广州）随意选，「寒假两个月，暑假一个月」「我们可以分阶段学习」。客户说需要家里支持、妈妈在上海出差，老师主动接一句「如果到时候方便，我可以视频线上给你妈妈介绍一下看看」；第二天客户直接把老师推给妈妈。妈妈想让他一次性学完，客户「近一年没有时间」，老师给折中方案「那就成都 1 月 6 号的班级」，再去和妈妈对齐「你妈妈这边意思偏向于成都 1 月份的班级，你看你这边可以不」，得到「可以」后当场落定「那你跟你妈妈说声，我就先预定 1.6 号成都名额」。12-02 下午生成预定二维码，客户发来付款图，老师「好的」。</p>
+</div>
+</div>
+<p class="xflegend"><i class="l1"></i>黄框＝卡里用到的原话<i class="l2"></i>红／绿粗框＝卡里标出的那句<span>两栏各自滚动</span></p>
+</div>
+</article>
+
+</div>
+</section>
+<section class="xref xref-auto" data-for="要点③ 再举证回应">
+<div class="xref-hd"><span class="xt">对照</span><span class="xtt">要点③ <em>1</em> 组：再举证回应 → 只回应他那句卡点（排期 · 学员案例 · 家人沟通辅助）</span><span class="xn">客户说「学费贵家里不支持」「零基础怕进不去」「明年再说」<br>右栏拿课程价值、就业数据和真实排期回应</span></div>
+<div class="xref-body">
+
+<article class="xr" id="xf-11" data-xno="11">
+<div class="xr-h"><span class="xr-no">11</span><span class="xr-type">场景 6 · 怕理论学得慢、怕考不过：只安慰「不会很难的」，没讲怎么教怎么考</span><span class="xr-who">招生老师 × 客户</span><span class="xr-st" style="background:#0E9F6E">③再举证回应</span><span class="xr-meta"><span class="xr-lv"><i>意向</i>A</span></span></div>
+<p class="xr-scene">同样的处境：<b>客户说「我理论这方面可能学的慢一点」「明年过年 28 喽、记忆力有所衰退」「包过就行」；老师回「28 不至于」「我们这还有 40、50 岁的学生呢」「不会很难的」。</b></p>
+
+
+
+<div class="xrmodes"><button type="button" class="xrmode on" data-xmode="slim">要点版<b>20</b>条</button><button type="button" class="xrmode" data-xmode="full">完整版<b>645</b>条</button><span class="xrmtip">完整版左右两栏同时展开，可对着看</span></div>
+<div class="xr-cols" data-xmode-pane="slim">
+<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 客户问「学得慢、记忆力差、包过就行吗」，老师只回「不会很难的」</span></h3><div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　11-14 19:48</div><div class="xr-bub">我理论这方面可能学的慢一点，</div></div><div class="xr-row c"><div class="xr-w2">客户　11-14 19:48</div><div class="xr-bub">明年过年28喽，记忆力有所衰退</div></div><div class="xr-row s"><div class="xr-w2">老师　11-14 19:49</div><div class="xr-bub bad">不会很难的</div></div><div class="xr-row c"><div class="xr-w2">客户　11-14 19:49</div><div class="xr-bub">包过就行</div></div><div class="xr-row s"><div class="xr-w2">老师　11-14 19:49</div><div class="xr-bub">而且你还有两年的健身基础</div></div><div class="xr-row c"><div class="xr-w2">客户　11-14 20:04</div><div class="xr-bub">就是赛普和你这边的选择了</div></div><div class="xr-row c"><div class="xr-w2">客户　11-14 20:05</div><div class="xr-bub">小机构就不考虑了</div></div><div class="xr-row s"><div class="xr-w2">老师　11-14 20:05</div><div class="xr-bub bad">嗯，赛普和体德的区别，主要就是课程和口碑的区别，课程刚刚介绍了，口碑你可以在网上查查，都能查的到</div></div><div class="xr-row s"><div class="xr-w2">老师　11-14 20:06</div><div class="xr-bub">那行，就等你确定时间</div></div><div class="xr-row s"><div class="xr-w2">老师　11-14 20:06</div><div class="xr-bub">有问题随时沟通[嘿哈]</div></div><div class="xr-row c"><div class="xr-w2">客户　11-14 20:08</div><div class="xr-bub">好的</div></div></div><p class="xr-note"><b>问题在哪　</b>客户 28 岁，担心「理论这方面可能学得慢一点」「记忆力有所衰退」，还直接问「包过就行」。老师的回应是「28 不至于」「我们这还有 40、50 岁的学生呢」「不会很难的」，没有讲三个月怎么学理论（多少节课、怎么考、补考几次、通过率），也没有用学员案例证明 28 岁零理论基础学出来的样子。客户又提到家里不太支持、在「赛普和你这边的选择了」，老师只回「口碑你可以在网上查查，都能查的到」「那行，就等你确定时间」，既没回应「包过」的顾虑，也没给到校试听或跟教务老师聊的具体安排。</p><p class="xr-vd">系统判定：未针对实际卡点回应、未接住客户顾虑</p></div>
+<div class="xr-col good"><h3>做对的样子 <span>客户·怕考不过先交订金 · 6 条要点</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span></h3>
+<div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　10-31 22:23</div><div class="xr-bub">我怕我考不过</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-31 22:25</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">③ 再举证回应</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>咱们广州校区培训3个月的班级，目前没有考不过的，而且NASM考试只有理论考题，都是机考的选择体和判断题，系统学习过的同学都说简单，毕竟咱们每天的课程都有理论课</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-31 22:30</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">③ 再举证回应</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>把心放肚子里，过来之后就调整好心态，安安心心的跟着我们课程导师的节奏走</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-31 22:30</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">③ 再举证回应</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>你每个阶段的课程呢，咱们上午上完这个理论课，咱们下午就要实操验证所学，哪里不懂，我们老师就会一对一的给你逐一讲解。然后每天课后还有课后作业需要完成，咱也不需要太过于担心这个理论学不懂，吃不透知识点</div></div><div class="xr-row c"><div class="xr-w2">客户　11-01 21:35</div><div class="xr-bub">如果中途有事上不了课的 课程跟考试时间都可以延迟吗</div></div><div class="xr-row s tg"><div class="xr-w2">老师　11-01 21:36</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">③ 再举证回应</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>我们可以先办休学，等有时间了再过来继续学习</div></div><div class="xr-row s tg"><div class="xr-w2">老师　11-01 21:37</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">③ 再举证回应</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>我们分了四个阶段，可以一个阶段一个阶段的学</div></div><div class="xr-row s tg"><div class="xr-w2">老师　11-12 21:06</div><div class="xr-chips"><span class="xr-chip" style="background:#0E9F6E">③ 再举证回应</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#0E9F6E"></i>那姐妹，你把你的姓名和电话号码先发我呗，我待会给你在我们系统后台生成一个专属的预订 订单</div></div><div class="xr-row c"><div class="xr-w2">客户　11-12 21:09</div><div class="xr-bub">客户 13900000000</div></div></div>
+<p class="xr-note"><b>好在　</b>客户交过一轮资料后，晚上 22:23 冒出一句「我怕我考不过」。老师没有说「不会的」「很简单啦」，而是把「为什么不用怕」讲成能核对的事实：广州校区带 3 个月的班「目前没有考不过的」；NASM 只有理论考题，「都是机考的选择体和判断题，系统学习过的同学都说简单」，因为每天都有理论课。再补一句托底的话：「把心放肚子里……跟着我们课程导师的节奏走」，并把上课怎么学讲透：上午理论、下午实操验证，哪里不懂一对一讲，课后有作业。第二天客户问「中途有事上不了课，课程跟考试时间可以延迟吗」，老师给退路：「可以先办休学，等有时间了再过来继续学习」「分了四个阶段，可以一个阶段一个阶段的学」。11-12 客户把名字电话发来，老师生成专属订单、发码，客户扫码付了订金，老师「我这边系统收到了」。</p></div>
+</div>
+<div class="xfwrap" data-xmode-pane="full" hidden>
+<div class="xfcols">
+<div class="xfcol bad">
+<div class="xfchd"><b>当时这么说</b><span>完整 130 条</span><button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>
+<div class="xfchat" data-xside="bad"></div>
+<p class="xffoot">来源：鲁班质检会话原文 · 时间按库内记录</p>
+<p class="xfnote"><b>问题在哪　</b>客户 28 岁，担心「理论这方面可能学得慢一点」「记忆力有所衰退」，还直接问「包过就行」。老师的回应是「28 不至于」「我们这还有 40、50 岁的学生呢」「不会很难的」，没有讲三个月怎么学理论（多少节课、怎么考、补考几次、通过率），也没有用学员案例证明 28 岁零理论基础学出来的样子。客户又提到家里不太支持、在「赛普和你这边的选择了」，老师只回「口碑你可以在网上查查，都能查的到」「那行，就等你确定时间」，既没回应「包过」的顾虑，也没给到校试听或跟教务老师聊的具体安排。</p>
+<p class="xfvd">系统判定：未针对实际卡点回应、未接住客户顾虑</p>
+</div>
+<div class="xfcol good">
+<div class="xfchd"><b>做对的样子</b><span>客户·怕考不过先交订金 · 完整 515 条</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span><button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>
+<div class="xf-tags"><span><i style="background:#2563EB"></i>①先接住</span><span><i style="background:#7C3AED"></i>②识别真正卡点</span><span><i style="background:#0E9F6E"></i>③再举证回应</span><span><i style="background:#D97706"></i>④可执行下一步</span></div>
+<div class="xfchat" data-xside="good"></div>
+<p class="xffoot">来源：《异议处理》成交案例原文 · 右栏为已成交客户</p>
+<p class="xfnote"><b>好在　</b>客户交过一轮资料后，晚上 22:23 冒出一句「我怕我考不过」。老师没有说「不会的」「很简单啦」，而是把「为什么不用怕」讲成能核对的事实：广州校区带 3 个月的班「目前没有考不过的」；NASM 只有理论考题，「都是机考的选择体和判断题，系统学习过的同学都说简单」，因为每天都有理论课。再补一句托底的话：「把心放肚子里……跟着我们课程导师的节奏走」，并把上课怎么学讲透：上午理论、下午实操验证，哪里不懂一对一讲，课后有作业。第二天客户问「中途有事上不了课，课程跟考试时间可以延迟吗」，老师给退路：「可以先办休学，等有时间了再过来继续学习」「分了四个阶段，可以一个阶段一个阶段的学」。11-12 客户把名字电话发来，老师生成专属订单、发码，客户扫码付了订金，老师「我这边系统收到了」。</p>
+</div>
+</div>
+<p class="xflegend"><i class="l1"></i>黄框＝卡里用到的原话<i class="l2"></i>红／绿粗框＝卡里标出的那句<span>两栏各自滚动</span></p>
+</div>
+<p class="xr-jg"><b>记这一句</b>客户说「学得慢、怕考不过」，别只说「不难」；把考什么、几次机会、补考怎么安排、没基础怎么补讲成事实，再约一次试听或跟教务聊。</p>
+</article>
+
+</div></section>
+<section class="xref xref-auto xcand-sec xcand-sec16" id="b16-cands" data-for="16 反面候补">
+<div class="xref-hd"><span class="xt">16 反面候补</span><span class="xtt">C1 并排 16 优秀案例</span><span class="xn">C1 右边直接放 16 卡的优秀案例（客户·跟家里商量好了），要点版 / 完整版都能左右对着看<br>都是课程 / 学费 / 就业已讲完、卡在时间（年后 / 明年开年 / 到 3 月），老师没给具体班次和时间</span></div>
+<p class="cand-lead">这 1 条是 12-21 新批次未达标里筛出来的候补：<b>老师已经把课程、学费、就业讲完，客户明确说「年后 / 明年开年 / 到 3 月」，老师只回「随时联系 / 等你消息」，没落实到具体班次、日期和下一步</b>。已把 16 卡的优秀案例（客户·跟家里商量好了）并排放到右栏，和 16 卡一样左右对着看。</p>
+<div class="xref-body">
+<article class="xr xcand xcmp" id="xf-16c1" data-xno="16c1">
+<div class="xr-h"><span class="xr-no">C1</span><span class="xr-type">候选 1 · 场景 5 · 价值讲完后「年后去」：只回「随时保持联系」，没定年后哪期班</span><span class="xr-st" style="background:#D97706">④可执行下一步</span><span class="xr-meta"><span class="xr-id">候补 · 原会话 177 条</span><span class="xr-lv"><i>意向</i>A</span></span></div>
+<p class="xr-scene">同样的处境：<b>客户说「我来的话得年后去了」「过年忙我也走不了」；老师回「嗷嗷~可以的，咱随时保持联系罗」「有啥健身相关问题或者对体德这边有啥疑问都可以随时联系我哈」。</b></p>
+<div class="xrmodes"><button type="button" class="xrmode on" data-xmode="slim">要点版<b>16</b>条</button><button type="button" class="xrmode" data-xmode="full">完整版<b>177</b>条</button><span class="xrmtip">完整版左右两栏同时展开，可对着看</span></div>
+<div class="xr-cols" data-xmode-pane="slim">
+<div class="xr-col bad"><h3>当时这么说 <span>未达标 · 客户说「我来的话得年后去了」「过年忙我也走不了」，老师只回「随时保持联系罗」</span></h3><div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　12-12 21:26</div><div class="xr-bub">就是俩万多包吃住嘛</div></div><div class="xr-row s"><div class="xr-w2">老师　12-12 21:28</div><div class="xr-bub">"就是俩万多包吃住嘛" ↪ 学费和食宿是分开的哈。因为有的学员不住宿舍，离得近的住家里，要环境好私密性强的自己租房子住。然后吃饭也是有的增肌有的减脂，需求不一样。不过我们有为学员提供便利的不带盈利性质的学员宿舍和健康食堂。费用都不高稍后先给咱瞅瞅证书对应的价格表再把食宿和环境给咱看一下</div></div><div class="xr-row c"><div class="xr-w2">客户　12-12 21:30</div><div class="xr-bub">好的我考虑一下</div></div><div class="xr-row s"><div class="xr-w2">老师　12-12 21:33</div><div class="xr-bub">但咱可以先了解清楚哈~比如学习的课程内容还有比较关键的就业和健身教练工作内容包括薪资区间~</div></div><div class="xr-row s"><div class="xr-w2">老师　12-12 21:37</div><div class="xr-bub">男生增肌吃饭一顿大概是15元左右，一天40元左右，住宿的话是500元一个月包含水电费，对标豪华酒店~</div></div><div class="xr-row s"><div class="xr-w2">老师　12-12 22:25</div><div class="xr-bub">像我今年毕业的这个兄弟，也是20岁，毕业后在成都工作第一个月5000左右，第二个月8000多，第三个月就薪资破万了</div></div><div class="xr-row s"><div class="xr-w2">老师　12-13 11:09</div><div class="xr-bub">我们不是那种传统意义的包分配，指定你必须去那个健身房上班，可以理解为根据你的需求去进行点对点的双向选择，负责到底的就业推荐[加油]</div></div><div class="xr-row s"><div class="xr-w2">老师　12-13 11:11</div><div class="xr-bub">咱这边是需要和家里人商量一下不~</div></div><div class="xr-row c"><div class="xr-w2">客户　12-13 11:11</div><div class="xr-bub">是的</div></div><div class="xr-row c"><div class="xr-w2">客户　12-13 11:14</div><div class="xr-bub">暂时先不用了</div></div><div class="xr-row s"><div class="xr-w2">老师　12-13 11:14</div><div class="xr-bub">好的~我们是计划想要什么时候学习呀</div></div><div class="xr-row c"><div class="xr-w2">客户　12-13 11:14</div><div class="xr-bub">我来的话得年后去了</div></div><div class="xr-row c"><div class="xr-w2">客户　12-13 11:15</div><div class="xr-bub">过年忙我也走不了</div></div><div class="xr-row s"><div class="xr-w2">老师　12-13 11:15</div><div class="xr-bub bad">嗷嗷~可以的，咱随时保持联系罗</div></div><div class="xr-row c"><div class="xr-w2">客户　12-13 11:15</div><div class="xr-bub">好的👌</div></div><div class="xr-row s"><div class="xr-w2">老师　12-13 11:16</div><div class="xr-bub bad">有啥健身相关问题或者对体德这边有啥疑问都可以随时联系我哈</div></div></div><p class="xr-note"><b>问题在哪　</b>客户 20 岁，在轮毂店上班（月薪 5000、包吃住），徒手练了两年多，174/57kg，想学教练也提升身材。12-12 一晚上老师把价值讲完：3+9 课程（3 个月线下 445 节、周一到周五每天 7 节课）、四个证书/新国职、学费 19300–25200、跨年班限时优惠 1200、食宿（宿舍 500/月包水电、吃饭约 40/天）、就业推荐流程（入学前/学习中后期/毕业临期三个节点、千家合作单位、不满意二次推荐），还给了同岁学员「首月 5000→第三个月破万」的案例。12-13 客户说要和家里人商量、暂时不用拉群；老师问「我们是计划想要什么时候学习呀」，客户明确回了时间：「我来的话得年后去了」「过年忙我也走不了」。老师只回「嗷嗷~可以的，咱随时保持联系罗」「有啥健身相关问题或者对体德这边有啥疑问都可以随时联系我哈」，没问年后具体几月能来、没报成都校区年后第一期开班日、也没给先交 500 定金占位 / 先看线上课 / 约下次回访日期；12-17 只发了企微迁移通知。</p><p class="xr-vd">系统判定：未给可执行下一步</p></div>
+<div class="xr-col good"><h3>做对的样子 <span>客户·跟家里商量好了 · 4 条要点</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span></h3>
+<div class="xr-ms"><div class="xr-row c"><div class="xr-w2">客户　10-15 19:30</div><div class="xr-bub">大专</div></div><div class="xr-row c"><div class="xr-w2">客户　10-15 19:32</div><div class="xr-bub">但是说明年，我晚上在跟家里说一声就行</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-15 19:33</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">④ 可执行下一步</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#D97706"></i>可以啊，你今天晚上跟家里人说好了，就可以把班次定下来了</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-15 19:33</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">④ 可执行下一步</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#D97706"></i>可以的，你预定好班次以后，我可以帮你开通这个线上课，提前学习，到时候过来上手也快</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-15 19:42</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">④ 可执行下一步</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#D97706"></i>那就等你跟家里沟通完，没问题的话，我们明天就把班次定下来[嘿哈][嘿哈]</div></div><div class="xr-row c"><div class="xr-w2">客户　10-16 11:59</div><div class="xr-bub">老师我跟家里商量好了，家里让我干到12月再去[捂脸]，我这边也没批。老师我还是报名12月16号的班吧，麻烦了老师我预定一下</div></div><div class="xr-row s tg"><div class="xr-w2">老师　10-16 12:01</div><div class="xr-chips"><span class="xr-chip" style="background:#D97706">④ 可执行下一步</span></div><div class="xr-bub good tg"><i class="xr-bar" style="background:#D97706"></i>可以的，那先预定南京校区12.16号的班次[呲牙]</div></div></div>
+<p class="xr-note"><b>好在　</b>客户大专、在职，原本说「明年」才来，「我晚上在跟家里说一声就行」。老师没有催单，也没让她「商量好再说」，而是把商量和定班接在一起：「可以啊，你今天晚上跟家里人说好了，就可以把班次定下来了」，还补一个让人放心的安排：「你预定好班次以后，我可以帮你开通这个线上课，提前学习，到时候过来上手也快」；第二天接着跟：「那就等你跟家里沟通完，没问题的话，我们明天就把班次定下来」。10-16 客户主动回：「老师我跟家里商量好了，家里让我干到12月再去，我这边也没批。老师我还是报名12月16号的班吧。」老师当场落定：「可以的，那先预定南京校区12.16号的班次」「付完截图给我哈」，12:08 收到付款图：「好滴，收到啦」。</p></div>
+</div>
+<div class="xfwrap" data-xmode-pane="full" hidden>
+<div class="xfcols">
+<div class="xfcol bad">
+<div class="xfchd"><b>当时这么说</b><span>完整 177 条</span><button type="button" class="xfjump" data-xjump="bad">跳到对照处</button></div>
+<div class="xfchat" data-xside="bad"></div>
+<p class="xffoot">来源：鲁班质检会话原文 · 时间按库内记录</p>
+<p class="xfnote"><b>问题在哪　</b>客户 20 岁，在轮毂店上班（月薪 5000、包吃住），徒手练了两年多，174/57kg，想学教练也提升身材。12-12 一晚上老师把价值讲完：3+9 课程（3 个月线下 445 节、周一到周五每天 7 节课）、四个证书/新国职、学费 19300–25200、跨年班限时优惠 1200、食宿（宿舍 500/月包水电、吃饭约 40/天）、就业推荐流程（入学前/学习中后期/毕业临期三个节点、千家合作单位、不满意二次推荐），还给了同岁学员「首月 5000→第三个月破万」的案例。12-13 客户说要和家里人商量、暂时不用拉群；老师问「我们是计划想要什么时候学习呀」，客户明确回了时间：「我来的话得年后去了」「过年忙我也走不了」。老师只回「嗷嗷~可以的，咱随时保持联系罗」「有啥健身相关问题或者对体德这边有啥疑问都可以随时联系我哈」，没问年后具体几月能来、没报成都校区年后第一期开班日、也没给先交 500 定金占位 / 先看线上课 / 约下次回访日期；12-17 只发了企微迁移通知。</p>
+<p class="xfvd">系统判定：未给可执行下一步</p>
+</div>
+<div class="xfcol good">
+<div class="xfchd"><b>做对的样子</b><span>客户·跟家里商量好了 · 完整 207 条</span><span class="xr-deal" title="成交案例库 · 原文">✓ 已成交</span><button type="button" class="xfjump" data-xjump="good">跳到对照处</button></div>
+<div class="xf-tags"><span><i style="background:#2563EB"></i>①先接住</span><span><i style="background:#7C3AED"></i>②识别真正卡点</span><span><i style="background:#0E9F6E"></i>③再举证回应</span><span><i style="background:#D97706"></i>④可执行下一步</span></div>
+<div class="xfchat" data-xside="good"></div>
+<p class="xffoot">来源：《异议处理》成交案例原文 · 右栏为已成交客户</p>
+<p class="xfnote"><b>好在　</b>客户大专、在职，原本说「明年」才来，「我晚上在跟家里说一声就行」。老师没有催单，也没让她「商量好再说」，而是把商量和定班接在一起：「可以啊，你今天晚上跟家里人说好了，就可以把班次定下来了」，还补一个让人放心的安排：「你预定好班次以后，我可以帮你开通这个线上课，提前学习，到时候过来上手也快」；第二天接着跟：「那就等你跟家里沟通完，没问题的话，我们明天就把班次定下来」。10-16 客户主动回：「老师我跟家里商量好了，家里让我干到12月再去，我这边也没批。老师我还是报名12月16号的班吧。」老师当场落定：「可以的，那先预定南京校区12.16号的班次」「付完截图给我哈」，12:08 收到付款图：「好滴，收到啦」。</p>
+</div>
+</div>
+<p class="xflegend"><i class="l1"></i>黄框＝卡里用到的原话<i class="l2"></i>红／绿粗框＝卡里标出的那句<span>两栏各自滚动</span></p>
+</div>
+</article>
+
+</div>
+</section>
+</section>
+
+
+
+<footer class="foot">
+  <div class="eyebrow">Stage 5 · 异议处理</div>
+  <p>判据取自鲁班质检「⑤ 异议处理」达到标准四条：① 先接住（共情、确认具体卡点）→ ② 识别出客户真正的卡点（是钱、是时间、还是家人）、针对性回应、客户继续对话 → ③ 再举证回应（排期、学员案例、家人沟通辅助）→ ④ 给出可执行的下一步 ｜ 左栏为 2026-11-24 批次质检未达标原文，右栏为已成交客户原文 ｜ 按四要点分四块、每块 5 组；逐句读过原文，非词表命中</p>
+</footer>
+
+<script src="assets/livechat.js?v=5"></script>
+
+<script>
+/* 口径卡滑出视口后，把三条要点固定到边上（窄屏在导航下方、宽屏在右侧）。
+   滚到底部就淡出，别压页脚。 */
+(function () {
+  var rail = document.getElementById('qrail');
+  if (!rail) return;
+  var stage = document.querySelector('.stage3');
+  var doc = document.documentElement;
+  var KEY = 'td_qrail_mini';
+  var wide = window.matchMedia('(min-width:1560px)');
+  try { if (localStorage.getItem(KEY) === '1') rail.classList.add('mini'); } catch (e) {}
+
+  function upd() {
+    var past = stage ? stage.getBoundingClientRect().bottom < 72 : window.scrollY > 520;
+    var atEnd = (window.scrollY + window.innerHeight) > (doc.scrollHeight - 120);
+    var on = past && !atEnd;
+    rail.classList.toggle('on', on);
+    doc.classList.toggle('rail-on', on && !wide.matches);
+  }
+  var tick = false;
+  function soon() {
+    if (tick) return;
+    tick = true;
+    requestAnimationFrame(function () { tick = false; upd(); });
+  }
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  upd();
+
+  rail.addEventListener('click', function (e) {
+    var t = e.target.closest ? e.target.closest('button,a') : null;
+    if (!t) return;
+    if (t.classList.contains('qrail-x')) {
+      rail.classList.add('mini');
+      try { localStorage.setItem(KEY, '1'); } catch (err) {}
+    } else if (t.classList.contains('qrail-v')) {
+      rail.classList.remove('mini');
+      try { localStorage.setItem(KEY, '0'); } catch (err) {}
+    } else if (t.classList.contains('qrail-f')) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  });
+})();
+</script>
+
+<!--XR-DATA-S-->
+<script type="application/json" id="xfData">{"bad":{"b02":{"n":37,"m":[["c","10-28 11:49","你好","文本"],["c","10-28 11:49","[图片]","图片"],["c","10-28 11:49","[图片]","图片"],["s","10-28 12:45","哈喽","文本"],["s","10-28 12:46","您好，我叫老师，主要负责体德智训健身学院的课程介绍","文本"],["s","10-28 12:46","同学，你没有去过健身房的话，建议看看我们的线上课","文本"],["s","10-28 12:46","爱好者线上系统课，全身各个部位的训练方法，从激活、热身到拉伸都有。还有训练的训练原理，易错点，注意事项。499元永久观看权限","文本"],["s","10-28 12:46","2.0全新升级！健身进阶必修课 114个动作教学，709分钟干货~人“健”人爱！","链接"],["s","10-28 12:47","我们线下教练培训是学三个月","文本"],["s","10-28 12:47","企业商品图册 【课程】体德职业班——445课时明细 小程序","文件"],["s","10-28 12:48","定金优惠价——500定金预定后；定金可以随时退，或者临时有事可以延期👇👇👇 ① 不考证只改变自己身材：19300 笔记","28"],["c","10-28 13:19","好的","文本"],["c","10-28 13:20","有没有时间上稍微短一点的课程","文本"],["s","10-28 13:22","我们教练培训可以分开学","文本"],["s","10-28 13:23","大学生都是寒暑假来学、","文本"],["s","10-28 13:23","同学，你现在人是在哪个城市哇","文本"],["s","10-28 13:24","“客户： 有没有时间上稍微短一点的课程\" ↪ 线下就主要就是教练培训，和单考证培训","文本"],["s","10-28 13:25","健身教练职业能力培训证书（原“国职”，现已改名）：国家体育总局人力资源开发中心颁发，在国内比较权威，考试通过率90%以上，考试内容，理论➕实操➕体能，只有一次考试机会。 长沙校区——补考费：理论150，实操350 笔记","28"],["s","10-28 13:25","体德单考证价格是3500元，是包含4天考试培训（国家体育局的培训师）+考试报名费+教材费。","文本"],["c","10-28 13:26","对呀，寒假肯定还有别的事","文本"],["c","10-28 13:27","寒假一共就三个月","文本"],["c","10-28 13:28","在辽宁省","文本"],["c","10-28 13:30","就是把三个月拆分开是吗，比如说寒假我去学一个月，剩下的两个月我下个暑假再去","文本"],["s","10-28 13:33","“客户： 就是把三个月拆分开是吗，比如说寒假我去学一个月，剩下的两个月我下个暑假再去\" ↪ 是的","文本"],["s","10-28 13:33","但是你没怎么去过健身房的话，而且你现在来不了，所以建议你先看看线上课，学习规范正确的动作","文本"],["c","10-28 13:34","OK","文本"],["c","10-28 13:34","这个费用里包括食宿吗","文本"],["s","10-28 13:34","不包含哦","文本"],["s","10-28 13:34","企业商品图册 【长沙校区】健康食堂 小程序","文件"],["s","10-28 13:34","企业商品图册 【长沙校区】宿舍环境介绍 小程序","文件"],["c","10-28 13:35","好的","文本"],["s","10-28 13:36","同学，请问怎么称呼你哇","文本"],["c","10-28 13:42","我姓白，叫我小白就行","文本"],["c","10-28 13:42","正好我也是个健身小白哈哈","文本"],["c","10-28 13:42","我再考虑一下报不报，费用也不少","文本"],["c","10-28 13:42","我得和家里商量一下","文本"],["s","10-29 09:32","好滴","文本"]],"marks":[[12,1],[13,1],[14,1],[19,1],[22,1],[23,1],[24,2],[26,1],[27,1],[28,1],[29,1],[30,1],[34,1],[35,1],[36,2]]},"b11":{"n":130,"m":[["s","11-14 19:35","哈喽你好！我是体德智训老师 从事健身行业十年 ACE 国职双认证 专业解决入行 考证 就业问题 怎么称呼[嘿哈]","文本"],["c","11-14 19:36","姓赵","文本"],["s","11-14 19:36","okok","文本"],["s","11-14 19:36","我把体德的课程费用发给你看看","文本"],["c","11-14 19:37","好的","文本"],["s","11-14 19:37","[图片]","图片"],["s","11-14 19:37","[图片]","图片"],["s","11-14 19:37","以上价格包含 ➕三个月443节课系统培训 （超同类学校一百节课左右） ➕考证报名费 ➕考证专项培训费 ➕国际认证免费补考 （体德学生特殊权益） ➕所有学杂费 ➕三个月饮食打卡指导 ➕九个月线上课程 ➕保姆式就业推荐 ➕两年内免费复训","文本"],["c","11-14 19:37","我看一下详细","文本"],["s","11-14 19:37","三个月分为四个阶段学习，每个阶段是围绕一个大主题，从增肌、减脂、塑形，体态矫正，功能康复，到职业技能，就是掌握一个教练必须要具备的基础的技术和技能，周一到周五上课，每天7节课，理论➕实操","文本"],["c","11-14 19:37","所有学杂费包含什么","文本"],["s","11-14 19:38","教材费 校服这些都包含在里面了","文本"],["c","11-14 19:38","奥","文本"],["s","11-14 19:38","没有额外的隐形收费","文本"],["c","11-14 19:38","好的","文本"],["s","11-14 19:38","你在山东离南京校区应该是最近的","文本"],["c","11-14 19:38","价格和赛普差不多都","文本"],["c","11-14 19:38","嗯","文本"],["s","11-14 19:38","是的","文本"],["s","11-14 19:38","[图片]","图片"],["s","11-14 19:38","[图片]","图片"],["s","11-14 19:39","这是赛普的课程费用","文本"],["s","11-14 19:39","[图片]","图片"],["s","11-14 19:39","这是体德的课程内容","文本"],["s","11-14 19:39","他们的课时内容包含团操，普拉提等等，课程很多很杂，这些跟健身教练工作不相关的，学了也没用，我们的445节课都是针对健身教练的，更专业，更精细化，出去工作才能站稳脚跟","文本"],["s","11-14 19:40","🏠南京校区宿舍介绍 💰750元/月，水电物业全包 (6) 笔记","28"],["s","11-14 19:40","体德智训南京校区 | 健身餐食堂 餐标如下： (7) 笔记","28"],["s","11-14 19:40","这是南京校区的食堂情况，你可以看下","文本"],["c","11-14 19:41","如果报名的话，我更意向成都","文本"],["s","11-14 19:42","没去过成都是吗，顺便玩玩","文本"],["c","11-14 19:43","也不是","文本"],["c","11-14 19:43","我一发小暂定在绵阳","文本"],["s","11-14 19:43","这样啊","文本"],["s","11-14 19:43","到时候可以聚一聚","文本"],["c","11-14 19:44","对啊","文本"],["c","11-14 19:44","环境消费差不多呗","文本"],["s","11-14 19:44","那挺好的","文本"],["s","11-14 19:44","成都便宜些","文本"],["s","11-14 19:44","企业商品图册 【成都校区】公寓式住宿 小程序","文件"],["c","11-14 19:44","那更好","文本"],["s","11-14 19:44","企业商品图册 【成都校区】健康食堂 小程序","文件"],["s","11-14 19:44","这是成都校区的食宿情况","文本"],["c","11-14 19:45","成都这边确实不错","文本"],["c","11-14 19:45","这边目前有工作，需要辞职才能长期学习","文本"],["s","11-14 19:45","成都的消费水平不高","文本"],["c","11-14 19:45","有这方面打算","文本"],["c","11-14 19:46","对","文本"],["s","11-14 19:46","嗯嗯","文本"],["s","11-14 19:46","[图片]","图片"],["s","11-14 19:46","成都校区是新校区","文本"],["s","11-14 19:46","这是最近的开班时间","文本"],["c","11-14 19:46","奥","文本"],["c","11-14 19:46","嗯","文本"],["s","11-14 19:46","年后的时间还没出来","文本"],["s","11-14 19:47","你大概什么时候能确定下来？","文本"],["c","11-14 19:47","好，那个时候在看","文本"],["c","11-14 19:47","有意向的话，年后","文本"],["s","11-14 19:47","行，那我到时候跟你同步开班时间","文本"],["c","11-14 19:47","你发过来","文本"],["c","11-14 19:47","到时候","文本"],["s","11-14 19:48","okok","文本"],["c","11-14 19:48","我理论这方面可能学的慢一点，","文本"],["s","11-14 19:48","你是什么学历啊","文本"],["c","11-14 19:48","明年过年28喽，记忆力有所衰退","文本"],["s","11-14 19:48","28不至于[捂脸]","文本"],["s","11-14 19:49","我们这还有40.50岁的学生呢","文本"],["c","11-14 19:49","和20的青年人比不了[捂脸]","文本"],["s","11-14 19:49","不会很难的","文本"],["c","11-14 19:49","包过就行","文本"],["s","11-14 19:49","而且你还有两年的健身基础","文本"],["c","11-14 19:49","我对功能性本身就有了解","文本"],["s","11-14 19:49","动作器械这些都会","文本"],["s","11-14 19:49","那更没问题了","文本"],["c","11-14 19:50","碎片化出来的，和系统性有一定差距","文本"],["s","11-14 19:50","那差距会很大","文本"],["s","11-14 19:50","系统学完很多知识就会串起来了，以后学习也更能理解","文本"],["c","11-14 19:51","最近，推肩推胸，推多了，上下回旋不平衡，在加强下回旋功能[旺柴]","文本"],["s","11-14 19:52","这么专业嘛 哈哈","文本"],["s","11-14 19:52","[表情]","表情"],["s","11-14 19:52","你现在身高体重多少","文本"],["s","11-14 19:52","现在增肌还是减脂","文本"],["c","11-14 19:52","下回旋太差，背部永远收不紧，我的背宽，包括下背阔外延不错，但是里面是空的[旺柴]","文本"],["c","11-14 19:53","身高172，体重80","文本"],["c","11-14 19:53","目前进入增肌期了，结果","文本"],["c","11-14 19:53","感受到了碎片化和系统性的差距","文本"],["s","11-14 19:54","身高体重都挺正常的，天冷了适合增肌","文本"],["c","11-14 19:54","碎片化训练太容易受伤","文本"],["s","11-14 19:55","是的，碎片化就只能学模学样，底层的逻辑不明白","文本"],["c","11-14 19:55","是的","文本"],["c","11-14 19:55","对","文本"],["c","11-14 19:55","也有意向从事大健康行业","文本"],["c","11-14 19:56","偏向工作室，商健压力太大了，","文本"],["c","11-14 19:56","所以有考证想法","文本"],["s","11-14 19:56","可以的，大健康行业是国家扶持方向","文本"],["s","11-14 19:57","你性格怎么样","文本"],["s","11-14 19:57","外向还是内向","文本"],["c","11-14 19:57","我老家这边是四线城市，消费能力相对偏低","文本"],["c","11-14 19:57","没有太大压力，还是外向的","文本"],["s","11-14 19:57","外向可以去商健试试，搞的好的话挣的也多","文本"],["c","11-14 19:58","对","文本"],["s","11-14 19:58","如果想走专业路线，就去工作室或者铁馆，打磨技术","文本"],["s","11-14 19:59","“客户： 我老家这边是四线城市，消费能力相对偏低” ↪ 学完肯定先去大城市闯一闯啊","文本"],["s","11-14 19:59","北上广","文本"],["c","11-14 19:59","对的","文本"],["c","11-14 19:59","得改变生活[旺柴]","文本"],["s","11-14 20:00","对啊，去北上广打拼过，就算到时候回老家，那也是降维打击","文本"],["s","11-14 20:00","你现在在做什么工作啊","文本"],["c","11-14 20:01","有证只是从业资格，个体差异还是很大的","文本"],["c","11-14 20:01","后期需要专业打磨","文本"],["s","11-14 20:01","是的","文本"],["c","11-14 20:02","我在这边做信贷","文本"],["s","11-14 20:02","根据自己的情况和发展路径去学习","文本"],["c","11-14 20:02","在老家这边","文本"],["s","11-14 20:02","信贷近几年不是很好搞啊[破涕为笑]","文本"],["s","11-14 20:02","卡的很严","文本"],["c","11-14 20:03","是啊，主要是想有个技术之类的东西","文本"],["c","11-14 20:04","家里不太支持，觉得该结婚了的年纪，还是自身决定","文本"],["s","11-14 20:04","嗯嗯，有技术在哪都能干","文本"],["c","11-14 20:04","就是赛普和你这边的选择了","文本"],["s","11-14 20:04","家里肯定是觉得稳定最好了","文本"],["c","11-14 20:04","对","文本"],["c","11-14 20:04","爱好能赚钱也是个好事","文本"],["c","11-14 20:05","小机构就不考虑了","文本"],["s","11-14 20:05","嗯，赛普和体德的区别，主要就是课程和口碑的区别，课程刚刚介绍了，口碑你可以在网上查查，都能查的到","文本"],["c","11-14 20:05","好的","文本"],["c","11-14 20:05","环境确实不错","文本"],["s","11-14 20:06","除了环境不错，师资 课程 口碑也不会让你失望","文本"],["s","11-14 20:06","那行，就等你确定时间","文本"],["s","11-14 20:06","有问题随时沟通[嘿哈]","文本"],["c","11-14 20:08","好的","文本"]],"marks":[[61,1],[63,1],[67,2],[68,1],[69,1],[118,1],[119,1],[120,1],[122,1],[123,2],[127,1],[128,1],[129,1]]},"bc1":{"n":40,"m":[["s","11-29 16:39","你好呀！我是刚刚有和你电话沟通的体德招生老师，可以叫我老师","文本"],["s","11-29 16:39","好巧，我也是杰迷","文本"],["s","11-29 16:40","您是不方便来我们线下学习，只能在河北本地吗~","文本"],["c","11-29 16:40","你好 老师","文本"],["c","11-29 16:40","对的","文本"],["s","11-29 16:40","但是我看您电话IP是在湖南衡阳诶","文本"],["s","11-29 16:40","你再河北工作","文本"],["s","11-29 16:41","还是上学呀~","文本"],["c","11-29 16:41","对 在河北工作","文本"],["s","11-29 16:41","哪是考虑转行做教练了嘛","文本"],["c","11-29 16:42","提升一下自己 喜欢健身 要是能当工作那更好","文本"],["s","11-29 16:42","可以呀，体德的课程学完之后，既能满足日常的训练和饮食规划，还能多个职业备选，直接做教练","文本"],["s","11-29 16:42","那你健身应该很久了吧，练得怎么样，有身材照可以发给我欣赏一下[机智]","文本"],["c","11-29 16:43","工作原因 都一年没练了","文本"],["s","11-29 16:44","哈哈哈哈，哪你现在身高体重多少","文本"],["c","11-29 16:44","170 60","文本"],["s","11-29 16:44","工作这么忙吗，钱是赚不完的，身体才是革命本钱[旺柴]","文本"],["s","11-29 16:45","可以再增一增肌，增到65或者75都挺好的","文本"],["s","11-29 16:46","[视频号]3月长4KG，没有天赋，那就重复#体德智训 #体德健身教练培训 #身材变化 #健身改变 #健身的意义 #健身 体德智训","链接"],["c","11-29 16:46","我肌肉线条没问题就是 维度小","文本"],["s","11-29 16:48","那就还得堆肌肉量。","文本"],["s","11-29 16:48","刚刚看您前端是想了解国际认证，我把证书先给您介绍一下吧","文本"],["c","11-29 16:49","好的","文本"],["s","11-29 16:49","企业商品图册 【证书】体德四大权威证书介绍ACE-APT、NASM、ACSM、健身教练职业能力培训证书 小程序","文件"],["s","11-29 16:49","这是体德目前可以考的四个认证 国内有新国职认证 国际认证有NASM，ACE，ACSM","文本"],["s","11-29 16:50","国际认证我推荐您可以考ACE，含金量高，综合性强~","文本"],["s","11-29 16:50","如果追求性价比，可以考新国职","文本"],["s","11-29 16:51","[图片]","图片"],["s","11-29 16:51","以上价格包含 ➕三个月443节课系统培训 （超同类学校一百节课左右） ➕考证报名费 ➕考证专项培训费 ➕国际认证免费补考 （体德学生特殊权益） ➕所有学杂费 ➕三个月饮食打卡指导 ➕九个月线上课程 ➕保姆式就业推荐 ➕两年内一次免费复训机会 ➕十天内无理由退费权益","文本"],["s","11-29 16:51","费用不包含吃住，其他所有学杂费都包含在里面了~","文本"],["s","11-29 16:52","你是有打算啥时候过来学习吗？我们现在有跨年优惠","文本"],["c","11-29 16:53","我这边还没有放假呢 我在考虑下","文本"],["s","11-29 16:53","可以，没问题的。你时间安排好，随时跟我说就好","文本"],["s","11-29 16:53","我把刚刚提到的四个阶段课程发给您看一看","文本"],["s","11-29 16:54","[图片]","图片"],["s","11-29 16:54","[图片]","图片"],["s","11-29 16:54","这是我们的课程大纲，课程是3+9形式，3个月线下系统学习掌握专业知识，结业后赠送9个月线上课程，处理工作中的问题，持续精进。","文本"],["s","11-29 16:54","如果你考虑好要转行的话，也不用担心。3个月把证书考到手，毕业之后我们会给你进行相应的就是推荐。需要了解一下我们的就业板块吗~","文本"],["s","11-30 11:29","哈喽老乡，昨天你说没放假你有多久放假时间呀，我们现在也在筹备一个月的课程，你看看和你放假时间匹配不[机智]","文本"],["s","11-30 11:29","你有长假","文本"]],"marks":[[10,1],[21,1],[25,1],[29,1],[30,1],[31,1],[32,2],[33,1],[36,1],[37,1],[38,1],[39,1]]},"b16c1":{"n":177,"m":[["s","12-12 21:07","哈喽铁子，我是体德的老师，你的专属课程顾问、健身规划师~","文本"],["s","12-12 21:07","咱们这边怎么称呼呀[让我看看]","文本"],["s","12-12 21:07","[表情]","表情"],["c","12-12 21:07","客户","文本"],["s","12-12 21:08","兄弟，我们是想通过学习做教练还是单纯想提升健身水平改善体态呢","文本"],["c","12-12 21:08","都想","文本"],["s","12-12 21:08","可以的~嘿嘿我们的课程是兼顾了的","文本"],["s","12-12 21:09","咱平时自己这边有健身习惯不","文本"],["c","12-12 21:09","有","文本"],["s","12-12 21:09","健身多久了呀","文本"],["c","12-12 21:10","我徒手练，俩年多了","文本"],["s","12-12 21:10","平时都是徒手练没有去健身房哈","文本"],["c","12-12 21:11","健身房去过一个月","文本"],["s","12-12 21:11","嗷嗷~咱目前身高体重大概多少呢[让我看看]","文本"],["c","12-12 21:12","174，57kg","文本"],["s","12-12 21:12","有点偏瘦喔~需要增肌一下下哈","文本"],["s","12-12 21:13","有拍过身材照不","文本"],["c","12-12 21:13","对","文本"],["s","12-12 21:13","我先给咱评估分析一下","文本"],["c","12-12 21:13","[图片]","图片"],["s","12-12 21:14","身材还是可以的勒","文本"],["s","12-12 21:15","徒手练的这么好的已经很少了","文本"],["s","12-12 21:16","我给你瞅瞅类似身材在体德的一个身材变化效果吧，维度再大点就完美了[加油]","文本"],["c","12-12 21:16","好的谢谢了","文本"],["s","12-12 21:19","[图片]","图片"],["s","12-12 21:19","[图片]","图片"],["s","12-12 21:19","[图片]","图片"],["s","12-12 21:19","[图片]","图片"],["s","12-12 21:19","嘿嘿~这是咱想要的身材变化效果不","文本"],["s","12-12 21:19","[表情]","表情"],["c","12-12 21:19","是的","文本"],["s","12-12 21:20","在体德这边学习，除了正常上课之外的话，老师会把学员分成减脂组，维持组和增肌组，教你们如何制定专属训练计划，然后每天的饮食和训练、空腹体重包括作业都是要打卡的喔，老师也会给出建议，帮你们养成好习惯，所以你的身材改变也会很大的啦[加油]","文本"],["s","12-12 21:20","咱学生在校学习期间打卡 一日三餐饮食+训练计划+空腹体重+每天上课学习动作的讲解视频 (12) 笔记","28"],["c","12-12 21:21","大概多少钱啊","文本"],["s","12-12 21:21","我们三个月的系统培训课程都在一起上的，就是最后考证的专项培训是按证书分开的。价格也是证书含金量不同，价格不同~大概在19300-25200左右哈","文本"],["s","12-12 21:22","咱这边有了解过健身教练从业证书这块儿的区别不","文本"],["c","12-12 21:22","没有","文本"],["s","12-12 21:23","兄弟，咱这边年龄多大了呀","文本"],["c","12-12 21:23","20","文本"],["s","12-12 21:23","嗷嗷~那证书都是报考的","文本"],["s","12-12 21:23","好年轻呀，目前是在读书嘛，还是已经参加工作了[让我看看]","文本"],["s","12-12 21:24","体德证书： 健身教练职业能力证书是国家体育总局颁发的，国内含金量最高的证书。 笔记","28"],["c","12-12 21:24","参加工作了","文本"],["s","12-12 21:25","出社会还挺早呢，是读完高中就没读了吧","文本"],["c","12-12 21:25","是的","文本"],["s","12-12 21:26","放心健身行业也是不卡学历的，只要咱这边把专业学好，身材练好，未来从业真的能给会员带来身材变化和体态变化效果就行[加油]","文本"],["s","12-12 21:26","主要分为国内的健身教练职业证书，也就是熟称的“新国职”证书还有国际四大认证中的“NASM，ACE，ACSM证书”，体德这边都是官方合作考培基地，培训和考试都是在体德校内进行哈","文本"],["c","12-12 21:26","就是俩万多包吃住嘛","文本"],["s","12-12 21:27","证书最主要的作用还是类似于找工作，学历镀金那种效果，起到一个“敲门砖作用”，当然了，含金量越高越难考，也越贵，学的东西也多一些，然后从含金量这里来看的话，用学历打个比方，国职🟰本科，国际四大认证🟰研究生大概这样子","文本"],["s","12-12 21:28","\"就是俩万多包吃住嘛\" ↪ 学费和食宿是分开的哈。因为有的学员不住宿舍，离得近的住家里，要环境好私密性强的自己租房子住。然后吃饭也是有的增肌有的减脂，需求不一样。不过我们有为学员提供便利的不带盈利性质的学员宿舍和健康食堂。费用都不高稍后先给咱瞅瞅证书对应的价格表再把食宿和环境给咱看一下","文本"],["s","12-12 21:28","这是我们的原价： ——500定金预定后；定金可以随时退，或者临时有事可以延期👇👇👇 笔记","28"],["s","12-12 21:28","三个月课程包含这些证书 1.中国红十字会CPR急救证书 笔记","28"],["s","12-12 21:28","以上价格包含 ➕三个月445节课系统培训 （超同类学校一百节课左右） ➕考证报名费 ➕考证专项培训费 ➕国际认证免费补考 （体德学生特殊权益） ➕所有学杂费 （不包含食宿费用） ➕三个月饮食打卡指导 ➕九个月线上课程 ➕保姆式就业推荐 ➕两年内免费复训","文本"],["s","12-12 21:29","[图片]","图片"],["s","12-12 21:29","然后近期跨年的班级有1200元限时优惠哈","文本"],["c","12-12 21:30","撤回的消息 好的问考虑一下","文本"],["c","12-12 21:30","好的我考虑一下","文本"],["s","12-12 21:31","咱这边个人推荐刚刚入行我们考个新国职证书就完全够用了哈，是国内含金量最高的证书，性价比也是拉满~等入行后如果想再提升，咱可以按体德内部员工价再单考一个国际证书[社会社会]","文本"],["s","12-12 21:32","\"好的我考虑一下\" ↪ 能理解哈，毕竟也不是小数目嘛，当然需要考虑清楚在做决定","文本"],["c","12-12 21:32","是呢","文本"],["s","12-12 21:33","但咱可以先了解清楚哈~比如学习的课程内容还有比较关键的就业和健身教练工作内容包括薪资区间~","文本"],["s","12-12 21:34","如果花了这么多钱学习还是要真正能通过学到的东西赚到钱嘛","文本"],["c","12-12 21:34","对啊","文本"],["s","12-12 21:35","我一一和兄弟介绍一下","文本"],["s","12-12 21:35","企业商品图册 【成都校区】教学环境 小程序","文件"],["s","12-12 21:35","企业商品图册 【成都校区】双人间住宿 小程序","文件"],["s","12-12 21:35","企业商品图册 【成都校区】健康食堂 小程序","文件"],["c","12-12 21:36","他上课时间是多久","文本"],["s","12-12 21:37","男生增肌吃饭一顿大概是15元左右，一天40元左右，住宿的话是500元一个月包含水电费，对标豪华酒店~","文本"],["s","12-12 21:37","[视频号]体德第四个校区成都校区正式开业了。从长沙、南京、广州，一路走到成都，八年走到今天，真的离不开大家的选择、信任和支持，感谢大家～#体德智训#健身#李维刚 体德校长李维刚","链接"],["s","12-12 21:37","也可以跟着刚哥视角看一下，成都校区是12月9号首期班开班的新校区哈","文本"],["s","12-12 21:38","体德智训健身学院保姆级介绍 1. 培训体系 (8) 笔记","28"],["s","12-12 21:38","\"他上课时间是多久\" ↪ 整个课程可以理解为3➕9模式 3是：3个月到校集中学习理论和实操技术以及训练水平， 9是：到校赠送9个月线上课，毕业后也能持续进阶学习 并且两年内可以免费回来复训一次。","文本"],["s","12-12 21:39","每天七节课从早上八点到下午五点，周一到周五上课，周六周天放假~又回到了上学时光，不过学习压力比高中还是少一些罗","文本"],["c","12-12 21:40","好的","文本"],["s","12-12 21:40","[图片]","图片"],["s","12-12 21:41","第一节课是复习课，上午一般是三节理论课，下午三节实操课哈","文本"],["s","12-12 21:42","OK~课程这块儿能理解哈","文本"],["c","12-12 21:42","能的","文本"],["s","12-12 21:42","可以的~兄弟咱目前是从事什么工作呀","文本"],["c","12-12 21:43","换汽车轮毂","文本"],["s","12-12 21:44","轮毂？是专项店嘛","文本"],["s","12-12 21:44","一般不是换胎吗","文本"],["s","12-12 21:44","我也去补过好几次胎[捂脸]","文本"],["c","12-12 21:44","是的","文本"],["c","12-12 21:45","只换轮毂","文本"],["s","12-12 21:45","嗷嗷~那应该是在汽配城哈","文本"],["s","12-12 21:45","是自己家里的店还是上班呀~","文本"],["c","12-12 21:45","就小龙轮毂","文本"],["c","12-12 21:45","上班","文本"],["s","12-12 21:46","喔喔，这个没咋了解过[捂脸]目前薪资大概多少呢，方便了解一下不","文本"],["c","12-12 21:46","五千一个月","文本"],["c","12-12 21:46","包吃住","文本"],["s","12-12 21:47","固定的呀，不看工作量吧","文本"],["c","12-12 21:48","8点到下午8点固定的，晚上多干一个，给50块钱","文本"],["s","12-12 21:48","也还可以罗，毕竟咱还年轻嘛~","文本"],["s","12-12 21:49","咱如果来学习的话学费自己够不","文本"],["c","12-12 21:49","够的","文本"],["s","12-12 21:50","厉害厉害~现在能存到钱的年轻人已经不多了呢","文本"],["s","12-12 21:50","咱有了解过健身教练的工作内容不","文本"],["c","12-12 21:50","没有","文本"],["s","12-12 21:51","我给咱介绍一下吧，首先目前现在国内市场健身房分为三种模式哈：","文本"],["s","12-12 21:52","撤回的消息 目前现在国内市场健身房分为三种模式哈： 商业健身房：对教练销售能力比较看重。会员都是小白为主。能接受销售性质的可以冲击高薪。（销售能力排第一☝️）","文本"],["s","12-12 21:52","商业健身房：对教练销售能力比较看重。会员都是小白为主。能接受销售性质的可以冲击高薪。（销售能力排第一☝️）","文本"],["s","12-12 21:52","私教工作室（比如体德自营健身房健萌）：不要求教练卖卡做销售，对专业能力要求比较高，教练专注于上课，做转化。会员为中高端人士为主~","文本"],["s","12-12 21:53","铁馆：对专业能力和销售能力等综合能力要求比较高，会员多为有健身基础的人士。较强需要有自主拓客能力多为自由教练合作模式~","文本"],["s","12-12 21:56","[视频号]Vlog｜00后健身教练高能量的一天#运动健身#肩部训练计划#穿搭#vlog#干货分享 刘轩凯.","链接"],["s","12-12 21:56","这是我们毕业生拍的一天工作内容vlog","文本"],["s","12-12 21:56","[视频号]今天带大家沉浸式体验一节“私教体验课” 铸健东方健身馆","链接"],["s","12-12 21:57","这个也是咱们的毕业生，拍了一节完整私教课是怎么上的","文本"],["s","12-12 21:57","[视频号] 杨浩要努力","链接"],["s","12-12 21:57","这个是一节私教课，具体一个动作怎么带训的视频","文本"],["s","12-12 21:57","你可以根据一天、一节课和一个动作怎么去带训，判断自己到底喜不喜欢健身这个行业[加油]","文本"],["s","12-12 22:05","这些是关于工作内容哈~可能和咱目前区别就是工作环境更好，然后打交道的人也都是积极向上想改变自己身材且有经济基础的中高端人群哈，可以慢慢积累自己的人脉且有稳定和更大发展空间，兄弟咱喜欢这样子的工作内容不","文本"],["s","12-12 22:06","[视频号]3年前我选择成为健身教练，三年后我成了更好的自己！#亲爱的老己 #热爱工作热爱生活 #体德智训 #体德健身教练培训 体德智训","链接"],["s","12-12 22:18","咱这边想要转行的原因主要是因为什么呀","文本"],["c","12-12 22:21","做我这个没什么意思","文本"],["c","12-12 22:21","工资也是固定的","文本"],["s","12-12 22:23","那也是罗，主要是没什么发展空间，属于是单纯为了工作而工作了","文本"],["c","12-12 22:23","是啊","文本"],["s","12-12 22:23","如果能把爱好变成职业，其实你也能越干越起劲喔","文本"],["s","12-12 22:24","#体德智训毕业生回访 扎根成都健身行业，入职3个月交出亮眼答卷，2604A陈天缘教练体验课转化干货分享 (6) 笔记","28"],["c","12-12 22:24","是的啊","文本"],["s","12-12 22:25","像我今年毕业的这个兄弟，也是20岁，毕业后在成都工作第一个月5000左右，第二个月8000多，第三个月就薪资破万了","文本"],["c","12-12 22:26","我去","文本"],["s","12-12 22:27","教练的发展空间还是不错的，前期是需要稍微积累一下会员，等完成原始积累上手后就越做越轻松，越来越赚钱了哈","文本"],["c","12-12 22:28","确实是","文本"],["s","12-12 22:31","就业的话我们也是有专门的就业部门可以给咱推荐就业的~","文本"],["s","12-12 22:31","我们未来想在哪里发展呀","文本"],["s","12-12 22:31","还是说只要发展好在哪里都能接受","文本"],["c","12-12 22:32","都可以的","文本"],["s","12-12 22:33","[表情]","表情"],["s","12-12 22:33","好男儿志在四方","文本"],["s","12-12 22:33","大城市的话健身行业确实是会好做一些[加油]","文本"],["s","12-12 22:34","给兄弟瞅瞅我们这边的就业推荐流程吧，让兄弟心里有个底","文本"],["s","12-12 22:34","整个就业推荐流程 主要分为三个时间节点介入；第一，入学前，咱们会收集每个学生的体型照、和一个自我介绍的视频，评估一下三个月在校需要加强的地方","文本"],["s","12-12 22:35","[图片]","图片"],["s","12-12 22:35","类似于这样子~","文本"],["s","12-12 22:35","毕竟教练这个职业，不是说要多强销售，但是基本上的沟通能力我们就业老师需要提前评估","文本"],["s","12-12 22:35","然后第二，学习中后期，学院学习总共有四个阶段，一般是阶段四刚开始的时候，会由班主任组织拍摄每个学生的形象照、制作就业推荐表（相当于你们的面试简历），然后就业老师进入毕业班级进行就业宣讲 就业宣讲的形式是就业老师会做好ppt，列举几个城市咱们合作比较深度的就业单位的信息（包括环境、薪资、会员分配形式、大众评分、上班时间等）","文本"],["s","12-12 22:36","[视频号]训练是基础，会就业才是硬实力✨ 就业指导实战教学 分享会员维护、体验课转化经验 毕业从容上岗，少走职业弯路 体德就业-老师","链接"],["s","12-12 22:36","这是就业老师宣讲会的视频","文本"],["s","12-12 22:36","就业推荐方式①---全国千家合作单位里选 1、毕业前，先拍摄形象照 (6) 笔记","28"],["s","12-12 22:36","然后大家看有没有感兴趣的，感兴趣的可以联系就业老师进行就业单位面试储备","文本"],["s","12-12 22:36","第三，毕业临期，就业老师会组织就业面试技巧分享会，然后点对点，沟通意向城市和就业单位","文本"],["s","12-12 22:37","[视频号]体德一对一就业推荐流程，有专业的就业老师为你的就业保驾护航#体德智训#健身培训#李维刚#体德智训健身研究院#健身教练培训#教练考证#健身教练考证#人生第一赛 体德智训可乐","链接"],["s","12-12 22:37","然后我们的就业部门也会定期进行就业情况回访，如果对于首次推荐就业的工作单位不满意，可以给你做二次推荐，一直到你在健身行业站稳脚跟为止，不是说咱毕业后就不管你了哈","文本"],["s","12-12 22:37","[视频号]持续跟进学员上岗情况✨ 每一位体德学员，上岗后都会定期回访跟进 了解工作状态、薪资情况、适应情况，有问题随时沟通调整 就业不是送上岗就结束，稳定、长久、发展好才是最终目的 体德就业黄老师","链接"],["s","12-12 22:37","来体德，我们负责把你“护送”上岗","链接"],["s","12-12 22:37","这是一个整体的就业介绍","文本"],["s","12-12 22:38","整体文字内容有点多哈，咱可以看一下，有啥不理解的随时滴滴我就好","文本"],["s","12-13 11:07","兄弟，就业推荐这块儿能理解不","文本"],["c","12-13 11:08","能理解了","文本"],["s","12-13 11:09","我们不是那种传统意义的包分配，指定你必须去那个健身房上班，可以理解为根据你的需求去进行点对点的双向选择，负责到底的就业推荐[加油]","文本"],["c","12-13 11:10","好的呢","文本"],["s","12-13 11:11","咱这边是需要和家里人商量一下不~","文本"],["c","12-13 11:11","是的","文本"],["s","12-13 11:11","虽然资金不需要家里人支持，但毕竟转行也是大事嘛，能理解哈","文本"],["s","12-13 11:12","咱这边还是啥疑问和顾虑不","文本"],["c","12-13 11:12","对啊","文本"],["s","12-13 11:12","我给咱解答一下下","文本"],["c","12-13 11:12","没有了","文本"],["s","12-13 11:13","可以的，咱和家里人商量他们有啥顾虑你也可以随时和我沟通哈，我给你分析解答一下","文本"],["c","12-13 11:13","好的","文本"],["s","12-13 11:13","如果需要也可以把我和你家里人拉个群，他们有啥问题也能直接在群里和我沟通[让我看看]","文本"],["c","12-13 11:14","暂时先不用了","文本"],["s","12-13 11:14","好的~我们是计划想要什么时候学习呀","文本"],["c","12-13 11:14","我来的话得年后去了","文本"],["c","12-13 11:15","过年忙我也走不了","文本"],["s","12-13 11:15","嗷嗷~可以的，咱随时保持联系罗","文本"],["c","12-13 11:15","好的👌","文本"],["s","12-13 11:16","有啥健身相关问题或者对体德这边有啥疑问都可以随时联系我哈","文本"],["c","12-13 11:16","👌","文本"],["s","12-13 11:16","[表情]","表情"],["c","12-13 17:04","撤回的消息 yi","文本"],["s","12-17 13:00","兄弟，先跟您说一声哈～我这边准备操作一下企微账号迁移，还是我本人，不会换人哈。到时候系统会自动把您同步到新账号，您不用做任何操作，也不影响咱们聊天，提前跟您说下，别担心","文本"],["s","12-17 13:12","您好，我是小老师～企微账号升级啦，还是我本人继续为您服务。系统稍后会把您同步到我的新账号，您不用做任何操作。以后回复、资料和优惠都在这个号，找我会更方便哦","文本"]],"marks":[[47,1],[49,1],[56,1],[60,1],[68,1],[123,1],[153,1],[155,1],[156,1],[165,1],[166,1],[167,1],[168,1],[169,2],[170,1],[171,2]]}},"good":{"客户·商量过了":{"n":766,"m":[["s","10-18 19:18","哈喽哈喽","文本"],["s","10-18 19:19","[暂不支持的消息]","文本"],["s","10-18 19:19","咱们有了解过这些证书啵","文本"],["c","10-18 19:19","打算做教练","文本"],["s","10-18 19:19","涉及到考不考证～","文本"],["s","10-18 19:19","请问咱是单纯自我提升还是有打算做教练呀～","文本"],["s","10-18 19:20","我整理了一下区别[嘿哈]","文本"],["c","10-18 19:22","哪个考的比较多呀","文本"],["c","10-18 19:22","好的，我看了一下","文本"],["s","10-18 19:23","前三个都多","文本"],["s","10-18 19:25","咱们是哪里人呀，以后还是到老家发展啵","文本"],["c","10-18 19:25","费用呢","文本"],["s","10-18 19:25","职能证最多吧","文本"],["s","10-18 19:26","费用看具体哪个课程～现在有两个都很匹配咱之前是练了多久啦了解一下基础～","文本"],["c","10-18 19:27","3月份健身的","文本"],["c","10-18 19:27","目前在宁波","文本"],["s","10-18 19:28","21800如果是退伍军人或者2级以上的运动员有1000的身份优惠～","文本"],["s","10-18 19:28","[暂不支持的消息]","文本"],["s","10-18 19:28","系统培训是","文本"],["s","10-18 19:29","[表情]","文本"],["s","10-18 19:29","“客户：3月份健身的” ↪ 可以啊有基础学起来会快很多","文本"],["s","10-18 19:30","弟弟学的啥专业哇","文本"],["c","10-18 19:30","想转行","文本"],["s","10-18 19:30","没走专业咩","文本"],["c","10-18 19:30","已经毕业了","文本"],["s","10-18 19:30","咱们是还在读书噻还是已经工作啦","文本"],["c","10-18 19:31","健身教练也是属于拿提成，淡旺季懂得","文本"],["c","10-18 19:31","偏服装方面的专业","文本"],["s","10-18 19:31","咱了解了健身教练的薪资淡旺季这些的啵","文本"],["s","10-18 19:32","咱们更多还是推荐工作室","文本"],["c","10-18 19:32","所以来咨询一下","文本"],["c","10-18 19:32","就是有这个想法","文本"],["c","10-18 19:32","没有","文本"],["s","10-18 19:32","工作内容咱们观察过啵","文本"],["s","10-18 19:32","“客户：健身教练也是属于拿提成，淡旺季懂得” ↪ 是滴，每个淡季会反哺到旺季～","文本"],["s","10-18 19:32","这个赛道是蛮挤，除了一线都要看资源","文本"],["s","10-18 19:33","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAA_vYkjaZGEgAAAAstQy6ubaLX4KHWvLEZgBPEm4IIekNuWuGIzNPgMIIw6KiwdH53OEiIknbRk9gq&token=0&is_fallback=1","文本"],["c","10-18 19:33","可以可以","文本"],["s","10-18 19:33","咱瞅瞅","文本"],["s","10-18 19:33","有个学生做的视频","文本"],["s","10-18 19:34","体德学生开滴，刚哥开业还去引流了","文本"],["s","10-18 19:34","这个单位是24年开的店，目前在长沙已经扩了五家店啦","文本"],["s","10-18 19:35","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAAbZQx9S-3KAAAAAstQy6ubaLX4KHWvLEZgBPE74AICGsIc8OKzNPgMIKB4n-ufdmez5PxmIbFZ5es&token=0&is_fallback=1","文本"],["s","10-18 19:36","就业咱是推荐就业的形式，根据咱想去的城市、证书、体型去推荐，有体德学生在的地方、一线优先推荐，就业之后还没完等咱毕业之后，第一、三、六个月都会有就业老师定期地去回访，了解学生现在的薪资状况以及就业的状态，招生老师每年都会跟进自己的学生[呲牙]，像6.19号体德8周年家宴邀请了历来的体德毕业生去西湖楼吃饭，安排了咱工作人员了解学生近况，体德对毕业生也很重视~不是推进去之后就不管啦[转圈]","文本"],["s","10-18 19:36","不是是更多学生是想推向工作室，整体去工作室的比较多","文本"],["c","10-18 19:36","推荐就业方向是健身工作室，不是健身房是嘛","文本"],["c","10-18 19:37","我也担心学完怎么找","文本"],["s","10-18 19:37","更多是以学生意向的单位画像来推荐～","文本"],["c","10-18 19:37","哦哦哦，那还挺不错","文本"],["c","10-18 19:38","我的印象里，不算一线","文本"],["c","10-18 19:38","宁波是属于二三线吗","文本"],["s","10-18 19:38","这个是咱最不担心滴板块～咱学生入学前就业中心就在为学生以后就业做准备工作啦","文本"],["s","10-18 19:39","“客户：我的印象里，不算一线” ↪ 属于新一线","文本"],["s","10-18 19:39","不过咱线下是三个月线下集训➕九个月线上课➕两年内一次免费复训的权益，咱时间上好安排啵实在不行可以断开","文本"],["s","10-18 19:40","如果不嫌的话可以一开始考职能证","文本"],["s","10-18 19:40","如果嫌麻烦就考国际的一步到位","文本"],["s","10-18 19:40","撤回了一条消息","文本"],["s","10-18 19:41","虽然再考一次有内部优惠，主要是折腾人[旺柴]再一个发展的不理想咱也不会考虑升级嘛，既然发展的好时间成本肯定也上来了","文本"],["s","10-18 19:42","再去选择","文本"],["s","10-18 19:42","可以看看那边健身单位招聘要求","文本"],["s","10-18 19:43","那种要求cbba就能上岗的单位不用看","文本"],["c","10-18 19:44","这是所有档位都是这种形式吗","文本"],["s","10-18 19:46","打比方我俩都报了10.21号来的班","文本"],["s","10-18 19:46","[暂不支持的消息]","文本"],["s","10-18 19:46","是滴","文本"],["s","10-18 19:47","但是在阶段二的时候会有四天证书专项培训","文本"],["s","10-18 19:47","我俩都一个班","文本"],["s","10-18 19:47","我选的ace你选的nasm","文本"],["s","10-18 19:48","我俩还得一个班","文本"],["s","10-18 19:48","然后过完这段时间再回来","文本"],["s","10-18 19:48","我跟班上ace学生到1教室学习，你跟nasm同学到2教室学习","文本"],["s","10-18 19:49","咱们更看重的是拉开教练与教练之间的差距","文本"],["s","10-18 19:49","证书毕竟还是没有摆脱敲门砖的作用嘛","文本"],["s","10-18 19:49","可以理解为体德整体课程是培养专业优质教练，而那几天是专攻证书","文本"],["s","10-18 19:50","“客户：这是所有档位都是这种形式吗” ↪ 不考证跟考证就是加了个考证钱而已啦[嘿哈]","文本"],["s","10-18 19:50","“客户：证书毕竟还是没有摆脱敲门砖的作用嘛” ↪ 不过国际认证的专项技能还是有用的[旺柴]","文本"],["c","10-18 19:51","那还有很重要的一点，考证难吗","文本"],["s","10-18 19:51","我算算","文本"],["s","10-18 19:51","弟弟最近测了一下身高体重体脂这些的啵","文本"],["c","10-18 19:51","增肌","文本"],["s","10-18 19:51","[表情]","文本"],["s","10-18 19:51","咱们现在是增肌为主还是减脂为主哇","文本"],["c","10-18 19:52","[图片]","文本"],["c","10-18 19:52","还没测过","文本"],["s","10-18 19:53","一个阶段缺了11节课会取消该阶段的阶段性考试","文本"],["s","10-18 19:53","[暂不支持的消息]","文本"],["s","10-18 19:53","三个月管下来还是蛮严的，跟着导师脚步走考证不难，但咱们只能用制度作约束，如果经常翘课迟到咱们也没办法保证","文本"],["c","10-18 19:53","因为我也是一个人看网上视频瞎练","文本"],["s","10-18 19:54","害","文本"],["c","10-18 19:54","这个懂，谁神经花钱旷课","文本"],["s","10-18 19:54","型很好啊","文本"],["s","10-18 19:54","“客户：[图片]” ↪ 哇趣这基础","文本"],["s","10-18 19:54","旷多了也会劝退","文本"],["s","10-18 19:55","一个CPR证书（让教练证生效）","文本"],["s","10-18 19:55","一个自己选择的教练证","文本"],["s","10-18 19:55","咱们来这边能拿到八个证书","文本"],["s","10-18 19:56","[图片]","文本"],["s","10-18 19:56","6个体德官方认证（锦上添花，去年凭体德的证一位53岁学生顺利入职）[呲牙]","文本"],["s","10-18 19:57","[图片]","文本"],["c","10-18 19:57","嗯嗯，了解","文本"],["s","10-18 19:57","有聊天记录来着，忘记保存原图了哈哈哈有点包浆","文本"],["c","10-18 20:00","今年如果报名的话，下一期是几月份的","文本"],["s","10-18 20:01","“客户：[图片]” ↪ 咱们这个上边有对上的不","文本"],["s","10-18 20:01","对了，食宿还没介绍来着","文本"],["s","10-18 20:01","[图片]","文本"],["s","10-18 20:01","南京不知道还有没有名额","文本"],["s","10-18 20:01","南京是10月28号","文本"],["s","10-18 20:01","长沙的话是10月21号","文本"],["s","10-18 20:02","哈哈哈哈哈哈","文本"],["c","10-18 20:02","哈哈哈哈哈哈","文本"],["c","10-18 20:02","没有，身体很健康","文本"],["s","10-18 20:03","[暂不支持的消息]","文本"],["s","10-18 20:03","宿舍跟大学宿舍差不多","文本"],["s","10-18 20:03","[暂不支持的消息]","文本"],["s","10-18 20:03","[暂不支持的消息]","文本"],["s","10-18 20:03","[暂不支持的消息]","文本"],["s","10-18 20:04","[暂不支持的消息]","文本"],["s","10-18 20:04","主要之前部分学生不住宿舍，再加上学生增肌减脂目的不同，吃的量不一样所以咱就把食宿费用从学费剔除了，自由选择[转圈]包食宿的吃住一般都很差，而且说是包食宿，费用一样是算学费里，只是学生没有了自由选择的机会了","文本"],["s","10-18 20:06","[语音]","文本"],["s","10-18 20:06","[语音]","文本"],["s","10-18 20:07","如果对宿舍环境没那么看重的话，我还是推荐来长沙校区，我跟刚哥都在这边，有个照应，而且你拍照技术又好，很适合做自媒体","文本"],["s","10-18 20:07","撤回了一条消息","文本"],["c","10-18 20:08","哈哈哈哈哈哈","文本"],["c","10-18 20:08","刚哥能照顾学生吗","文本"],["c","10-18 20:08","扶持激励计划是啥","文本"],["s","10-18 20:08","可以在这边起步，咱们也有相应的扶持激励计划","文本"],["s","10-18 20:08","刚哥和体德本身就是流量","文本"],["s","10-18 20:09","哈哈哈哈哈刚哥出现流量高一点[呲牙]","文本"],["s","10-18 20:10","比较实在的物料","文本"],["s","10-18 20:10","“客户：扶持激励计划是啥” ↪ 就是些袜子腰带啥的","文本"],["c","10-18 20:13","我也不想学完找不到工作哈哈哈哈哈哈","文本"],["c","10-18 20:13","Ok ，大概是了解了，我想再问一下如果学完之后就业的问题","文本"],["s","10-18 20:15","[呲牙]","文本"],["s","10-18 20:15","学生的","文本"],["s","10-18 20:15","哈哈哈哈我先给你找一些聊天记录","文本"],["s","10-18 20:16","[聊天记录]","文本"],["s","10-18 20:16","[聊天记录]","文本"],["s","10-18 20:16","[聊天记录]","文本"],["s","10-18 20:17","[聊天记录]","文本"],["s","10-18 20:17","还有一些，但是他的聊天记录导不出来","文本"],["c","10-18 20:18","这些是优秀学生合集嘛","文本"],["s","10-18 20:18","[聊天记录]","文本"],["s","10-18 20:19","老师总结的那些我们发朋友圈了哈哈哈","文本"],["s","10-18 20:19","这些是找就业老师要的一些地区学生发展情况","文本"],["s","10-18 20:19","不是，那些在公众号里面哈哈哈","文本"],["s","10-18 20:20","前1~3个月，可以把预期的工资放在3到六千","文本"],["s","10-18 20:21","“客户：这些是优秀学生合集嘛” ↪ 我好几个学生就业老师都没放出来","文本"],["s","10-18 20:23","比他做其他的工作还是要好些","文本"],["s","10-18 20:23","这个月9k","文本"],["s","10-18 20:23","他才19岁","文本"],["s","10-18 20:23","这第二个月满月七千","文本"],["s","10-18 20:23","[图片]","文本"],["s","10-18 20:24","那还是做教练的好哈哈哈","文本"],["s","10-18 20:24","我帮忙横向对比一下","文本"],["c","10-18 20:24","5k","文本"],["s","10-18 20:24","之前是能做到月入多少呀","文本"],["c","10-18 20:24","我也是之前工作不想干了，想转行，对这个有兴趣","文本"],["s","10-18 20:25","蛮费心力的","文本"],["s","10-18 20:25","那主播需要高能量去输出","文本"],["c","10-18 20:25","直播","文本"],["s","10-18 20:25","之前是做服装设计嘛","文本"],["c","10-18 20:26","哈哈哈哈哈哈哈","文本"],["c","10-18 20:26","不是主播，运营","文本"],["s","10-18 20:27","[语音]","文本"],["s","10-18 20:27","啊那边运营给这么低吗","文本"],["s","10-18 20:28","[语音]","文本"],["s","10-18 20:28","那还是教练好些","文本"],["c","10-18 20:28","不是很多","文本"],["c","10-18 20:28","还行","文本"],["s","10-18 20:28","平时加班多不","文本"],["c","10-18 20:28","基本单休","文本"],["s","10-18 20:29","[语音]","文本"],["s","10-18 20:30","第一种模式的淡季会稍微有一点吃亏，不过因为客户群体不一样，也不是那么的淡","文本"],["c","10-18 20:30","25","文本"],["s","10-18 20:30","现在市面上的教练一般是低底薪加高课时费的模式，或者高底薪加低课时费的模式","文本"],["s","10-18 20:31","第二种就是求稳嘛","文本"],["s","10-18 20:31","但是旺季赚的也蛮多的","文本"],["s","10-18 20:31","[语音]","文本"],["s","10-18 20:33","弟弟是已经辞职了不","文本"],["c","10-18 20:34","目前就是待业加健身","文本"],["c","10-18 20:34","是的","文本"],["c","10-18 20:39","哈哈哈哈哈哈哈哈哈凑巧了","文本"],["s","10-18 20:39","学完一出来就是旺季","文本"],["s","10-18 20:39","刚好咱学那会儿是淡季嘛","文本"],["c","10-18 20:39","我明天商量一下","文本"],["c","10-18 20:39","商量的","文本"],["s","10-18 20:39","到时候跟家里人商量商量不","文本"],["s","10-18 20:39","10月的班都是年前毕业","文本"],["s","10-18 20:40","有些时候，爸妈考虑的角度跟咱自己考虑的角度不一样","文本"],["s","10-18 20:40","也可以拉个群，我直接进行解答～","文本"],["c","10-18 20:40","今天找了体德就直接来加我了","文本"],["c","10-18 20:40","一直没回复我","文本"],["c","10-18 20:40","我还找了另外一个机构","文本"],["c","10-18 20:40","那我明天商量完之后再来找你","文本"],["s","10-18 20:41","[呲牙]","文本"],["c","10-18 20:41","这么懂","文本"],["c","10-18 20:41","对","文本"],["c","10-18 20:41","之前就跟他说过这个事，我妈也是支持的，但是费用他们不知道","文本"],["s","10-18 20:41","“客户：我还找了另外一个机构” ↪ 赛普嘛","文本"],["s","10-18 20:41","“客户：今天找了体德就直接来加我了” ↪ 嘻嘻","文本"],["s","10-18 20:42","一般学生对比这家比较多","文本"],["c","10-18 20:43","有这事儿吗","文本"],["c","10-18 20:43","他说那边肌酸蛋白粉都包的","文本"],["s","10-18 20:43","[语音]","文本"],["c","10-18 20:43","我有个朋友说的前几年在赛普","文本"],["s","10-18 20:43","[语音]","文本"],["c","10-18 20:44","[憨笑]","文本"],["s","10-18 20:44","撤回了一条消息","文本"],["s","10-18 20:44","撤回了一条消息","文本"],["c","10-18 20:45","如果报名的话，只能体德了","文本"],["s","10-18 20:45","可以，明天等他介绍完了再抉择","文本"],["c","10-18 20:45","但是一直不回复我的话","文本"],["c","10-18 20:45","我还想对比一下，","文本"],["s","10-18 20:46","客气","文本"],["s","10-18 20:46","有信心[嘿哈]","文本"],["c","10-18 20:46","[表情]","文本"],["c","10-18 20:46","谢谢老师","文本"],["c","10-18 20:46","那我明天商量完再找你吧","文本"],["s","10-19 09:41","给找了几个上课的视频咱瞅瞅","文本"],["s","10-19 09:41","早哇早哇弟弟","文本"],["s","10-19 09:42","撤回了一条消息","文本"],["s","10-19 09:42","[视频]","文本"],["s","10-19 09:42","[视频]","文本"],["s","10-19 09:43","这两个是实操课，会先由老师示范讲解训练动作，然后再分学习小组来打磨动作，老师进行纠正","文本"],["s","10-19 09:44","这两个是理论课，会以多媒体形式搭配大白然后学习解剖学，生理学，营养学这些内容","文本"],["s","10-19 09:44","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAAYgcDsEI_twAAAAstQy6ubaLX4KHWvLEZgBPE7YIAf3g4Eb2FzNPgMIKzhvxmhp53QjF0A2SzzYNN&token=0&is_fallback=1","文本"],["s","10-19 09:44","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAA0qkxmi7BhAAAAAstQy6ubaLX4KHWvLEZgBPEkIJYaEgUcLKFzNPgMIITtYUFUIww8J0PaY0tnZDt&token=0&is_fallback=1","文本"],["c","10-19 10:03","昨天忘记问了，考证的话，是培训的时候就考完还是需要结束以后自己考","文本"],["s","10-19 10:04","国际认证在家也能考","文本"],["s","10-19 10:04","在校内能考","文本"],["s","10-19 10:04","培训完基本就考了","文本"],["s","10-19 10:05","实体证书可以邮寄到家也可以自己拿","文本"],["s","10-19 10:05","百分之九十九点九","文本"],["s","10-19 10:05","是滴","文本"],["c","10-19 10:05","一般情况都是在校内就考了吧","文本"],["s","10-19 10:06","实拍一下","文本"],["s","10-19 10:06","我看下面有没有证书在办公室","文本"],["s","10-19 10:07","这是体德官方认证的","文本"],["s","10-19 10:07","[图片]","文本"],["s","10-19 10:08","一般会有一个套上去的","文本"],["s","10-19 10:09","质感看着还OK噻","文本"],["s","10-19 10:09","[视频]","文本"],["s","10-19 10:11","体德的六个官方认证都会有这个套板","文本"],["s","10-19 10:11","撤回了一条消息","文本"],["c","10-19 10:32","[图片]","文本"],["c","10-19 10:32","这是赛普的课程，我不是特别懂，你能跟我说一下区别嘛","文本"],["s","10-19 10:33","区别就是方向比较多","文本"],["s","10-19 10:34","比如普拉提啥的","文本"],["s","10-19 10:34","很多方向都会带点","文本"],["c","10-19 10:40","普拉提我看赛普的也有","文本"],["c","10-19 10:41","哦哦哦","文本"],["s","10-19 10:41","是滴是说赛普","文本"],["s","10-19 10:42","是滴","文本"],["c","10-19 10:42","就是说赛普很多都会学一点，但是不会很精通的意思","文本"],["s","10-19 10:43","现在人本来就多嘛","文本"],["s","10-19 10:44","比如boss上面","文本"],["s","10-19 10:44","你昨天瞅了一眼招牌广告啵","文本"],["c","10-19 10:44","老师你怎么看","文本"],["c","10-19 10:44","很多人都是说新国职就够了","文本"],["s","10-19 10:44","半桶水的蛮难过的，不会的自己练练就上的好歹投入少走得洒脱，虽然没赚到钱","文本"],["c","10-19 10:44","我现在还有犹豫，这个证是哪个比较有用","文本"],["s","10-19 10:45","你们周边市区的咋样","文本"],["s","10-19 10:46","既然是个敲门砖选择合适的就行啦，两个最贵的我目前是都不推荐","文本"],["s","10-19 10:47","“客户：虽然再考一次有内部优惠，主要是折腾人[旺柴]再一个发展的不理想咱也不会考虑升级嘛，既然发展的好时间成本肯定也上来了\" ↪ 就还是这块嘛","文本"],["s","10-19 10:48","撤回了一条消息","文本"],["s","10-19 10:48","21800+7000","文本"],["s","10-19 10:48","内部考国际的也是六千多近七千，算七千嘛","文本"],["s","10-19 10:49","跨年班车旅费还得上来点，因为年后要回来","文本"],["s","10-19 10:50","现在推下来一步到位上国际的24800嘛","文本"],["s","10-19 10:50","3个出头咯，这几年投入","文本"],["s","10-19 10:51","你的回报率最高","文本"],["s","10-19 10:51","现在最合适咱的就是职能证、nasm、ace不出国版本","文本"],["s","10-19 10:51","职能证学费21800嘛","文本"],["c","10-19 10:53","基本是教练证，有的写的是国内证书或者国际证书","文本"],["c","10-19 10:53","Boss看了一下","文本"],["c","10-19 10:53","我就是在想nasm我有没有必要","文本"],["s","10-19 10:54","其实筛选这些证书简单","文本"],["s","10-19 10:54","nasm-cpt可以理解为初级嘛，主要的特色方向就是评估跟筛查这一块","文本"],["s","10-19 10:55","撤回了一条消息","文本"],["s","10-19 10:55","回本周期拉长一点，再看这些数字也还行了","文本"],["s","10-19 10:55","“客户：虽然再考一次有内部优惠，主要是折腾人[旺柴]再一个发展的不理想咱也不会考虑升级嘛，既然发展的好时间成本肯定也上来了\" ↪ 预算不够能接受这样的，就直接考职能证","文本"],["s","10-19 10:56","我说白了，这些证书","文本"],["s","10-19 10:56","如果需要上到国际认证，看国际认证的专项技能","文本"],["s","10-19 10:56","处在最高要求职能证的二三线城市，上职能证","文本"],["s","10-19 10:57","差别不大","文本"],["s","10-19 10:57","基本上就是某某某运动模型+某某特长，特长不一样，运动模型其实就换几个字母的区别","文本"],["s","10-19 10:58","撤回了一条消息","文本"],["c","10-19 10:58","[OK][OK][OK]好的好的","文本"],["s","10-19 10:58","不玄乎","文本"],["s","10-19 10:59","nasm初级只是评估跟筛查方向，他进阶证书nasm-ces有些纠正课程，出名的就在这","文本"],["s","10-19 11:00","他专项就是硬件技能嘛","文本"],["s","10-19 11:01","可以直接在上课的时候表现出来","文本"],["s","10-19 11:02","撤回了一条消息","文本"],["s","10-19 11:03","ace的话多门心理学方面的知识，主要是大众健身行为管理啥的，就是类似那种技巧啥的，好跟客户产生链接，产生链接好开单嘛[嘿哈]","文本"],["s","10-19 11:05","ace俩版本，带ncca标能出国，不带不能出国用，不过现在国外也在推非ncca标的版本啦","文本"],["s","10-19 11:06","这块我介绍清楚了啵[害羞]有没get的一定跟我说哦","文本"],["s","10-19 11:07","而且","文本"],["s","10-19 11:07","区别其实也是证书报名费用的区别啦","文本"],["s","10-19 11:07","主要的教练证只有那一个","文本"],["s","10-19 11:07","不会哦","文本"],["c","10-19 11:07","还是每一档只有那一个证书","文本"],["c","10-19 11:07","如果我选了nasm那一档的，会有新职能证书嘛","文本"],["s","10-19 11:08","这个get了啵","文本"],["s","10-19 11:08","[嘿哈]","文本"],["s","10-19 11:08","有了研究生咱们一般不用本科学历啦","文本"],["s","10-19 11:08","拿学历打个比方国际认证相当于研究生，职能证相当于本科嘛","文本"],["c","10-19 11:09","哈哈哈哈哈哈哈对","文本"],["s","10-19 11:09","是担心面试只要职能证的单位自己证书用不了嘛","文本"],["s","10-19 11:10","撤回了一条消息","文本"],["s","10-19 11:11","要不说现在缺专业教练呢","文本"],["s","10-19 11:11","有很多人都是练练就上了，没有这个意识","文本"],["s","10-19 11:11","有些是标注基础要持有职能证","文本"],["s","10-19 11:12","连证书都不愿意投入，咋好相信咱是靠谱教练哇","文本"],["s","10-19 11:12","从单位的角度来讲","文本"],["s","10-19 11:12","再一个","文本"],["s","10-19 11:13","逆向思维，连证都不要的馆或者连cbba教练都能过来带训的[社会社会]","文本"],["s","10-19 11:14","毕竟门槛在这","文本"],["s","10-19 11:14","持有国际的反而加分呢","文本"],["s","10-19 11:14","“客户：有些是标注基础要持有职能证” ↪ 所以至少咱找要求职能证的","文本"],["c","10-19 11:15","了解啦","文本"],["s","10-19 11:16","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfBgAAxLGnbBopFBiBjMzT4DCCuMqhxyJsrU1G1neBkxHTIw&token=0&is_fallback=1","文本"],["s","10-19 11:16","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAAFVsu_y74SQAAAAstQy6ubaLX4KHWvLEZgBPEqqFsTgtPTKiOzNPgMIJQSMNlpNsgpBGvwkpnwYeD&token=0&is_fallback=1","文本"],["s","10-19 11:16","咱就业老师也会根据咱沟通情况和实际情况结合推荐单位","文本"],["s","10-19 11:17","投南京还是投长沙[旺柴]","文本"],["s","10-19 11:17","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfBgAAxIeCcDFUAyPCjMzT4DCCotmcmMbmkFqZEKi_lGGR0Q&token=0&is_fallback=1","文本"],["s","10-19 11:17","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfBgAAxIWCKFRwZQ_DjMzT4DCCMDuV6KF7MMmNTHNe2-7jdw&token=0&is_fallback=1","文本"],["s","10-19 11:21","[表情]","文本"],["s","10-19 11:21","哈哈哈哈弟弟得割舍一些了","文本"],["c","10-19 11:21","哈哈哈哈哈哈","文本"],["c","10-19 11:21","南京的老师年轻","文本"],["c","10-19 11:21","感觉长沙的老师更有经验","文本"],["s","10-19 11:23","“客户：[链接] [视频号]课是三个月前报的，学是前几天上的，感觉已经涨了2两肌肉了#开学#健身#沉浸式#体德健身教练培训” ↪ 这是长沙校区","文本"],["c","10-19 11:23","[憨笑]","文本"],["c","10-19 11:23","我偏向南京，毕竟近","文本"],["s","10-19 11:23","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAARA4yc-JzoQAAAAstQy6ubaLX4KHWvLEZgBPEoIJwClkGOMGKzNPgMIJpaPZB-XCBI6bZ0apnkEUp&token=0&is_fallback=1","文本"],["s","10-19 11:24","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAAy6QgbrWBogAAAAstQy6ubaLX4KHWvLEZgBPEooIUTAN2IfqKzNPgMILy2KsvWEQxZXyc_MK-HMwg&token=0&is_fallback=1","文本"],["s","10-19 11:24","哈哈哈哈好吧弟弟[快哭了]","文本"],["s","10-19 11:25","位置在这～","文本"],["s","10-19 11:25","[位置]","文本"],["s","10-19 11:26","就是过完年还得回来[嘿哈]","文本"],["c","10-19 11:26","啥意思","文本"],["s","10-19 11:26","咱跨年能接受啵","文本"],["s","10-19 11:26","不过南京那边候补9人了，年前结业的这个","文本"],["s","10-19 11:27","我忘了","文本"],["s","10-19 11:27","[表情]","文本"],["s","10-19 11:27","放十几天来着","文本"],["s","10-19 11:27","大年除夕","文本"],["c","10-19 11:27","还是农历过年","文本"],["c","10-19 11:27","那是1.1吧","文本"],["s","10-19 11:27","还没学完","文本"],["s","10-19 11:28","是滴","文本"],["c","10-19 11:28","大年除夕嘛","文本"],["s","10-19 11:28","15天以内吧","文本"],["s","10-19 11:29","撤回了一条消息","文本"],["c","10-19 11:29","这不就3个月了","文本"],["c","10-19 11:29","11 12 1月","文本"],["s","10-19 11:29","要回来","文本"],["s","10-19 11:29","初八到十二的哪天来着","文本"],["s","10-19 11:30","只有十月的班年前五天结业","文本"],["c","10-19 11:30","给我看看","文本"],["s","10-19 11:30","我看了排期预测","文本"],["s","10-19 11:30","会多点零头","文本"],["s","10-19 11:31","[图片]","文本"],["c","10-19 11:31","南京校区的话可以，但是长沙毕竟离我好远","文本"],["s","10-19 11:32","[凋谢]","文本"],["s","10-19 11:32","前面九个人嘛","文本"],["s","10-19 11:32","我是担心候补不上了","文本"],["c","10-19 11:34","这不就是年前可以毕业了嘛","文本"],["s","10-19 11:43","是的","文本"],["s","10-19 11:44","我看看刚刚有没有人定了","文本"],["s","10-19 11:44","“客户：这是南京的班还是长沙的” ↪ 南京","文本"],["s","10-19 11:44","现在只有长沙21号的班还有一个名额来着[嘿哈]","文本"],["c","10-19 11:44","这是南京的班还是长沙的","文本"],["c","10-19 11:44","[表情]","文本"],["s","10-19 11:44","这个班已经候补了","文本"],["c","10-19 11:46","南京下一个班是什么时候呀","文本"],["s","10-19 12:33","双十一","文本"],["s","10-19 12:33","我靠忘记点发送了","文本"],["s","10-19 12:35","[表情]","文本"],["c","10-19 12:54","我以为你在忙呢","文本"],["c","10-19 12:55","南京双十一的话就是过完年回来还要上课是吧","文本"],["s","10-19 13:05","我小电驴没电停马路中间了[凋谢]","文本"],["s","10-19 13:05","撤回了一条消息","文本"],["s","10-19 13:05","我靠吓死我了，前面那会我在开车来着","文本"],["s","10-19 13:05","是滴","文本"],["s","10-19 13:06","弟弟证书这块是考虑的nasm嘛，还是ace哇","文本"],["s","10-19 13:06","“客户：是滴\" ↪ 过往是放十来天的样子","文本"],["c","10-19 13:08","感觉Ace更适合之后工作","文本"],["c","10-19 13:08","在纠结","文本"],["s","10-19 13:09","客观来说是滴[旺柴]","文本"],["c","10-19 13:10","你帮我约一下南京的28号吧","文本"],["s","10-19 13:10","那弟弟还是考虑11.11嘛","文本"],["s","10-19 13:10","对的","文本"],["s","10-19 13:10","反正阶段一是能改滴","文本"],["c","10-19 13:10","反正这两个价格都是一样的","文本"],["s","10-19 13:10","好像是","文本"],["s","10-19 13:10","阶段二那四天证书专项培训之前就行","文本"],["s","10-19 13:10","没事儿这个可以到校之后再改","文本"],["s","10-19 13:11","收到","文本"],["s","10-19 13:11","哈哈哈哈哈，弟弟是会过日子的","文本"],["c","10-19 13:11","13900000000","文本"],["c","10-19 13:11","梁老师","文本"],["c","10-19 13:11","还是南京近一点，车费都省一般","文本"],["s","10-19 13:11","弟弟需要一个姓名跟电话","文本"],["s","10-19 13:11","好滴，先候补上，不过我们是定金顺序哦","文本"],["c","10-19 13:11","不行就11.11","文本"],["s","10-19 13:12","稍等我发图片","文本"],["s","10-19 13:12","有些项目","文本"],["s","10-19 13:12","6个月之内","文本"],["s","10-19 13:12","太可以了","文本"],["c","10-19 13:12","近期的可以吗","文本"],["s","10-19 13:12","是滴","文本"],["s","10-19 13:12","“客户：就是可惜见不到老师哈哈哈哈哈\" ↪ [害羞]太会说话了弟弟","文本"],["c","10-19 13:12","要体检报告是吧","文本"],["s","10-19 13:12","对啦弟弟，咱们到时候正常的体检情况还是要收的嗷","文本"],["c","10-19 13:12","就是可惜见不到老师哈哈哈哈哈","文本"],["c","10-19 13:13","哦哦哦，okok","文本"],["s","10-19 13:14","不限医院的","文本"],["s","10-19 13:14","团购上看看","文本"],["s","10-19 13:14","6个月涅","文本"],["c","10-19 13:14","好的","文本"],["c","10-19 13:14","近三个月我好像还真没有","文本"],["s","10-19 13:14","都是事关咱们安全训练的一些项目","文本"],["s","10-19 13:14","内科、外科、肝功能两项、心电图、血常规和dr胸透","文本"],["s","10-19 13:14","[图片]","文本"],["s","10-19 13:15","[图片]","文本"],["s","10-19 13:15","先帮咱定的ace的","文本"],["s","10-19 13:16","这个收款到公司，所以到时候付完需要咱们截个屏哦","文本"],["s","10-19 13:16","弟弟到时候这个信息是会用来帮你买保险滴","文本"],["s","10-19 13:16","我反正开会的时候也是最喜欢听ace的会议，好玩不枯燥","文本"],["s","10-19 13:17","是滴","文本"],["c","10-19 13:17","这个是定金吗","文本"],["s","10-19 13:17","好像就几十块钱来着","文本"],["s","10-19 13:17","咱们瞅瞅团购上","文本"],["s","10-19 13:17","哈哈哈哈哈","文本"],["c","10-19 13:17","4.18的","文本"],["c","10-19 13:17","[表情]","文本"],["c","10-19 13:17","刚好过了1天","文本"],["s","10-19 13:18","不过走公司的流程正常会要几个工作日滴","文本"],["s","10-19 13:18","都是原路退回","文本"],["s","10-19 13:18","  ","文本"],["s","10-19 13:19","哈哈哈好嘞","文本"],["c","10-19 13:19","哈哈哈哈哈哈哈哈哈我是属于被放养的","文本"],["s","10-19 13:19","孩子都是爸妈的心头肉嘛~","文本"],["c","10-19 13:19","商量过了","文本"],["c","10-19 13:19","是的","文本"],["s","10-19 13:19","毕竟要那么久","文本"],["s","10-19 13:19","咱爸妈是已经商量过了噻","文本"],["s","10-19 13:19","收到定金啦","文本"],["c","10-19 13:19","[图片]","文本"],["s","10-19 13:20","哈哈哈哈哈哈","文本"],["c","10-19 13:20","[表情]","文本"],["c","10-19 13:20","那也得看脸色","文本"],["s","10-19 13:20","[旺柴]","文本"],["s","10-19 13:20","说话好使不","文本"],["c","10-19 13:21","然后接触健身感觉也不错","文本"],["c","10-19 13:21","太难找了","文本"],["s","10-19 13:21","哈哈哈哈哈哈","文本"],["c","10-19 13:21","下定决心转行了","文本"],["s","10-19 13:21","不是金九银十嘛","文本"],["c","10-19 13:21","被煞笔领导摧残了","文本"],["c","10-19 13:21","9月份","文本"],["s","10-19 13:21","[旺柴]","文本"],["s","10-19 13:21","弟弟几月辞职的","文本"],["s","10-19 13:22","爸妈催着你找没","文本"],["s","10-19 13:22","[害羞]","文本"],["c","10-19 13:22","还有金三银四呢","文本"],["s","10-19 13:23","哈哈哈哈哈对哦","文本"],["c","10-19 13:23","[憨笑]","文本"],["c","10-19 13:23","没，跟你说了我是放养的","文本"],["c","10-19 13:24","对","文本"],["c","10-19 13:24","一个大我8岁还没结婚呢","文本"],["s","10-19 13:24","哈哈哈哈哈有人顶着是吧","文本"],["c","10-19 13:24","我还两个姐","文本"],["c","10-19 13:24","小催吧","文本"],["s","10-19 13:24","我表弟22就被催了","文本"],["s","10-19 13:24","诶你爸妈有没有开始催婚","文本"],["s","10-19 13:25","“客户：一个大我8岁还没结婚呢\" ↪ 哈哈哈哈过年的战火集中地","文本"],["c","10-19 13:25","催也没用","文本"],["c","10-19 13:25","2姐是快结婚了","文本"],["c","10-19 13:26","[表情]","文本"],["c","10-19 13:26","谢谢老师，有情况随时联系我就行","文本"],["s","10-19 13:27","被子啥的都可以不用准备","文本"],["s","10-19 13:27","好嘞","文本"],["s","10-19 13:28","还有俩表","文本"],["s","10-19 13:28","弟弟有时间把这个填一下，分宿舍用[害羞]","文本"],["s","10-19 13:28","身高体重：\n抽烟（是/否）：\n打呼噜（是/否）：\n睡眠质量（好/不好）：\n住宿特殊需求备注（如：想跟同龄一块住、恐高等）：","文本"],["c","10-19 13:29","身高体重：180  75\n抽烟（是/否）：是\n打呼噜（是/否）：是\n睡眠质量（好/不好）：好\n住宿特殊需求备注（如：想跟同龄一块住、恐高等）：想跟同龄一块住、恐高","文本"],["s","10-19 13:31","收到","文本"],["c","10-19 13:32","体重少了哈哈哈哈哈","文本"],["c","10-19 13:32","身高体重：180  85\n抽烟（是/否）：是\n打呼噜（是/否）：是\n睡眠质量（好/不好）：好\n住宿特殊需求备注（如：想跟同龄一块住、恐高等）：想跟同龄一块住、恐高","文本"],["c","10-19 13:32","填错了","文本"],["c","10-19 13:33","好练在哪儿","文本"],["s","10-19 13:33","那可不","文本"],["s","10-19 13:33","[表情]","文本"],["c","10-19 13:33","真的假的","文本"],["s","10-19 13:33","弟弟这个数值是最好练的","文本"],["s","10-19 13:34","生理性的问题不好搞的","文本"],["s","10-19 13:34","有些人增肌增得慢是因为代谢出问题了","文本"],["s","10-19 13:34","在这边刷脂很快","文本"],["s","10-19 13:35","这种类型的嗷我是说","文本"],["c","10-19 13:35","我感觉我肌肉量不够，型不够好看","文本"],["s","10-19 13:35","比如说190/50kg的","文本"],["c","10-19 13:35","我想增肌","文本"],["c","10-19 13:36","我现在一个人是练3休1","文本"],["c","10-19 13:36","那肯定的","文本"],["s","10-19 13:36","[表情]","文本"],["s","10-19 13:36","要想变化更大训练这块是肯定不能偷懒滴，学生在这里取得的成果离不开个人的努力","文本"],["s","10-19 13:37","哦哟可以啊","文本"],["c","10-19 13:38","[表情]","文本"],["s","10-19 13:38","效果会更好","文本"],["s","10-19 13:38","那等到那边那氛围那条件","文本"],["s","10-19 13:39","保护所有人的课堂体验，，再一个1v1讲得得劲[旺柴]","文本"],["s","10-19 13:39","咱们课上正常推进","文本"],["s","10-19 13:39","对啦弟弟，咱们如果有体态问题这些的，需要私下问导师哦","文本"],["s","10-19 13:40","[表情]","文本"],["c","10-19 13:40","了解","文本"],["c","10-22 14:04","还是都无所谓","文本"],["c","10-22 14:04","这是长沙的嘛","文本"],["s","10-22 14:04","到时候体检放下面这个二维码这边","文本"],["s","10-22 14:04","撤回了一条消息","文本"],["s","10-22 14:04","撤回了一条消息","文本"],["s","10-22 14:04","弟弟可以先填填这个，如果补进去了就不着急事情放一堆了","文本"],["s","10-22 14:05","最重要的是自我介绍的视频哦","文本"],["c","10-22 14:05","[OK][OK][OK]","文本"],["s","10-22 14:05","[呲牙]不好意思","文本"],["s","10-22 14:05","[图片]","文本"],["s","10-22 14:05","撤回了一条消息","文本"],["s","10-22 14:05","[图片]","文本"],["s","10-22 14:05","[闭嘴]","文本"],["s","10-22 14:06","[害羞]","文本"],["s","10-22 15:04","就业中心不是等咱快毕业了才做动作","文本"],["c","10-22 15:04","Okok，那我晚点录了传","文本"],["s","10-22 15:04","这个是就业老师要看的","文本"],["s","10-22 15:04","打咩","文本"],["c","10-22 15:04","我还想问介绍视频可以不录吗","文本"],["s","10-22 15:05","咱入学前就在吭哧吭哧干起来了","文本"],["s","10-22 15:06","[表情]","文本"],["c","10-22 15:06","我收到！","文本"],["c","10-22 16:38","体检的到时候再上传","文本"],["c","10-22 16:38","这个提交了","文本"],["s","10-22 17:28","可以可以","文本"],["s","10-22 17:29","这段时间训练还是不能松懈嗷，你进去希望还是大的","文本"],["c","10-22 17:30","[表情]","文本"],["c","10-22 17:30","那我得抓紧找个时间体检","文本"],["c","10-22 17:30","好的好的，谢谢老师！","文本"],["s","10-22 17:30","[害羞]","文本"],["s","10-22 17:30","是的","文本"],["c","10-22 17:30","28号嘛","文本"],["c","10-22 17:31","收到🫡","文本"],["s","10-22 17:31","所以还是比较紧张的","文本"],["s","10-22 17:31","我估摸着刚好是卡在你这一位","文本"],["s","10-22 17:31","[表情]","文本"],["s","10-22 17:32","[表情]","文本"],["c","10-24 17:28","这个体检可以的吧","文本"],["c","10-24 17:28","[图片]","文本"],["s","10-24 17:29","[呲牙]","文本"],["s","10-24 17:29","你前面还有一位学生了","文本"],["c","10-24 17:29","Ok","文本"],["s","10-24 17:29","[呲牙]","文本"],["s","10-24 17:29","可以","文本"],["c","10-24 17:30","[表情]","文本"],["s","10-24 17:31","[表情]","文本"],["c","10-26 09:21","我前面那个排到了嘛","文本"],["c","10-26 09:26","那是不是28号到不了我了","文本"],["s","10-26 09:26","还没报诶","文本"],["s","10-26 09:27","是滴","文本"],["s","10-26 09:27","前三天正课不多，更多的是1v1的检查和开班流程","文本"],["c","10-26 09:27","明天能确定我排不排得到吧","文本"],["s","10-26 09:27","周三开班嘛","文本"],["c","10-26 09:27","收到","文本"],["s","10-26 09:27","这个班最晚入学时间是11.1号","文本"],["s","10-26 09:27","还有机会，我有个同学现在还确定不下来","文本"],["s","10-26 09:28","[表情]","文本"],["s","10-26 09:28","ok","文本"],["c","10-26 09:28","[OK][OK][OK]","文本"],["c","10-26 09:28","这样嘛","文本"],["s","10-26 09:28","ok","文本"],["s","10-26 09:28","就算你10.31排到了前面的也会给你补上~","文本"],["c","10-26 09:28","Okok","文本"],["s","10-26 17:06","弟弟下一个就是你","文本"],["c","10-26 17:08","收到！","文本"],["s","10-26 17:09","[表情]","文本"],["s","10-26 19:11","[表情]","文本"],["s","10-26 19:11","发我我来","文本"],["c","10-26 19:11","你能帮我吗","文本"],["c","10-26 19:11","体检那个我不会上传","文本"],["s","10-26 19:12","[表情]","文本"],["s","10-26 19:12","客气","文本"],["c","10-26 19:12","[表情]","文本"],["c","10-26 19:12","谢谢","文本"],["c","10-26 19:12","[文件]","文本"],["s","10-27 17:08","Come come","文本"],["s","10-27 17:08","好消息","文本"],["s","10-27 17:08","弟弟！","文本"],["s","10-27 17:09","你可以买票了","文本"],["s","10-27 17:15","“客户：这也太突然了哈哈哈哈哈哈哈” ↪ 哈哈哈哈","文本"],["s","10-27 17:15","我已经给你对接好了接待老师","文本"],["c","10-27 17:15","这也太突然了哈哈哈哈哈哈哈","文本"],["s","10-27 17:15","嗯嗯","文本"],["c","10-27 17:15","买明天的吗","文本"],["s","10-27 17:16","上午主要就是交费签合同，这些没有什么正式课，下午就是自我介绍，学分了解","文本"],["c","10-27 17:16","收到🫡","文本"],["s","10-27 17:16","明天9点到18点中间到都行","文本"],["c","10-27 17:16","明天具体时间有吗","文本"],["s","10-27 17:16","我一看有消息就赶紧找你了","文本"],["s","10-27 17:17","这里","文本"],["s","10-27 17:17","[位置]","文本"],["c","10-27 17:17","Okok，那我先看票","文本"],["c","10-27 17:17","具体地址呢，我还不知道呢","文本"],["s","10-27 17:17","你买了票滴我一下，我拉个接待小群","文本"],["s","10-27 17:24","可以进班级群啦","文本"],["s","10-27 17:24","https://work.weixin.qq.com/wework_admin/external_room/join/exceed?vcode=32c83253d466413c855a0ff7fea2989a","文本"],["s","10-27 17:26","然后这个信息收集表得耽误5分钟填写一下[呲牙]","文本"],["s","10-27 17:26","[图片]","文本"],["s","10-27 17:27","我给你后台要分班一下","文本"],["s","10-27 17:27","稍等我一下","文本"],["c","10-27 17:27","我手机号也输不了","文本"],["c","10-27 17:27","[图片]","文本"],["s","10-27 17:27","教学老师和就业老师们提前了解一下你们的身体情况和表达能力这些","文本"],["s","10-27 17:28","姨，你填过了","文本"],["c","10-27 17:28","手机号还是输入不了","文本"],["s","10-27 17:28","你现在试试","文本"],["s","10-27 17:29","那就ok了","文本"],["s","10-27 17:29","好滴好滴","文本"],["c","10-27 17:29","填了","文本"],["c","10-27 17:29","对，这个你那天让我条了","文本"],["s","10-27 17:29","看下是你的信息不","文本"],["c","10-27 17:29","哦哦哦，我搞错了，手机号后四位","文本"],["s","10-27 17:29","[图片]","文本"],["s","10-27 17:29","自动填充了","文本"],["s","10-27 17:29","哈哈哈","文本"],["c","11-14 18:13","[图片]","文本"],["c","11-14 18:14","[表情]","文本"],["c","11-14 18:14","跟姐分享一下","文本"],["s","11-14 18:16","这下午喝咖啡睡得着不","文本"],["s","11-14 18:16","[旺柴]","文本"],["s","11-14 18:16","哎呦可以啊这上肢","文本"],["c","11-14 18:17","[表情]","文本"],["c","11-14 18:17","重在参与","文本"],["c","11-14 18:17","报了人生第一赛玩一下","文本"],["c","11-14 18:17","喝咖啡状态好","文本"],["c","11-14 18:17","哈哈哈哈哈哈哈睡得着","文本"],["s","11-14 18:33","“客户：报了人生第一赛玩一下” ↪ [旺柴]","文本"],["s","11-14 18:34","对了弟弟我给你找了个刷题小工具","文本"],["s","11-14 18:34","南京那边是几号哇","文本"],["s","11-14 18:35","等周一我把它传过去","文本"],["s","11-14 18:36","阶段一是文档","文本"],["s","11-14 18:36","阶段二","文本"],["c","11-14 18:36","[表情]","文本"],["c","11-14 18:36","阶段1的嘛","文本"],["c","11-14 18:36","好像12.19","文本"],["c","11-14 18:37","阶段1的我们老师说他有刷题的","文本"],["s","11-14 18:37","[表情]","文本"],["s","11-14 18:37","这不眼瞅着阶段二了","文本"],["c","11-14 18:37","太谢谢姐了哈哈哈哈哈哈","文本"],["s","11-14 18:37","我想着前面给太多文档你到时候晕字了都哈哈哈","文本"],["c","11-14 18:37","可以可以","文本"],["c","11-14 18:37","Wow","文本"],["s","11-14 18:38","客气了弟弟","文本"],["c","11-14 18:38","感谢哈哈哈哈哈哈","文本"],["c","11-14 18:38","[表情]","文本"],["s","11-14 18:38","好好好，算是补上了我阶段一资料全是文档的空子哈哈哈","文本"],["s","11-14 18:39","氛围还不错吧","文本"],["s","11-14 18:39","弟弟现在一周几练啊","文本"],["s","11-14 18:39","放假还在卷","文本"],["c","11-14 18:40","两个星期感觉也进步不少","文本"],["s","11-14 18:40","[偷笑]","文本"],["c","11-14 18:40","室友不错，氛围也可以","文本"],["c","11-14 18:40","练3 休1，本来周末休息一天的，老师让我们周末要有训练","文本"],["s","11-14 18:41","[表情]","文本"],["c","11-14 18:41","期待住了","文本"],["s","11-14 18:41","[呲牙]","文本"],["s","11-14 18:41","越到后面越强","文本"],["s","11-16 11:30","[表情]","文本"],["s","11-16 11:30","豆包能打开","文本"],["s","11-16 11:30","牢弟","文本"],["s","11-16 11:30","[文件]","文本"],["c","11-16 12:12","谢谢姐","文本"],["c","11-16 12:12","牛逼","文本"],["c","11-16 12:12","[图片]","文本"],["s","11-16 13:07","客气[旺柴]","文本"],["s","11-20 18:07","阶段考试成绩","文本"],["c","11-20 18:07","啥","文本"],["s","11-20 18:07","差一点点前十了","文本"],["s","11-20 18:07","弟弟可以啊","文本"],["s","11-20 18:07","诶哟","文本"],["s","11-20 18:08","一上来就拿这","文本"],["s","11-20 18:08","你这个理论厉害啊","文本"],["s","11-20 18:08","没事咱相差不大[社会社会]","文本"],["c","11-20 18:08","[流泪]","文本"],["c","11-20 18:08","实操","文本"],["s","11-20 18:08","出来了","文本"],["c","11-20 18:08","我失误了","文本"],["s","11-20 18:09","还是","文本"],["s","11-20 18:09","做错了嘛","文本"],["s","11-20 18:09","纳尼","文本"],["c","11-20 18:09","一个动作0分","文本"],["c","11-20 18:09","我本来实操可以接近90了","文本"],["s","11-20 18:09","可以可以","文本"],["s","11-20 18:10","[表情]","文本"],["c","11-20 18:10","[语音]","文本"],["s","11-20 18:10","[表情]","文本"],["c","11-20 18:10","对，错误的有点多","文本"],["c","11-20 18:11","就扣的那个很多","文本"],["s","11-20 18:11","咱们这个动作还是要琢磨一下嗷","文本"],["c","11-20 18:11","[流泪][流泪]","文本"],["s","11-20 18:11","老弟，虽然咱分还不错","文本"],["s","11-20 18:12","没事弟弟相信你","文本"],["s","11-20 18:12","太可惜了","文本"],["c","11-20 18:12","不然高低往前五走","文本"],["s","11-20 18:16","[表情]","文本"],["c","11-20 18:16","[加油][加油][加油]","文本"],["s","12-03 11:20","我瞅瞅","文本"],["c","12-03 11:20","Cpt","文本"],["c","12-03 11:20","姐，我报的是apt还是cot","文本"],["s","12-03 11:21","[表情]","文本"],["c","12-03 11:21","收到，那我没选错","文本"],["s","12-03 11:21","apt","文本"],["s","12-03 11:22","[图片]","文本"],["s","12-03 11:25","[表情]","文本"],["s","12-03 11:25","弟弟拉我进班群呗，我的申请开学的时候就被班主任卡了","文本"],["c","12-03 12:17","我跟我班主任说一下","文本"],["c","12-03 12:17","哈哈哈哈哈哈哈哈这样吗","文本"],["c","12-03 12:21","微信群你在的呀","文本"],["s","12-03 13:01","啊哈哈我按错了数字来着","文本"],["c","12-08 20:55","[流泪]","文本"],["c","12-08 20:55","姐，阶段2的刷题不能用了","文本"],["s","12-08 21:25","没事我明天发你","文本"],["s","12-08 21:25","我还给你找了点其它的","文本"],["s","12-08 21:25","[表情]","文本"],["s","12-08 21:25","老师不让咩","文本"],["s","12-08 21:25","为啥啊","文本"],["s","12-08 21:25","😧","文本"],["c","12-08 21:26","快考试了哈哈哈哈哈哈哈，临阵磨枪一下","文本"],["c","12-08 21:26","[表情]","文本"],["c","12-08 21:26","可以可以，谢谢姐","文本"],["s","12-08 21:46","[表情]","文本"],["s","12-09 10:36","原先那个是老师不让用了是不","文本"],["s","12-09 10:36","[文件]","文本"],["s","12-09 10:36","[文件]","文本"],["s","12-09 11:24","[语音]","文本"],["c","12-09 12:13","[表情]","文本"],["c","12-09 12:13","谢谢姐关心，还不冷，够穿哈哈哈哈哈哈","文本"],["c","12-09 12:13","原先的我分享豆包，打不开了","文本"],["s","12-09 13:33","[文件]","文本"],["s","12-09 13:33","[文件]","文本"],["s","12-09 13:33","刚好我把下个阶段的发你","文本"],["s","12-09 13:33","要不要再试一下","文本"],["s","12-09 13:33","“客户：原先的我分享豆包，打不开了” ↪ 😯","文本"],["c","12-09 14:44","会不会是之前的过期了哈哈哈哈哈哈","文本"],["c","12-09 14:44","又可以了","文本"],["c","12-09 14:44","[图片]","文本"],["s","12-09 14:45","我估摸着是","文本"],["s","12-09 14:45","[表情]","文本"],["c","12-09 14:46","长沙冷吗","文本"],["c","12-09 14:46","是真冷","文本"],["c","12-09 14:46","哈哈哈哈哈哈我也刷到过","文本"],["s","12-09 14:46","头部血管收缩容易晕倒","文本"],["s","12-09 14:46","外面冷室内热","文本"],["s","12-09 14:46","弟弟出门可以把帽子戴上哈哈哈，我昨晚刷视频看到说","文本"],["s","12-09 14:47","[表情]","文本"],["s","12-09 14:47","我出去转一圈牙齿打颤的程度","文本"],["c","12-09 14:48","减脂是病又多起来了，也不抗冻了","文本"],["c","12-09 14:48","哈哈哈哈哈哈哈哈我也是，之前还不这么冷","文本"],["s","12-09 14:50","啊哈哈哈哈","文本"]],"marks":{"02":[[184,1],[186,1],[188,2],[189,2],[193,1],[197,1],[390,1],[404,1],[440,1],[447,2],[444,1],[449,1],[448,2]]},"tags":{"02":{"188":["1"],"189":["1"],"447":["1"],"448":["1"]}}},"客户·怕考不过先交订金":{"n":515,"m":[["c","10-28 13:43","哈喽","文本"],["s","10-28 13:45","[表情]","文本"],["s","10-28 13:45","哈喽，小姐姐你好呀","文本"],["s","10-28 13:46","[表情]","文本"],["s","10-28 13:46","是想了解哪个证书的价格呢","文本"],["s","10-28 13:46","课程你都了解了嘛","文本"],["c","10-28 13:46","了解一下价格","文本"],["s","10-28 13:48","撤回了一条消息","文本"],["s","10-28 13:49","[图片]","文本"],["s","10-28 13:49","我们有 新国职 ACE ACSM NASM这四个官方认证","文本"],["s","10-28 13:50","另外我们还有三个月线下提升课程","文本"],["s","10-28 13:50","我们是官方授牌合作培训考证基地，考试就在校区内考哦","文本"],["s","10-28 13:51","你是想单独培训考一个这个证书还是系统培训后再考呢","文本"],["c","10-28 13:51","Ace","文本"],["c","10-28 13:51","不了解呢","文本"],["s","10-28 13:51","你想了解哪一个的价格呀","文本"],["c","10-28 13:52","我不太懂你们这边的","文本"],["c","10-28 13:52","有哪种形式的 你说一下","文本"],["c","10-28 13:52","分别价格","文本"],["s","10-28 13:53","要是你是在职教练的话，只需要考一个证书，不提升专业水平就可以单考一个证书就好啦","文本"],["s","10-28 13:54","如果是新手健身爱好者，想入行做健身教练的话，推荐你3个月系统培训提升专业水平后，咱们再去考这个证书，因为证书是上岗必须要的","文本"],["c","10-28 13:55","分别价格呢","文本"],["s","10-28 13:57","[小程序]","文本"],["s","10-28 13:57","系统培训三个月➕考ACE是24800元，单独培训考ACE是8500元","文本"],["c","10-28 13:58","培训是线下培训的吗 还是只是线上课","文本"],["s","10-28 13:58","[图片]","文本"],["s","10-28 13:59","单考证线下培训4天","文本"],["s","10-28 14:00","线上有24小时老师解读和30小时直播、录播课","文本"],["s","10-28 14:01","我们是跟3H FIT合作的，他们会过来我们校区给学生培训","文本"],["s","10-28 14:02","单考证性价比最高","文本"],["s","10-28 14:02","通过率高，全年稳定在90%以上，价格行业竞争有优势","文本"],["s","10-28 14:03","要是想考证的同时也提升专业技能，那就可以了解一下我们的线下3个月系统培训课程","文本"],["s","10-28 14:04","我可以给你讲解一下","文本"],["c","10-28 14:05","好","文本"],["s","10-28 14:10","咱们课程是独创的 3+9+两年复训 模式。\n✅3：3 个月线下全日制集中学习，半天理论、半天实操，分四个阶段循序渐进上课，周一到周五上课，每天七节课。周末可以休息，也可以自主加练；\n✅9：毕业赠送 9 个月线上配套视频，结业之后也可以持续线上巩固进阶学习；\n✅两年复训：如果 3 个月学完，觉得身材、专业知识掌握没有达到预期，入学两年之内，可以免费回来复训 1次，薄弱的板块针对性补学，不用完整重读三个月。","文本"],["s","10-28 14:11","“客户：好” ↪ 咱们是平时有健身嘛","文本"],["s","10-28 14:12","[图片]","文本"],["s","10-28 14:14","“客户：[图片]” ↪ 三个月培训，每个阶段测试合格，就会得到6个学院证书，考试合格就会得到急救证、ACE认证，总共8个证书","文本"],["s","10-28 14:21","[表情]","文本"],["s","10-28 14:21","看完了嘛小姐姐，我继续给你讲喽","文本"],["c","10-28 14:23","我一会看","文本"],["c","10-28 14:23","你说","文本"],["c","10-28 14:23","好","文本"],["s","10-28 14:28","[表情]","文本"],["s","10-28 14:28","那我就先把课程发给你，不发太多，不然一堆，太乱了","文本"],["s","10-28 14:28","好","文本"],["s","10-28 14:29","[小程序]","文本"],["s","10-28 14:29","[小程序]","文本"],["s","10-28 14:30","https://weixin.qq.com/sph/ATrQISpClh","文本"],["s","10-28 14:30","https://weixin.qq.com/sph/Am0ykwBRjK","文本"],["s","10-28 14:30","然后我在发一些我们学生日常上课视频给你，你先了解这些，等看完你跟我说我在讲","文本"],["s","10-28 14:30","“客户：[小程序] 【课程】体德职业班——每日课程组成” ↪ 日常上课安排","文本"],["s","10-28 14:30","“客户：[小程序] 【课程】体德职业班——445课时明细” ↪ 三个月四个阶段课程详解","文本"],["s","10-28 14:31","“客户：[链接] 体德3.0课程体系全线升级” ↪ 这个就是我们体德的课程培训体系啦","文本"],["s","10-28 14:31","“客户：[链接] 优秀的教练是怎么诞生的？” ↪ 这个是讲我们如何培养教练的","文本"],["s","10-28 14:31","https://weixin.qq.com/sph/A2JKwxYtir","文本"],["s","10-28 14:31","https://weixin.qq.com/sph/ANvI3ZGjUM","文本"],["s","10-28 14:31","https://weixin.qq.com/sph/AEwAxyLOK5","文本"],["s","10-28 14:31","https://weixin.qq.com/sph/AVUdNZ7XY1","文本"],["s","10-28 14:31","https://weixin.qq.com/sph/AXE7nraMGo","文本"],["c","10-28 14:37","随报随上吗","文本"],["c","10-28 14:38","还是每年有固定课程 几号到几号","文本"],["s","10-28 14:41","我们是每个月都会开班的","文本"],["s","10-28 14:42","撤回了一条消息","文本"],["s","10-28 14:43","广州校区10月28号的，今天就开班了。这一期你是赶不上，你只能看11月份的啦","文本"],["s","10-28 14:44","“客户：[图片]” ↪ 我发个最新的给你","文本"],["s","10-28 14:49","[图片]","文本"],["c","10-28 15:00","11-11上三个月？","文本"],["s","10-28 15:11","从11号开班，然后往后面推3个月，就可以估算出2月11号以后才能毕业，由于咱们过年了嘛，到时候阶段四可能会等年后再过来继续培训","文本"],["s","10-28 15:12","也就是说，咱们过年前毕业不了，但是咱们11月份的班级双11有活动","文本"],["s","10-28 15:14","咱们跨年班会有优惠，差不多是会优惠一千块钱","文本"],["c","10-28 15:29","考证也是年后考的对吧","文本"],["s","10-28 15:30","年前能安排培训考完","文本"],["s","10-28 15:31","我们过年放假前会把阶段三的课程结束，然后还有证书也要培训考完","文本"],["c","10-28 15:39","优惠完价格是多少","文本"],["s","10-28 15:40","刚刚给你报的三个月培训➕考ACE的价格是24800，这个基础上优惠大概1000元","文本"],["c","10-28 15:57","双十一还没有力度更大的吗","文本"],["s","10-28 16:03","[图片]","文本"],["s","10-28 16:03","我给你报的价格已经是我们定金优惠后的价格啦，然后双十一的话优惠价格我也告诉你啦，我们全国校区统一的价格哦","文本"],["c","10-28 18:11","国际的几个证 哪个比较好一点","文本"],["s","10-28 18:20","这要看你想选择的发展方向了","文本"],["s","10-28 18:21","我给你讲下他的内容","文本"],["s","10-28 18:21","比如ACE他是被称为最会沟通的国际认证","文本"],["s","10-28 18:21","其实含金量是一样的，只是每个证书的发展方向，客户受众群体不一样","文本"],["s","10-28 18:22","ACE它用的是“IFT 模型”，重点在行为改变 —— 比如客户办了卡不来，怎么办？怎么用动机式访谈让他动起来？怎么帮一个 \"年年减肥年年肥\" 的人真正养成运动习惯？\n\n举例：同样一个客户说 \"教练我太累了不想练\"，ACE 出身的教练不会直接说 \"那你今天少练两组\"，而是会用行为心理学的方法，帮你找到 \"不想练背后的真正原因\"，然后调整方案让你能坚持；","文本"],["s","10-28 18:22","ACE——\"最会沟通的教练证，陪人养成习惯这个体系是它最强\"\n\nACE是美国运动委员会发的证，全球 9 万多持证人，也就是执证人数最多的一个国际认证，它的核心不是教你练得多专业，而是教你怎么跟客户沟通，怎么让客户坚持来健身，这一点对于咱们教练来说是很关键的","文本"],["s","10-28 18:23","运动科学这块 ACE 讲得相对浅一点，它更像健身教练 + 心理咨询师的结合体","文本"],["s","10-28 18:24","[小程序]","文本"],["s","10-28 18:25","ACE可以理解为他是一个很全面的证书，既有技术含量又会跟客户沟通","文本"],["s","10-28 18:25","“客户：[小程序] 【证书】ACE 整合式健身训练 (ACE IFT®)模型” ↪ 这个是它的IFT模型","文本"],["s","10-28 18:31","[呲牙]","文本"],["s","10-28 18:31","国际认证就是选择一个适合自己的，我们这边目前考的最多的就是ACE和NASM，待会你看完了跟我说，我在给你讲下NASM，你对比一下这两个证书的区别，选个适合自己的","文本"],["c","10-28 18:34","看完了","文本"],["c","10-28 18:37","还有我看到证书有效期是两年 是两年后又要重新考一次的意思吗","文本"],["s","10-28 18:49","ACE是有两个版本的，一个是非NCCA版，一个是NCCA版，没有出国执教需求的话，就可以个非NCCA版就行啦，就属于我们国内版的，你两年后不续证也没啥影响，国内都是认可的","文本"],["s","10-28 18:50","[图片]","文本"],["c","10-28 19:39","Nasm呢","文本"],["s","10-28 19:45","[小程序]","文本"],["s","10-28 19:46","NASM适合理论基础比较薄弱、想提升自己的职业专业水平的人群，这个证书他主要讲的就是纠正，还有它的OPT训练模型，是四大证书里面最全面的。是四大国际证书中最好考的。\nOPT模型：认为运动分为5个阶梯\n第一阶梯：稳定性训练，刚开始是建立用户的关节稳定性，并不是一来就上大重量，\n第二阶梯，力量耐力训练。在有着良好的关节功能下，使我们的肌耐力逐步提升\n第三阶梯：肌肥大，在有良好的关节稳定和耐力前提下，通过各种抗阻力，使得我们的肌肉生长达到峰值。\n第四阶梯：最大力量，在综合前四个阶梯下去做自己的极限重量 1RM\n第五阶梯：爆发力。有以上的基础后同过各种爆发力训练，让我们的既然充分调动运用，达到最好的运动水平。这就是OPT模型 跟盖房子一样","文本"],["c","10-29 02:33","健身爱好者的话哪个更容易考一点呢","文本"],["s","10-29 09:03","有时间过来培训3个月，并且后续转行做教练的话，推荐考ACE或者新国职，要是准备单考一个证书的话就推荐新国职","文本"],["c","10-29 10:36","Nasm不推荐吗","文本"],["s","10-29 10:37","我们校区考的最多就是ACE、新国职、NASM，那就看你想考哪一个啦","文本"],["s","10-29 10:38","女孩子跟会员沟通起来更有优势，因为上岗后大部分会员都是女孩子，所以推荐ACE","文本"],["s","10-29 10:39","这样呀那就可以学NASM啦","文本"],["c","10-29 10:39","我想学的更专业一点","文本"],["s","10-29 10:40","开始我不知道你的想法呢，嘿嘿","文本"],["s","10-29 10:40","就考NASM这个证书了","文本"],["s","10-29 10:42","那咱们是想单独考个证书，还是想系统培训后再考证书呢","文本"],["s","10-29 10:42","那就根据自己的发展方向选择证书","文本"],["s","10-29 10:43","[表情]","文本"],["s","10-29 18:29","24800元下个月的班有双十一优惠","文本"],["c","10-29 18:29","你看价格 最低能是多少","文本"],["c","10-29 18:29","系统培训后考","文本"],["s","10-29 18:30","没问题的，咱们现在身高体重方便告诉我一下嘛","文本"],["c","10-29 18:30","报nasm没问题吧","文本"],["c","10-29 18:30","之前只是偶尔上上私教课 断断续续去健身房","文本"],["s","10-29 18:30","大概优惠1000的样子","文本"],["s","10-29 18:31","[图片]","文本"],["c","10-29 18:31","158-103","文本"],["s","10-29 18:31","咱们有一个入学禁忌症筛查","文本"],["s","10-29 18:32","这个是咱们的禁忌症筛查，不符合的话暂时是不能入学的，小姐姐你看看","文本"],["s","10-29 18:33","“客户：唯一那啥就是作息极其不规律” ↪ 咱们这边每天会饮食打卡，每天早上还要体测打卡","文本"],["c","10-29 18:33","唯一那啥就是作息极其不规律","文本"],["c","10-29 18:33","放心吧","文本"],["c","10-29 18:33","都没有","文本"],["s","10-29 18:34","“客户：你看价格 最低能是多少” ↪ 价格上我能给你争取的都给你","文本"],["s","10-29 18:34","有专门的饮食计划，训练计划，三餐打卡","文本"],["c","10-29 18:35","吃住都自理对吗 我现在住顺德","文本"],["s","10-29 18:35","[位置]","文本"],["c","10-29 18:35","在番禺是吗 具体番禺哪里","文本"],["s","10-29 18:36","[小程序]","文本"],["s","10-29 18:36","[小程序]","文本"],["s","10-29 18:36","我发你看看","文本"],["s","10-29 18:36","“客户：吃住都自理对吗 我现在住顺德” ↪ 咱们校区有食堂和宿舍的","文本"],["s","10-29 18:37","“客户：[小程序] 【广州校区】紫荆公寓楼·宿舍环境” ↪ 宿舍带好床上用品拎包就能入住","文本"],["s","10-29 18:39","“客户：[位置] 广东省广州市番禺区番禺创新科技园A1栋4楼,5楼” ↪ 咱们校区非常安静，空气很好，放以前都是闭关圣地，哈哈我是这样认为的","文本"],["s","10-29 18:40","[表情]","文本"],["s","10-29 18:40","远离城市喧嚣，可以专心提升自己","文本"],["s","10-29 18:41","一月底","文本"],["c","10-29 18:41","然后什么时候考试","文本"],["c","10-29 18:41","11号开班的话是训练到几月几号的","文本"],["s","10-29 18:42","要是不想住宿舍的话，我可以协助你提前在周边找房子，但是女孩子的话我建议住学校宿舍","文本"],["c","10-29 18:42","你看最低能多少","文本"],["c","10-29 18:43","其实不想每天来回跑 顺德过去一个钟其实","文本"],["s","10-29 18:43","“客户：你看最低能多少” ↪ 好，我去跟领导确认下","文本"],["c","10-29 18:43","不用 住宿舍就可以 没那么多讲究","文本"],["c","10-29 18:44","没有","文本"],["s","10-29 18:44","[表情]","文本"],["s","10-29 18:44","你有没有运动员证，或者退伍军人","文本"],["c","10-29 18:45","是满18岁才能来学吗 后面我想让我弟弟也来","文本"],["s","10-29 18:45","好","文本"],["s","10-29 18:46","“客户：是满18岁才能来学吗 后面我想让我弟弟也来” ↪ 你可以先过来看看情况，咱们再了解情况，因为咱们做教练是成年才能做","文本"],["c","10-29 18:46","弱弱问下 你们跟心淳 你觉得体德的优势在哪里","文本"],["c","10-29 18:48","咱也不是一定要做教练 就是我在外面健身房 跑路了都没给退款  还有就是有一些私教上了没看到什么效果","文本"],["s","10-29 18:48","“客户：弱弱问下 你们跟心淳 你觉得体德的优势在哪里” ↪ 因为我们理念就是正道成功","文本"],["s","10-29 18:49","“客户：就是挺喜欢健身的目前 想要个好点的身材 我容易因为身材内耗” ↪ 我也会","文本"],["c","10-29 18:49","就是挺喜欢健身的目前 想要个好点的身材 我容易因为身材内耗","文本"],["s","10-29 18:49","“客户：咱也不是一定要做教练 就是我在外面健身房 跑路了都没给退款  还有就是有一些私教上了没看到什么效果” ↪ 我们全国四个校区，你来了之后有什么不舒服的都可以直接提，我会给你直接处理","文本"],["s","10-29 18:50","而且有一点你知道啵，你是我招的第一个女孩子","文本"],["s","10-29 18:50","你来校区后，有什么事都可以直接跟我说，我来帮你协调","文本"],["s","10-29 18:51","撤回了一条消息","文本"],["s","10-29 18:52","大家来这边都是提升自己的","文本"],["s","10-29 18:52","不会的","文本"],["c","10-29 18:52","[表情]","文本"],["c","10-29 18:52","不能去到大家都是身材很好的吧","文本"],["s","10-29 18:52","来广州校区后我招的全是男孩子","文本"],["s","10-29 18:53","这点不用太顾虑啦","文本"],["s","10-29 18:54","[表情]","文本"],["s","10-29 18:54","每个人都很好的，你也很好的","文本"],["s","10-29 18:55","这是给你的保障哦","文本"],["s","10-29 18:55","“客户：咱也不是一定要做教练 就是我在外面健身房 跑路了都没给退款  还有就是有一些私教上了没看到什么效果” ↪ 我们入学当天签订合同，另外有10天无理由退款","文本"],["s","10-29 19:07","[表情]","文本"],["s","10-29 19:08","1200","文本"],["c","10-29 19:08","咋样","文本"],["s","10-29 19:09","“客户：弱弱问下 你们跟心淳 你觉得体德的优势在哪里” ↪ 心淳做ACE国际认证培训的","文本"],["s","10-29 19:09","可以给你减","文本"],["s","10-29 19:10","而且他们只做考证，他们系统性培训，没有自己的课程","文本"],["s","10-29 19:10","[表情]","文本"],["s","10-29 19:10","姐妹你要考的是NASM","文本"],["c","10-29 19:11","开始是看ace来着","文本"],["s","10-29 19:11","我们体德目前是国内健身教练培训板块自己研发系统课程最全面最权威的","文本"],["s","10-29 19:12","[表情]","文本"],["s","10-29 19:12","另外你还可以得到一个180大帅哥的用心服务","文本"],["s","10-29 19:12","好吧，优惠价格到顶了","文本"],["s","10-29 19:14","三个月系统培训➕考NASM","文本"],["s","10-29 19:14","23600","文本"],["s","10-29 19:18","然后付款完后，我会给你开通线上预习课","文本"],["s","10-29 19:18","咱们确定的话，订金500元预订11月11号班级学位，我们是公司账户收款，姐妹你把你的姓名和电话号码发我，我后台给你生成一个专属订单，你扫码付款就行啦，后续不来了，订金随时原路退还","文本"],["s","10-29 19:26","[表情]","文本"],["s","10-29 19:37","忙完记得回复我一下哦，咱们有什么顾虑可以直接跟我说的[让我看看][让我看看]","文本"],["s","10-29 19:37","撤回了一条消息","文本"],["c","10-29 20:29","[图片]","文本"],["c","10-29 20:29","[捂脸]","文本"],["s","10-29 20:31","那你再看看其他人说的","文本"],["s","10-29 20:32","食堂的话，我强烈反驳，因为我每天都吃食堂，那阿姨每天都给我打很多啊，有的时候都打超多","文本"],["s","10-29 20:33","[小程序]","文本"],["s","10-29 20:33","食堂是这样子的","文本"],["s","10-29 20:33","[图片]","文本"],["s","10-29 20:34","然后这个是课表你可以看一下","文本"],["s","10-29 20:40","“客户：[图片]” ↪ 感觉说的有点不切实际，有点恶意抹黑，如果说真的像他说的这样的话，那就不止他一个人说是所有人都会说。那我们就可以关门不干了，体验感受上的问题，我们是很注重的，有反馈都会马上处理的","文本"],["s","10-29 20:41","姐妹，你可以再看看其他人说的","文本"],["s","10-29 20:42","因为我们有10天无理由退款，如果说一来校区是这样子的话，他马上就可以说退款，直接走了呀。我们不会阻拦的","文本"],["s","10-29 21:18","[表情]","文本"],["s","10-29 21:18","姐妹，你可以直接来找下实地考察的","文本"],["s","10-29 22:04","这个学生当时是她自己对自己的要求非常的高，每天的饮食都非常干净然后，当下里呢，我们吃水煮鸡胸肉的学生不是很多，所以当时没有准备这个水煮鸡胸后面她提出来有需求之后，我们马上就新增了","文本"],["s","10-29 22:04","[图片]","文本"],["s","10-29 22:04","[图片]","文本"],["s","10-29 22:04","“客户：[图片]” ↪ 这个评论区的事我问清楚啦，我跟你说一下情况，是我们在校生，而且现在还在我们这边继续培训","文本"],["s","10-29 22:05","然后，她也非常的满意，但是作为学院，肯定是没有不会说要去让学生删评论，因为没必要嘛，我们确实是已经尽心尽力地去做到最好了","文本"],["s","10-29 22:05","所以，是我们自己规则制定不严谨，导致学生这个需求没有被满足，所以后面一直到他们毕业，我们都是给的这个150g的量，只收半份钱","文本"],["s","10-29 22:05","其实，我们那个鸡胸肉一勺的量是75g。然后，就算打满一大勺，也是150g，但是呢，她是花的半份钱，然后要求给150g，当然我们照做了，是我们最开始没让阿姨严格按照规定克数","文本"],["s","10-29 22:08","她后面其实也解释了，她当时写这个评论是因为她那一个时候，刚好要考试了，然后加上自己这个长时间低体脂的状态，然后高强度的训练加上这个高强度的学习，就是整个人的就脾气就上来了，非常的暴躁，所以就写了这么一个评论。所以我们全程没有任何责怪他的意思，见面还是很开心的，打招呼什么的","文本"],["s","10-31 19:43","[表情]","文本"],["s","10-31 19:43","姐妹，周末快乐呀～","文本"],["c","10-31 21:16","[表情]","文本"],["s","10-31 21:32","[表情]","文本"],["s","10-31 21:33","姐妹，你要不要来我们体德看看呀","文本"],["c","10-31 21:34","价格再给我少点呗","文本"],["s","10-31 21:37","[表情]","文本"],["s","10-31 21:37","价格这样已经到顶了，来了我请你恰饭，在给你提供无微不至的生活助理服务[握手]","文本"],["s","10-31 21:38","[表情]","文本"],["s","10-31 21:49","[表情]","文本"],["s","10-31 21:49","姐妹能给你的，我都已经给你拿到了，咱们要看的是后续的收益，能让你学到真本事，咱们值得的，今年11月以后来的同学也不会有比你这个价格更低的[旺柴]","文本"],["c","10-31 22:15","[表情]","文本"],["s","10-31 22:18","姐妹，咱们交个订金啵，我给你预订11月的学位","文本"],["s","10-31 22:18","[表情]","文本"],["c","10-31 22:23","[捂脸]","文本"],["c","10-31 22:23","我怕我考不过","文本"],["s","10-31 22:23","[表情]","文本"],["s","10-31 22:25","咱们广州校区培训3个月的班级，目前没有考不过的，而且NASM考试只有理论考题，都是机考的选择体和判断题，系统学习过的同学都说简单，毕竟咱们每天的课程都有理论课","文本"],["s","10-31 22:27","[语音]","文本"],["s","10-31 22:28","[语音]","文本"],["s","10-31 22:30","把心放肚子里，过来之后就调整好心态，安安心心的跟着我们课程导师的节奏走","文本"],["s","10-31 22:30","你每个阶段的课程呢，咱们上午上完这个理论课，咱们下午就要实操验证所学，哪里不懂，我们老师就会一对一的给你逐一讲解。然后每天课后还有课后作业需要完成，咱也不需要太过于担心这个理论学不懂，吃不透知识点","文本"],["s","10-31 22:32","[表情]","文本"],["s","11-01 21:29","哈喽晚上好呀","文本"],["s","11-01 21:29","[表情]","文本"],["c","11-01 21:35","如果中途有事上不了课的 课程跟考试时间都可以延迟吗","文本"],["c","11-01 21:35","还有个问题","文本"],["s","11-01 21:36","我们可以先办休学，等有时间了再过来继续学习","文本"],["s","11-01 21:36","可以的","文本"],["s","11-01 21:37","我们分了四个阶段，可以一个阶段一个阶段的学","文本"],["c","11-01 21:42","[表情]","文本"],["s","11-01 21:42","[表情]","文本"],["s","11-01 21:46","[表情]","文本"],["s","11-01 21:47","[表情]","文本"],["s","11-01 21:48","还有哪方面的问题呀[让我看看]","文本"],["s","11-01 21:50","[表情]","文本"],["s","11-01 21:50","想到了随时可以跟我说","文本"],["s","11-01 21:56","[表情]","文本"],["s","11-01 21:56","咱们决定了可以先预订一个11月份名额的","文本"],["s","11-01 22:01","对了，咱们毕业会有就业推荐，这个是终身推荐的，毕业之后有做教练的想法了可以跟我们的就业中心老师联系；毕业生都会匹配一位就业顾问","文本"],["s","11-02 00:27","撤回了一条消息","文本"],["s","11-02 00:27","好","文本"],["c","11-02 00:27","[表情]","文本"],["c","11-02 00:30","还没忙完","文本"],["s","11-02 00:31","那我我把预订的二维码发你，我们学院后台系统你的专属的订单，你扫码预订就好啦","文本"],["s","11-02 00:31","“客户：还没忙完” ↪ 幸苦了","文本"],["s","11-02 00:32","把你的姓名发我一下哦","文本"],["s","11-03 10:50","[表情]","文本"],["s","11-03 10:50","姐妹，咱们是工作比较忙嘛","文本"],["s","11-03 11:24","撤回了一条消息","文本"],["s","11-03 11:25","因为我觉得这个板块的内容是比较重要的，因为咱们上课是要收手机的哦","文本"],["s","11-03 11:25","上次不是把课程体系和证书给你讲完了嘛，我再给你讲一下咱们每天的课程安排和日常管理吧","文本"],["s","11-03 11:26","[小程序]","文本"],["s","11-03 11:30","另外咱们每个阶段的课程请假不能超过11个课时，特殊情况需要请假需要提前跟老师说哦","文本"],["s","11-03 19:06","[表情]","文本"],["s","11-03 19:06","好的，姐妹，那你有什么想知道的，就可以随时问我","文本"],["c","11-03 19:06","我考虑两天","文本"],["c","11-03 19:07","好","文本"],["s","11-03 19:10","[咖啡]","文本"],["s","11-04 13:55","今天我们同事拍的食堂，哈哈","文本"],["s","11-04 13:55","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfBgAAxM-nUAFxckGMk8zT4DCCLdmAB-uVE8FGBdZATFrA9g&token=0&is_fallback=1","文本"],["s","11-05 11:23","姐妹，刚刚咱们体德双11优惠已经开会确定啦，在13号之前预订25号班级广州班级，可以优惠1200元学费，你报考3个月系统培训➕考NASM国际认证的价格就是23600元[庆祝]","文本"],["s","11-05 11:24","[表情]","文本"],["s","11-05 11:37","[表情]","文本"],["s","11-05 11:37","另外你今天或者明天有时间可以过来参观，不仅可以了解咱们体德的真实情况，还可以了解你之前想学习的ACE国际认证，因为这个认证国内发证机构3H FIT负责人这周就在我们办公室办公，这样两个证书你都可以全面的了解到位啦。","文本"],["c","11-05 13:03","是吗","文本"],["c","11-05 13:03","最近的班是11号","文本"],["s","11-05 13:05","11月开一个班","文本"],["s","11-05 13:05","[图片]","文本"],["s","11-05 13:05","是25号哦","文本"],["c","11-05 13:06","那1月底来得及吗考试","文本"],["s","11-05 13:10","我问一下教务老师怎么安排的哈","文本"],["s","11-05 13:11","[表情]","文本"],["c","11-05 13:12","然后三个月的课是年后再上吗","文本"],["c","11-05 13:13","因为2.6就过年了","文本"],["s","11-05 13:14","好的姐妹，我给你准确的教学安排给你，我先问清楚","文本"],["s","11-05 13:16","nasm是1月20-23日培训，考试可以选择线上考，或者年后线下考，过年放假前第三阶段的课程可以完成","文本"],["c","11-05 13:17","年后是什么时候开始上课","文本"],["s","11-05 13:17","年后开始第四阶段课程","文本"],["s","11-05 13:18","我们以往放假都是放12天","文本"],["s","11-05 13:18","撤回了一条消息","文本"],["c","11-05 13:20","救命了","文本"],["c","11-05 13:20","我怎么一直以为是11号","文本"],["s","11-05 13:20","一般是初九上课，去年是这样的","文本"],["c","11-05 13:21","所以之前是11对吧","文本"],["s","11-05 13:21","哈哈，是我没有及时跟你说咱们开班时间变更了","文本"],["s","11-05 13:22","“客户：所以之前是11对吧” ↪ 对呀","文本"],["s","11-05 13:22","[表情]","文本"],["s","11-05 13:23","[表情]","文本"],["s","11-05 13:25","对的，就算不改年前也学不完","文本"],["c","11-05 13:25","对吧","文本"],["c","11-05 13:25","因为就算不改 年前也完成不了","文本"],["c","11-05 13:25","为什么改","文本"],["s","11-05 13:32","咱们也还是把第四阶段的课程放在年后","文本"],["s","11-05 13:41","[表情]","文本"],["s","11-05 13:41","咱们是有工作上的安排，需要在年前学完吗？","文本"],["s","11-07 21:19","[表情]","文本"],["s","11-08 18:58","姐妹，咱们考虑好了嘛","文本"],["s","11-08 18:59","[表情]","文本"],["s","11-10 13:24","哈喽，下午好呀 这几天是因为双十一工作比较忙嘛，咱们要是有顾虑的地方 可以等你忙完有时间再跟我说就好啦[咖啡][咖啡][咖啡]","文本"],["c","11-12 20:47","我来了","文本"],["s","11-12 20:49","我还是想告诉你，这个优惠1200的明天结束","文本"],["s","11-12 20:49","撤回了一条消息","文本"],["s","11-12 20:49","[图片]","文本"],["s","11-12 20:49","姐妹你忙完啦","文本"],["s","11-12 20:50","[让我看看][让我看看][让我看看]","文本"],["s","11-12 20:50","我还是把重要的事先跟你说吧","文本"],["s","11-12 20:50","虽然但是","文本"],["s","11-12 20:50","[表情]","文本"],["s","11-12 20:50","我怕我待会训练完忘记跟你说","文本"],["c","11-12 20:51","价格","文本"],["c","11-12 20:51","吗","文本"],["c","11-12 20:51","真不能少了你","文本"],["s","11-12 20:53","到顶啦","文本"],["c","11-12 20:56","行","文本"],["s","11-12 20:57","那你25号的班要来不","文本"],["s","11-12 20:58","[表情]","文本"],["c","11-12 21:03","来","文本"],["s","11-12 21:04","撤回了一条消息","文本"],["s","11-12 21:05","[呲牙][呲牙][呲牙][呲牙]","文本"],["s","11-12 21:05","我刚想说，咱们可以往后延来着，好，那我就给你预定这个25号的班","文本"],["s","11-12 21:06","那姐妹，你把你的姓名和电话号码先发我呗，我待会给你在我们系统后台生成一个专属的预订 订单","文本"],["s","11-12 21:07","然后我把二维码给你，你扫码付订金就可以啦","文本"],["s","11-12 21:09","好的，姐妹，稍等我一下","文本"],["c","11-12 21:09","客户 13900000000","文本"],["c","11-12 21:10","我要睡觉了","文本"],["c","11-12 21:10","快点 生理期","文本"],["s","11-12 21:14","来啦","文本"],["s","11-12 21:14","[图片]","文本"],["s","11-12 21:15","这就是我们学院系统后台的专属订单啦，你扫码付订金就好啦，姐妹","文本"],["s","11-12 21:16","“客户：我要睡觉了” ↪ 好的，姐妹，那你早点休息哦，我帮你把剩下的事情弄好，然后明天再跟你联系[玫瑰]","文本"],["s","11-12 21:17","晚安","文本"],["s","11-12 21:17","好的，姐妹，我这边系统收到了。我给你去弄剩下的事情，你先好好休息吧，咱们明天联系","文本"],["c","11-12 21:17","1","文本"],["s","11-12 21:18","[表情]","文本"],["s","11-13 13:09","姐妹，你待会有时间了，滴我一下，我跟你说下入学前的准备","文本"],["s","11-13 13:10","[表情]","文本"],["c","11-13 15:59","你说","文本"],["c","11-13 15:59","刚醒","文本"],["s","11-13 16:01","温馨提醒（入学需知）\n1、体检报告\n2、禁忌症筛查\n3、入学信息扫码填写\n4、录制自我介绍视频\n5、需要带好床上用品，生活用品","文本"],["s","11-13 16:01","好的姐妹[咖啡][咖啡]\n第一：我要跟你确认一下禁忌症。\n第二的话，还入学前需要去做入学体检。\n第三的话，就是跟你说一下咱们这边的这些日常管理这些。\n然后，第四就是需要你到时候准备一个自我介绍的视频，然后上传，大概这4个流程","文本"],["s","11-13 16:02","这个是咱们的禁忌症图片，姐妹你看一下，如果说都上面的都没有的话，你就回答一个都没有就可以了","文本"],["s","11-13 16:02","[图片]","文本"],["s","11-13 16:04","另外还有你的身高体重，我需要先做一个记录哦","文本"],["c","11-13 16:05","就去医院说做啥体检？","文本"],["c","11-13 16:05","入学体检具体体检哪些","文本"],["c","11-13 16:05","我也不知道现在多重了 胡吃海喝的 我做完体检跟你说？","文本"],["s","11-13 16:06","[图片]","文本"],["s","11-13 16:06","我把需要检的项目发给你看一下，就是美团上面，咱们搜这个入职体检就可以了。入职体检的项目就覆盖了我们的体检项目了","文本"],["s","11-13 16:07","好","文本"],["c","11-13 16:07","看过了没有","文本"],["s","11-13 16:07","“客户：[图片]” ↪ 姐妹这个看了嘛，就是咱们关节方面有没有受过伤呢","文本"],["s","11-13 16:08","自我介绍视频，30秒-1分钟就好了；\n可以自我介绍说这3个点，如果有其他想说的也可以➡️\n1.对3个月学习的期待\n2.眼中的健身教练是什么样\n3.为什么想学健身教练/系统学习","文本"],["s","11-13 16:09","[表情]","文本"],["s","11-13 16:09","自我介绍视频呢，就是便于我们这边的导师提前了解你的情况","文本"],["s","11-13 16:10","“客户：温馨提醒（入学需知）\n1、体检报告\n2、禁忌症筛查\n3、入学信息扫码填写\n4、录制自我介绍视频\n5、需要带好床上用品，生活用品\n” ↪ 姐妹，大概就是这5项啦～然后其他的话就等下周嘛。你先准备好，然后再给上传哦","文本"],["s","11-13 16:11","[表情]","文本"],["s","11-13 16:11","体检报告和自我介绍视频，可以先准备哦 其他的，咱们后面我会协助你弄好的","文本"],["c","11-13 16:15","一周后才能去 生理期不想动","文本"],["c","11-13 16:15","Okk","文本"],["s","11-13 16:16","[表情]","文本"],["s","11-13 16:16","好的姐妹","文本"],["c","11-13 16:18","18","文本"],["s","11-13 16:18","姐妹，你现在多大年纪呀～然后身高体重的话，你到时候测出来，你再告诉我准确的，你先跟我说个大概","文本"],["s","11-13 16:19","18岁这么年轻呀 满18岁了吧[旺柴]","文本"],["c","11-13 16:19","[表情]","文本"],["c","11-13 16:20","31了","文本"],["s","11-13 16:22","[表情]","文本"],["s","11-13 16:22","原来是刚满18呀","文本"],["c","11-13 16:24","[表情]","文本"],["s","11-13 16:32","[表情]","文本"],["s","11-13 16:32","那咱们身高体重多少呀？可以跟我说一下近期的","文本"],["s","11-13 16:33","好的","文本"],["c","11-13 16:33","158-100","文本"],["s","11-16 13:32","[让我看看]","文本"],["s","11-16 13:32","这个填写一下哦，另外宿舍需要靠窗的床位吗","文本"],["s","11-16 13:32","需要填写自己对于住宿的需求，请按照以下模版来填写\n姓      名：\n性      别：\n到校时间：\n身高：\n体重：\n抽烟（是/否）：\n打呼噜（是/否）：\n睡眠质量（好/不好）：\n住宿需求备注：","文本"],["s","11-16 14:34","有","文本"],["c","11-16 14:34","有图吗","文本"],["s","11-16 14:35","[图片]","文本"],["c","11-16 14:37","需要填写自己对于住宿的需求，请按照以下模版来填写\n姓      名：客户\n性      别：女\n到校时间：\n身高：158\n体重：50\n抽烟（是/否）：否\n打呼噜（是/否）：否\n睡眠质量（好/不好）：不好\n住宿需求备注：无","文本"],["s","11-16 14:37","好的姐妹，你填下信息","文本"],["c","11-16 14:37","那靠吧","文本"],["s","11-16 14:38","🆗","文本"],["s","11-16 14:39","走路2分钟到","文本"],["s","11-16 14:39","很近","文本"],["c","11-16 14:39","住的地方跟上课的地方距离远吗","文本"],["s","11-16 14:40","中途还能去食堂买个早餐","文本"],["s","11-16 14:44","[表情]","文本"],["s","11-16 14:44","“客户：住的地方跟上课的地方距离远吗” ↪ 住的地方我按照好的位置，有更好的给你安排更好的","文本"],["s","11-16 14:45","姐妹，咱们哪天到校区呀，建议提前一到两天来","文本"],["s","11-16 15:19","[图片]","文本"],["s","11-16 15:20","[表情]","文本"],["s","11-16 15:20","姐妹，有时间扫码填下这个表哦","文本"],["c","11-16 15:25","等下","文本"],["c","11-16 15:25","可以的","文本"],["s","11-16 15:27","好嘟","文本"],["s","11-18 14:16","“客户：[图片]” ↪ 姐妹，这个信息收集表咱们空了记得填一下哦～你是不是忘记这个事啦","文本"],["s","11-18 14:25","这里面就是要上传我上次跟你说的自我介绍视频哦～咱们内容就说一下自己的情况，学习目标，大概说这些就好啦。咱们体德的导师们好提前了解你的情况，后续更好的服务你","文本"],["c","11-18 15:14","刚醒","文本"],["c","11-18 15:15","真忘了[捂脸]","文本"],["s","11-18 15:16","[表情]","文本"],["s","11-18 15:16","哈哈，晚上填好呗","文本"],["s","11-19 16:53","[表情]","文本"],["s","11-19 16:53","现在有时间，就填下呗","文本"],["s","11-19 16:53","“客户：[图片]” ↪ 姐妹这个要填好了哦","文本"],["s","11-20 15:51","[音视频通话]","文本"],["s","11-20 15:52","姐妹，那个入学信息表今天晚上就要填好啦","文本"],["s","11-20 15:53","你待会忙完 别又忘记填了[捂脸][捂脸]","文本"],["s","11-20 16:46","[表情]","文本"],["s","11-20 17:43","好姐姐～你待会忙完了记得看下我的消息","文本"],["s","11-20 22:37","好～幸苦啦","文本"],["c","11-20 22:37","我忙死了要","文本"],["c","11-20 22:37","晚点","文本"],["s","11-20 22:37","[表情]","文本"],["s","11-20 22:38","[表情]","文本"],["s","11-21 23:31","好姐姐～今天晚上忙完有时间填下信息表呗","文本"],["s","11-21 23:32","[表情]","文本"],["s","11-21 23:32","[图片]","文本"],["c","11-22 00:05","死咯还没体检","文本"],["c","11-22 00:05","[图片]","文本"],["c","11-22 00:06","需要哪个","文本"],["c","11-22 00:06","[图片]","文本"],["s","11-22 00:06","下周一，或者你看看明天体检中心可以约不","文本"],["s","11-22 00:06","没事，可以美团团购一个，预约一下下周的体检","文本"],["c","11-22 00:07","需要纸质报告还是","文本"],["s","11-22 00:07","普通的入职体检，就包含了咱们的项目了","文本"],["s","11-22 00:07","“客户：体验是不是需要空腹来着” ↪ 需要哦","文本"],["s","11-22 00:07","第一个就可以","文本"],["c","11-22 00:07","体验是不是需要空腹来着","文本"],["s","11-22 00:08","体检的时候，你记得核对一下项目里这6项都包含没有","文本"],["s","11-22 00:08","[图片]","文本"],["s","11-22 00:08","电子的发我即可","文本"],["c","11-22 00:09","你那边的","文本"],["c","11-22 00:09","内外科是什么","文本"],["c","11-22 00:09","[图片]","文本"],["s","11-22 00:10","就体检中心做个普通的内外科检查就可以了","文本"],["c","11-22 00:11","你确定吗","文本"],["c","11-22 00:11","[图片]","文本"],["s","11-22 00:11","“客户：所以这个能不能” ↪ 可以","文本"],["c","11-22 00:11","所以这个能不能","文本"],["s","11-22 00:12","你看一下那个美年大健康的","文本"],["s","11-22 00:12","我之前的学生做都一百一一百二的样子呀，还有90多的","文本"],["c","11-22 00:12","搜出来就这个","文本"],["c","11-22 00:12","我不知道哇","文本"],["s","11-22 00:12","不对呀，你这个怎么这么贵呢","文本"],["c","11-22 00:12","第二个248的才有内外科","文本"],["s","11-22 00:13","就这个就这个这个包含了","文本"],["c","11-22 00:13","那就这个了","文本"],["c","11-22 00:13","这家便宜点","文本"],["c","11-22 00:13","[图片]","文本"],["c","11-22 00:14","Ok","文本"],["s","11-22 00:15","周二见","文本"],["s","11-22 00:15","OK","文本"],["s","11-22 00:16","[位置]","文本"],["c","11-22 00:16","给个学校的定位","文本"],["s","11-22 00:17","楼下就有停车场，150米处就是教学楼","文本"],["s","11-22 00:17","这个是咱们学校女生宿舍楼","文本"],["s","11-22 00:19","[表情]","文本"],["s","11-22 00:19","记得提前跟我说，我到时候宿舍楼下迎接你，然后带你熟悉校区","文本"],["c","11-22 00:21","都不知道有没有精神上课","文本"],["c","11-22 00:21","特别累 忙死了 还日夜颠倒最近","文本"],["s","11-22 00:28","没事，咱们来了，不会一开始就上课的，课程第二周才正式开始的","文本"],["s","11-22 00:29","“客户：都不知道有没有精神上课” ↪ 这两天可以先尝试调整一下","文本"],["s","11-22 00:31","来了之后也可以有2～3天时间调整，主要是咱们心态要调整好","文本"],["s","11-22 00:32","[表情]","文本"],["s","11-23 09:36","https://work.weixin.qq.com/wework_admin/external_room/join/exceed?vcode=f7ae09e6b1d757f2860230b27cbc46c2","文本"],["s","11-23 09:37","好姐姐～这个是咱们的班级群，等你醒了进一下","文本"],["c","11-23 09:52","1","文本"],["s","11-24 09:44","[表情]","文本"],["s","11-24 09:44","体检报告出来了吗，发个电子版的给我","文本"],["s","11-24 09:44","姐妹","文本"],["s","11-24 12:06","好姐姐，下午几点到呀，我下午六点下班","文本"],["s","11-24 12:47","可以过来吃晚饭嘞","文本"],["s","11-24 12:47","[图片]","文本"],["c","11-24 13:17","还不知道几点到","文本"],["c","11-24 13:17","好 没事你下班呗 我室友不是都到了[呲牙]","文本"],["s","11-24 13:19","“客户：好 没事你下班呗 我室友不是都到了[呲牙]” ↪ 就到了一个，而且你没钥匙，也不认路呀","文本"],["s","11-24 13:20","好吧[捂脸][捂脸]","文本"],["c","11-24 13:20","嗯哼","文本"],["s","11-24 13:20","啊，你就联系上了？","文本"],["c","11-24 13:20","两个都到啦","文本"],["s","11-24 13:20","我等你来了我再下班嘞","文本"],["s","11-24 13:20","[捂脸][捂脸][捂脸][捂脸]","文本"],["c","11-24 13:22","Ok","文本"],["s","11-24 13:22","没事，我晚点回家，你出门了跟我说，我到时候给你房卡","文本"],["c","11-24 17:27","舍友下来带的我","文本"],["c","11-24 17:27","我到了 在收拾","文本"],["s","11-24 17:28","好，我过来给你送房卡吧","文本"],["c","11-24 17:28","房卡明天拿也行","文本"],["c","11-24 17:29","好叻","文本"],["s","11-24 17:30","在宿舍楼嘛","文本"],["c","11-24 17:35","对","文本"],["c","11-24 20:59","哈喽想问下 恒温壶这里能用吗","文本"],["s","11-24 21:22","可","文本"],["s","11-25 08:58","五楼教室一哦，别走错啦","文本"],["c","11-25 09:04","🫡","文本"],["c","11-25 09:04","[图片]","文本"],["s","11-25 09:23","还没发我呢","文本"],["s","11-25 09:23","体检报告电子版","文本"],["c","11-25 09:58","我找一下","文本"],["s","11-25 10:09","好","文本"]],"marks":{"11":[[228,1],[230,2],[233,2],[234,2],[238,1],[240,2],[242,2],[334,2],[337,1],[338,1],[339,1],[342,2],[345,2]]},"tags":{"11":{"230":["3"],"233":["3"],"234":["3"],"240":["3"],"242":["3"],"334":["3"],"342":["3"],"345":["3"]}}},"客户·先定1月成都班":{"n":394,"m":[["s","11-30 15:42","hi 同学，你好\n我是体德智训招生老师\n我是一名从业6年的ACE高级私人教练，可以为你介绍 解决健身训练、培训、考证和从业问题！","文本"],["c","11-30 15:43","大四","文本"],["s","11-30 15:43","你现在大几呀","文本"],["c","11-30 15:44","奥奥","文本"],["s","11-30 15:44","哇哦","文本"],["s","11-30 15:44","我们是半封闭状态","文本"],["c","11-30 15:44","中医学","文本"],["s","11-30 15:44","你学的什么专业呀","文本"],["c","11-30 15:44","咱们这个是封闭式管理三个月是嘛","文本"],["c","11-30 15:44","一共五年","文本"],["s","11-30 15:45","身高体重多少呀","文本"],["c","11-30 15:45","有一些","文本"],["c","11-30 15:45","有","文本"],["s","11-30 15:45","不","文本"],["s","11-30 15:45","你平常有训练部","文本"],["c","11-30 15:47","好的","文本"],["s","11-30 15:47","[调皮]","文本"],["c","11-30 15:47","身高 183 体重 85kg","文本"],["s","11-30 15:47","我看的你想提升 我从事了6年的健身教练 我可以给你点建议 可以参考参考","文本"],["c","11-30 15:48","最近","文本"],["c","11-30 15:48","这是我去年体脂偏低的时候拍的","文本"],["c","11-30 15:48","[视频]","文本"],["c","11-30 15:48","就是平时学习都是网上碎片化的知识","文本"],["s","11-30 15:48","平常有拍照记录不","文本"],["c","11-30 15:48","练了快三年","文本"],["s","11-30 15:48","哇 你个挺高的","文本"],["c","11-30 15:49","没怎么拍","文本"],["c","11-30 15:51","大五实习","文本"],["s","11-30 15:51","你们毕业了要去实习吧","文本"],["s","11-30 15:51","哇 还是不错的","文本"],["s","11-30 15:52","-你学的中医哪方面的","文本"],["s","11-30 15:52","撤回了一条消息","文本"],["c","11-30 15:52","到时候实习的时候应该有时间","文本"],["c","11-30 15:52","明年六月开始","文本"],["s","11-30 15:53","那你还有时间出系统的提升呀","文本"],["s","11-30 15:53","哦哦 明白","文本"],["c","11-30 15:53","都会涉及","文本"],["c","11-30 15:53","我们考研的时候细分现在学的比较笼统","文本"],["c","11-30 15:54","寒假有两个月但是不够","文本"],["c","11-30 15:54","所以我想提前了解一下，对比一下到时候看情况","文本"],["s","11-30 15:55","长沙 南京 成都 广州","文本"],["s","11-30 15:55","我们四个校区随意选","文本"],["c","11-30 15:55","那可以","文本"],["s","11-30 15:55","寒假两个月 暑假一个月","文本"],["s","11-30 15:55","我们 可以分阶段学习","文本"],["c","11-30 15:56","奥奥","文本"],["s","11-30 15:57","之后学了 有从事这方面的打算不","文本"],["s","11-30 15:58","做个自由的教练","文本"],["s","11-30 15:58","可以的","文本"],["s","11-30 15:58","哈哈哈","文本"],["c","11-30 15:58","[表情]","文本"],["c","11-30 15:58","但是知识储备够了没准可以发展成副业","文本"],["c","11-30 15:58","目前没有","文本"],["c","11-30 15:59","好的","文本"],["s","11-30 15:59","你先瞅瞅","文本"],["s","11-30 15:59","这是我们的课程内容","文本"],["s","11-30 15:59","[小程序]","文本"],["c","11-30 15:59","是的","文本"],["s","11-30 15:59","[表情]","文本"],["s","11-30 16:02","[图片]","文本"],["s","11-30 16:02","[图片]","文本"],["s","11-30 16:02","[图片]","文本"],["s","11-30 16:02","[图片]","文本"],["s","11-30 16:03","是的","文本"],["c","11-30 16:03","这个就是可以拆阶段来学是嘛","文本"],["s","11-30 16:03","这是三个月系统学习的内容  我们主要是分为四个阶段的","文本"],["c","11-30 16:04","嗯嗯","文本"],["c","11-30 16:05","哈尔滨","文本"],["s","11-30 16:05","呀","文本"],["s","11-30 16:05","你目前在哪个城市","文本"],["c","11-30 16:05","没有","文本"],["s","11-30 16:05","证书这块有了解过不","文本"],["c","11-30 16:05","是的","文本"],["s","11-30 16:05","咱平常是在健身房训练不","文本"],["s","11-30 16:06","目前主流的证书是：新国职、NASM/ACSM、ACE；\n含金量排序：ACE＞ACSM/NASM＞新国职；\n你可以理解为：新国职是本科文凭，ACE、ACSM/NASM是研究生文凭。","文本"],["s","11-30 16:06","这样我可以介绍适合你的证书这块","文本"],["s","11-30 16:07","可以选着新国职","文本"],["s","11-30 16:08","[小程序]","文本"],["c","11-30 16:08","新国职更容易些是吧","文本"],["s","11-30 16:09","你可以先瞅瞅","文本"],["s","11-30 16:09","这个是所有证书的介绍","文本"],["s","11-30 16:09","[小程序]","文本"],["s","11-30 16:09","新国职是国内的认可度比较高的","文本"],["c","11-30 16:10","咱们学习的内容是这个考证书里都会涉及到的吗","文本"],["c","11-30 16:11","奥奥","文本"],["s","11-30 16:11","我们所有学的东西都会围绕证书进行培训","文本"],["s","11-30 16:11","会","文本"],["s","11-30 16:12","现在来讲 证书 分为 ：国内证书:新国职\n                                国际证书：NASM ACE ACSM","文本"],["c","11-30 16:13","好的","文本"],["s","11-30 16:13","[呲牙]","文本"],["s","11-30 16:13","如果之后没有想系统从事这个的话新国职就够用了","文本"],["c","11-30 16:14","客户","文本"],["s","11-30 16:14","同学 你怎么称呼呀","文本"],["s","11-30 16:15","我发几个上课视频你瞅瞅","文本"],["c","11-30 16:15","[表情]","文本"],["s","11-30 16:15","老师","文本"],["s","11-30 16:16","你先瞅瞅 这种你能接受不","文本"],["s","11-30 16:16","https://weixin.qq.com/sph/A2JKwxYtir","文本"],["s","11-30 16:16","https://weixin.qq.com/sph/AEwAxyLOK5","文本"],["s","11-30 16:16","https://weixin.qq.com/sph/Am0ykwBRjK","文本"],["c","11-30 16:18","是吧","文本"],["c","11-30 16:18","就是上课加训练","文本"],["c","11-30 16:19","可以","文本"],["s","11-30 16:19","是的","文本"],["c","11-30 16:20","可以","文本"],["s","11-30 16:20","你先看看","文本"],["s","11-30 16:20","[小程序]","文本"],["s","11-30 16:22","这是我们的价格表你先瞅瞅","文本"],["s","11-30 16:22","[图片]","文本"],["s","11-30 16:25","也可以呀","文本"],["c","11-30 16:25","ace 更适合我是吧","文本"],["c","11-30 16:26","奥奥","文本"],["s","11-30 16:26","偏向与沟通这个板块","文本"],["s","11-30 16:26","ACE偏向于心理学","文本"],["s","11-30 16:32","对于你之后做医生来讲也有一个帮助 可以跟患者更好的沟通交流","文本"],["c","11-30 16:33","奥奥","文本"],["s","11-30 16:33","是的","文本"],["c","11-30 16:33","最开始说的新国职是第二个吗","文本"],["s","11-30 16:35","这是ACE的证书详细介绍跟课程相关","文本"],["s","11-30 16:35","[小程序]","文本"],["c","11-30 16:49","明年一月份","文本"],["s","11-30 16:49","客户，那你什么时候有时间出来学习呢","文本"],["c","11-30 16:51","没问题","文本"],["s","11-30 16:51","到时候过来学习需要家里支持不","文本"],["c","11-30 16:51","是的","文本"],["s","11-30 16:51","一月份放寒假呀","文本"],["s","11-30 16:54","我们现在有一个预定的优惠活动","文本"],["s","11-30 16:55","[文件]","文本"],["s","11-30 16:59","也就是26.1月份，是不","文本"],["s","11-30 17:00","好的","文本"],["c","11-30 17:00","我妈去上海出差了等她回来我和她说一下","文本"],["c","11-30 17:00","27","文本"],["s","11-30 17:01","撤回了一条消息","文本"],["s","11-30 17:02","客户 如果到时候方便 我可以视频线上给你妈妈 介绍一下看看","文本"],["c","11-30 17:03","[呲牙]","文本"],["c","11-30 17:03","她当时有同事的女儿去广州参加的应该没什么问题，主要是时间我看看能不能挤出来","文本"],["c","11-30 17:05","好的","文本"],["s","11-30 17:05","我们广州，南京，成都，长沙，都有校区的[呲牙]","文本"],["s","11-30 17:05","是可以分阶段学习的，两年内还可以免费复训一次，并且赠送9个月的进阶课程","文本"],["s","11-30 17:10","从医挺好的呀","文本"],["c","11-30 17:10","我家就我自己[流泪]","文本"],["c","11-30 17:10","no","文本"],["s","11-30 17:10","你妈妈也是医生不","文本"],["c","11-30 17:11","[呲牙][呲牙]","文本"],["s","11-30 17:11","后面慢慢就好了","文本"],["s","11-30 17:11","刚开挺累的 挺苦的","文本"],["c","11-30 17:11","[呲牙][呲牙]","文本"],["c","11-30 17:11","奥奥","文本"],["s","11-30 17:11","我之前也是跟医院打交道的","文本"],["c","11-30 17:13","三四天吧","文本"],["s","11-30 17:13","那你妈妈要出差多久呀","文本"],["s","11-30 17:14","是我们体德的导师录制的","文本"],["s","11-30 17:14","这段时间我发一个线上视频给你瞅瞅","文本"],["c","11-30 17:14","三四天到家","文本"],["s","11-30 17:14","呀","文本"],["s","11-30 17:14","什么时候回","文本"],["s","11-30 17:15","这个是可观看一个月健身进阶课\n\n体德福利-健身进阶课：https://vhb1v.xetslk.com/s/soIim","文本"],["s","11-30 17:20","学习主要是想系统增肌不","文本"],["c","11-30 17:21","主要想改善一下体态问题，就是在增肌过程中可能给关节或者脊柱造成的负荷太大了","文本"],["s","11-30 17:23","[图片]","文本"],["s","11-30 17:23","[图片]","文本"],["s","11-30 17:23","[图片]","文本"],["s","11-30 17:23","我们在学习的过程中老师会讲 体态纠正这个板块","文本"],["s","11-30 17:24","我发了些学员的效果 三个月的 你可先瞅瞅","文本"],["s","11-30 17:25","[图片]","文本"],["s","12-01 13:32","里面讲的也详细 你可以先瞅瞅","文本"],["s","12-01 13:32","客户 最近可以看看线上视频","文本"],["c","12-01 15:12","ok","文本"],["c","12-02 09:56","你好，我把你推给我妈妈你们聊","文本"],["c","12-02 09:57","[表情]","文本"],["s","12-02 09:57","好的 可以","文本"],["c","12-02 10:16","一月二号","文本"],["s","12-02 10:16","你什么时候放寒假呀","文本"],["s","12-02 10:43","你想去哪个城市呀","文本"],["s","12-02 10:44","你妈妈想着让你一次性学完","文本"],["c","12-02 10:44","成都或者广州都可以","文本"],["c","12-02 10:45","我也想一次性学完但是近一年没有时间","文本"],["s","12-02 10:46","[语音]","文本"],["s","12-02 10:47","[语音]","文本"],["c","12-02 10:47","[表情]","文本"],["c","12-02 10:47","我们还有期末考试十二月底所以不太行","文本"],["s","12-02 10:48","你看可以不","文本"],["s","12-02 10:48","那就成都1月6号的班级","文本"],["c","12-02 10:48","是滴","文本"],["s","12-02 10:49","学业为重","文本"],["s","12-02 10:49","好的","文本"],["c","12-02 10:49","我想下","文本"],["s","12-02 10:50","[语音]","文本"],["s","12-02 10:50","不同的价格对应不同的证书，课程都是一样的\n以上价格包含\n➕三个月438节课系统培训\n（超同类学校一百节课左右）\n➕考证报名费\n➕考证专项培训费\n➕国际认证免费补考\n（体德学生特殊权益）\n➕所有学杂费\n➕三个月饮食打卡指导\n➕九个月线上课程\n➕保姆式就业推荐\n➕两年内免费复训一次\n➕十天内无理由学费退款权益","文本"],["s","12-02 10:50","[语音]","文本"],["s","12-02 10:54","我们可以分阶段学习","文本"],["s","12-02 12:04","客户，你妈妈这边意思偏向于成都1月份的班级，你看你这边可以不","文本"],["s","12-02 12:09","过年会放假","文本"],["c","12-02 12:09","咱们一月六号开中间有假期吗","文本"],["s","12-02 12:10","过年会放11天或者12天吧","文本"],["c","12-02 12:13","四月中旬","文本"],["c","12-02 12:13","几号结束四月份吗","文本"],["s","12-02 12:29","五一之前会结束","文本"],["s","12-02 12:29","4月底的样子","文本"],["c","12-02 12:31","能学完两个板块吗","文本"],["c","12-02 12:31","那比如说我学到开学3月份左右，是不是学不到一半？","文本"],["s","12-02 12:32","[图片]","文本"],["c","12-02 12:32","可以","文本"],["s","12-02 12:32","可以的","文本"],["c","12-02 12:33","行","文本"],["s","12-02 12:33","差不多只能学完这两个板块","文本"],["s","12-02 12:33","[图片]","文本"],["s","12-02 12:34","2个板块的话要学到3月中的样子","文本"],["s","12-02 12:34","如果是广州12.16号的话，3.28号可以全部学完","文本"],["s","12-02 12:35","那就1月份成都","文本"],["s","12-02 12:35","好","文本"],["c","12-02 12:35","不行，那个广州的去不了，得要考试","文本"],["s","12-02 12:36","那你跟你妈妈说声，我就先预定1.6号成都名额","文本"],["c","12-02 12:36","可以","文本"],["s","12-02 12:37","你先看看，这些有的话就不能入学，禁忌症","文本"],["s","12-02 12:37","[图片]","文本"],["c","12-02 12:38","没有","文本"],["s","12-02 12:39","姓名➕电话","文本"],["s","12-02 12:39","[图片]","文本"],["s","12-02 12:40","你跟你妈妈先说声","文本"],["s","12-02 12:44","[图片]","文本"],["s","12-02 12:44","[图片]","文本"],["s","12-02 14:21","这是器械已经到位了","文本"],["c","12-02 16:21","客户 13900000000","文本"],["c","12-02 16:22","下午没课健身去了","文本"],["c","12-02 16:22","没问题","文本"],["c","12-02 16:22","可以","文本"],["s","12-02 16:22","你是刚下课吧","文本"],["c","12-02 16:22","en","文本"],["s","12-02 16:22","这个可以不","文本"],["s","12-02 16:22","学完2个阶段需要到 3.5号额","文本"],["s","12-02 16:23","明年大五毕业的话，实习的时候再来学习后面两个阶段不","文本"],["s","12-02 16:24","你方便电话沟通不","文本"],["c","12-02 16:27","吃个饭","文本"],["c","12-02 16:27","等一会","文本"],["s","12-02 16:30","你觉得可以没问题就行","文本"],["s","12-02 16:30","这个没问题就行 我也比较担心你后面的学习","文本"],["c","12-02 16:30","是的","文本"],["s","12-02 16:31","包含在内的","文本"],["s","12-02 16:31","到时候我会给你线上视频课程","文本"],["s","12-02 16:32","[语音]","文本"],["s","12-02 16:33","[语音]","文本"],["c","12-02 16:41","[语音]","文本"],["c","12-02 16:42","[语音]","文本"],["s","12-02 16:43","嗯嗯 我知道了 到时候学习周期可以适当的给你延长","文本"],["s","12-02 16:45","能基本解决你的训练和饮食问题","文本"],["c","12-02 16:45","是滴","文本"],["s","12-02 16:45","学完前两个阶段","文本"],["s","12-02 16:45","当然尽早学习完是最好哈，哈哈","文本"],["c","12-02 16:45","好的","文本"],["s","12-02 16:46","哈哈哈，理解","文本"],["c","12-02 16:46","他比较忙","文本"],["c","12-02 16:46","没事刚才我俩聊了没问题","文本"],["c","12-02 16:46","可以","文本"],["s","12-02 16:46","5号结束","文本"],["s","12-02 16:46","对的","文本"],["s","12-02 16:46","我看妈妈没回我，毕竟如果来学习到时候还是要耽误一周开学的时间，你看要不要再跟妈妈说一声","文本"],["c","12-02 16:46","ok","文本"],["c","12-02 16:46","[语音]","文本"],["c","12-02 16:47","ok","文本"],["s","12-02 16:47","那我给你生成预定二维码了哈","文本"],["s","12-02 16:47","[偷笑]妈妈挺开明宠你的","文本"],["s","12-02 16:52","证书的话是ACE","文本"],["s","12-02 16:55","[图片]","文本"],["s","12-02 16:56","付完后截图给我","文本"],["c","12-02 16:58","咱那个宿舍还有单人的吗","文本"],["s","12-02 16:58","好的","文本"],["c","12-02 16:58","[图片]","文本"],["s","12-02 16:59","不一定 到时候会收集住宿信息表 大概率是双人间","文本"],["c","12-02 17:00","o 练的胸","文本"],["s","12-02 17:00","今天去练啥呀","文本"],["c","12-02 17:00","哦哦","文本"],["s","12-02 17:02","我明天找我们教务申请线上课程 发给你学习一下","文本"],["s","12-02 17:03","防止拉伤","文本"],["s","12-02 17:03","天气冷 热身久点","文本"],["s","12-02 17:03","这是详细内容 明天给你","文本"],["s","12-02 17:03","[小程序]","文本"],["s","12-02 17:03","[图片]","文本"],["s","12-02 17:04","[表情]","文本"],["s","12-02 17:04","明天就可以免费观看","文本"],["c","12-02 17:04","好的","文本"],["s","12-02 17:04","受伤","文本"],["c","12-02 17:05","[表情]","文本"],["c","12-03 09:26","现在就行","文本"],["s","12-03 09:26","你看你什么时候 有时间我跟你电话沟通一下","文本"],["c","12-03 15:30","咱们去复训的话和第一次去的待遇都是一样的吗","文本"],["s","12-03 16:02","都一模一样","文本"],["s","12-03 16:02","都一样","文本"],["s","12-03 16:10","统一分配","文本"],["s","12-03 16:10","是分配","文本"],["c","12-03 16:10","咱们宿舍到时候是抽吗","文本"],["s","12-03 16:11","因为想要单间的太多的","文本"],["s","12-03 16:11","对","文本"],["c","12-03 16:11","是不","文本"],["c","12-03 16:11","可以填一个人但是不一定分到","文本"],["s","12-03 16:11","会收集信息表，","文本"],["s","12-03 17:10","不是因为要的太多不给你分哈，是因为上一批的学长也有预定了的，先后顺序嘛，有单间的话我肯定给你安排哈","文本"],["c","12-03 17:11","没事儿，要是实在没有的话，等28年办也行，28年就空下来了，正好也能学完","文本"],["c","12-03 17:12","[表情]","文本"],["c","12-03 17:12","没事理解","文本"],["s","12-03 17:12","刚话没有说全，今天有点身体不舒服，怕你误会","文本"],["c","12-03 17:13","[呲牙]","文本"],["c","12-03 17:13","咕咕嘎嘎","文本"],["s","12-03 17:13","你很喜欢这个表情包额","文本"],["c","12-03 17:14","下雪了","文本"],["c","12-03 17:14","是的","文本"],["s","12-03 17:14","东北下雪了吧","文本"],["s","12-03 17:14","在上课吗？","文本"],["s","12-03 17:16","[捂脸][捂脸][捂脸][捂脸]","文本"],["s","12-03 17:16","虚的狠","文本"],["s","12-03 17:16","来了，给我把把脉","文本"],["c","12-03 17:16","是的","文本"],["s","12-03 17:16","是不","文本"],["s","12-03 17:16","中医主要，望闻问切吧","文本"],["s","12-03 17:17","等会去医院看看","文本"],["s","12-03 17:17","今天头晕吐了4次了，肚子咕噜咕噜的就吃了消炎药","文本"],["c","12-03 17:17","哈哈哈哈","文本"],["c","12-03 17:17","可以","文本"],["s","12-03 17:18","前几天腰有问题才拍了CT","文本"],["c","12-03 17:18","拍个 ct","文本"],["c","12-03 17:19","可能是脊柱引起的","文本"],["s","12-03 17:19","我给你瞅瞅","文本"],["c","12-03 17:19","腰和脊柱关系还挺大","文本"],["s","12-03 17:19","我的脊柱真的有问题","文本"],["c","12-03 17:19","恶心","文本"],["c","12-03 17:19","脊柱有问题会头晕","文本"],["s","12-03 17:19","感觉我一身的毛病","文本"],["s","12-03 17:20","反正每天都腰痛","文本"],["s","12-03 17:20","建议我住院，我拒绝了","文本"],["s","12-03 17:20","[图片]","文本"],["c","12-03 17:21","靠近胸椎还没啥事腰三四五到骶骨都突出","文本"],["c","12-03 17:21","那就是这引起的","文本"],["s","12-03 17:21","今天是呕吐，头晕，身上也疼[大哭]","文本"],["s","12-03 17:22","坐着就腰痛","文本"],["s","12-03 17:22","[撇嘴]","文本"],["s","12-03 17:22","我是不是废了","文本"],["s","12-03 17:23","现在半边的屁股都是疼的","文本"],["c","12-03 17:23","腰大肌间隙腔隙应该没太大问题","文本"],["c","12-03 17:23","我觉得有个好的正骨的问题不大","文本"],["s","12-03 17:24","躺着有麻但不疼","文本"],["c","12-03 17:24","疼之前应该还经常麻","文本"],["c","12-03 17:24","就屁股疼","文本"],["c","12-03 17:24","连着骶骨了","文本"],["s","12-03 17:25","是气味飘出来了","文本"],["s","12-03 17:25","家里在做饭，闻着蒜苗这些，有点想吐","文本"],["c","12-03 17:26","快去医院瞅瞅","文本"],["s","12-03 17:27","我现在额头的感觉就像被别人拍了一砖头","文本"],["s","12-03 17:27","晚点，去看看，","文本"],["s","12-03 17:27","拍了CT挂骨科就住院","文本"],["c","12-03 17:28","[流泪]","文本"],["c","12-03 17:28","一般从下到上一条线都会影响到的","文本"],["s","12-03 17:29","去了估计就要打针了","文本"],["s","12-03 17:29","等会去看看，因为没劲，等家里人回来了去急诊瞅瞅","文本"],["c","12-03 17:30","忙也休息一下吧身体重要","文本"],["s","12-10 09:58","客户 你睡觉很困难呀","文本"],["s","12-10 09:59","你妈妈很担心你这个问题","文本"],["s","12-10 09:59","哦哦看了医生不","文本"],["c","12-10 09:59","之前睡不着","文本"],["c","12-10 09:59","现在好了","文本"],["c","12-10 10:00","是的","文本"],["s","12-10 10:00","你在学校读书是在外面租房子不","文本"],["c","12-10 10:00","没啥事","文本"],["c","12-10 10:00","看了","文本"],["s","12-10 10:01","哦哦 有单间 我肯定会给你安排 现在是没有 我也会给你匹配好点的室友","文本"],["s","12-10 10:02","你现在有疼痛不","文本"],["c","12-10 10:02","好的","文本"],["c","12-10 10:02","我当时卧推 90 五乘五做组现在还没恢复好[流泪]","文本"],["c","12-10 10:03","哈哈哈","文本"],["c","12-10 10:03","要不就一百做组了[呲牙]","文本"],["s","12-10 10:03","哦哦好的","文本"],["c","12-10 10:03","就是当时睡眠不好感觉耽误了三个月","文本"],["c","12-10 10:03","没","文本"],["c","12-10 10:04","好的","文本"],["c","12-10 10:04","没有疼痛","文本"],["s","12-10 10:04","现在悠着点哈哈","文本"],["s","12-10 10:04","吓死我了 如果现在有疼痛就没有办法入学的","文本"],["s","12-10 10:06","回家休息一下 5号来成都","文本"],["c","12-10 10:06","二号","文本"],["s","12-10 10:06","你几号放寒假","文本"],["s","12-10 10:08","啊 为什么","文本"],["c","12-10 10:08","回不了家直接去啦[流泪]","文本"],["s","12-10 10:09","明白","文本"],["s","12-10 10:09","哈哈哈","文本"],["c","12-10 10:09","太折腾了时间来不及[呲牙]","文本"],["s","12-10 10:10","到时候可以好好玩玩","文本"],["s","12-10 10:10","学校会安排大巴 去市区的","文本"],["s","12-10 10:10","到时候去了成都  周末可以去市里转转","文本"],["c","12-10 10:11","到时候到哪个机场离咱们近点","文本"],["c","12-10 10:11","可以","文本"],["s","12-10 10:11","[表情]","文本"],["c","12-10 10:12","ok","文本"],["s","12-10 10:12","你妈妈今天问我了","文本"],["s","12-10 10:12","天府机场接机","文本"],["s","12-10 10:13","我问领导 到时候会有接机的","文本"]],"marks":{"c1":[[33,1],[38,1],[43,1],[44,2],[120,1],[123,1],[130,1],[133,2],[168,1],[174,1],[176,1],[182,2],[191,2],[212,2],[213,1],[260,2],[264,1],[266,2]]},"tags":{"c1":{"44":["2"],"133":["2"],"182":["2"],"191":["2"],"212":["2"],"260":["2"],"266":["2"]}}},"客户·跟家里商量好了":{"n":207,"m":[["c","10-15 19:14","还要麻烦老师给我讲解一下","文本"],["c","10-15 19:14","刘客户","文本"],["s","10-15 19:14","你好，我是体德学院的老师，怎么称呼啊[呲牙]","文本"],["s","10-15 19:15","三个月培训➕练体型➕学专业➕考证书➕推荐就业，从入学到上岗，一站式服务","文本"],["s","10-15 19:15","以上价格包含\n➕三个月438节课系统培训\n（超同类学校一百节课左右）\n➕考证报名费\n➕考证专项培训费\n➕国际认证免费补考\n（体德学生特殊权益）\n➕所有学杂费\n➕三个月饮食打卡指导\n➕九个月线上课程\n➕保姆式就业推荐\n➕两年内免费复训","文本"],["s","10-15 19:15","[图片]","文本"],["s","10-15 19:15","[图片]","文本"],["s","10-15 19:15","[图片]","文本"],["s","10-15 19:15","好的，客户，我把课程费用发给你看看先","文本"],["s","10-15 19:16","后面三个是国际证书","文本"],["s","10-15 19:16","“客户：[图片]” ↪ 第二个是国内含金量最高的证书，新国职","文本"],["s","10-15 19:17","可以，第二个是选择最多的","文本"],["c","10-15 19:17","我也算有点基础，想看看能不能培训一下在考个证","文本"],["c","10-15 19:17","好的老师，我想问一下，我明年年后三月份能报名嘛，我现在还在上班。可以的我一开始就准备第二个","文本"],["c","10-15 19:18","173 68kg 徒手瞎练几年，健身房半年多","文本"],["s","10-15 19:18","“客户：好的老师，我想问一下，我明年年后三月份能报名嘛，我现在还在上班。可以的我一开始就准备第二个” ↪ 三月份就是年后了","文本"],["s","10-15 19:18","你的身高体重多少？训练多久了","文本"],["s","10-15 19:19","有照片吗","文本"],["c","10-15 19:19","很低了","文本"],["s","10-15 19:19","徒手能练几年，还是很厉害的","文本"],["s","10-15 19:19","身高体重很匀称，你体脂率比较低吧","文本"],["s","10-15 19:20","一般练徒手的都很牛逼[破涕为笑]","文本"],["c","10-15 19:20","现在阶段就想去学习。差不多了老师","文本"],["s","10-15 19:20","这体型可以啊，体脂率10以下了吧[呲牙]","文本"],["c","10-15 19:20","今天的","文本"],["c","10-15 19:20","[图片]","文本"],["s","10-15 19:21","那到时候可以上台比个赛啊，体德会给校内的学生组织人生第一赛[呲牙]","文本"],["c","10-15 19:21","[呲牙]","文本"],["c","10-15 19:21","没减干净，再多减几次就好了，我想去学习一下","文本"],["s","10-15 19:22","还有食宿情况，我一并发给你看一下","文本"],["s","10-15 19:22","这是南京校区的开班时间","文本"],["s","10-15 19:22","[图片]","文本"],["c","10-15 19:22","那种","文本"],["c","10-15 19:22","几月几月开课","文本"],["c","10-15 19:22","老师开课有时间限制嘛，可以的老师","文本"],["s","10-15 19:23","28号的班能赶得上不[呲牙]","文本"],["s","10-15 19:23","https://channels.weixin.qq.com/finder-preview/pages/feed?eid=export/UzFfAgtgekIEAQAAAAAAIfUxuxasggAAAAstQy6ubaLX4KHWvLEZgBPE8oBkKXshKbuPzNPgMIIoGVuLd3_KY3u3pS9Y4oav&token=0&is_fallback=1","文本"],["s","10-15 19:23","[聊天记录]","文本"],["s","10-15 19:24","那你现在是还没提离职对吧","文本"],["c","10-15 19:24","我能赶上","文本"],["c","10-15 19:24","最早11月25号","文本"],["c","10-15 19:24","老师我这个离职要一个月正式工。","文本"],["c","10-15 19:25","[呲牙]也是牛马","文本"],["c","10-15 19:25","在厂里，干活","文本"],["s","10-15 19:25","“客户：没，我20几号打离职，正好赶上11月25号” ↪ 明白了","文本"],["c","10-15 19:25","没，我20几号打离职，正好赶上11月25号","文本"],["s","10-15 19:25","你现在是做什么工作啊[呲牙]","文本"],["s","10-15 19:25","可以的","文本"],["c","10-15 19:26","我天天都去健身，休息日有氧练腹。","文本"],["s","10-15 19:26","[表情]","文本"],["s","10-15 19:26","在厂里上班，能把体型练成这个样子，你是真的很牛逼了，也是真的喜欢","文本"],["c","10-15 19:27","左手腕受过伤","文本"],["c","10-15 19:27","有人一起才有点动力。我天天看健身视频，但是解剖学看了眼花，还是得老师教","文本"],["s","10-15 19:27","你关节肌肉有没有受过伤啊","文本"],["s","10-15 19:27","“客户：我觉得我这个不合理，但是我自己一个人真的只能在网上找点碎片化知识” ↪ 是的，没有经过系统学习，就只能在网上看一点碎片化的知识","文本"],["c","10-15 19:27","我觉得我这个不合理，但是我自己一个人真的只能在网上找点碎片化知识","文本"],["s","10-15 19:28","“客户：有人一起才有点动力。我天天看健身视频，但是解剖学看了眼花，还是得老师教” ↪ 是的，如果说自己看书就能看明白的话，就不需要老师了[破涕为笑]","文本"],["c","10-15 19:28","我能不带护腕基本上就不带，增强一下腕关节","文本"],["s","10-15 19:28","那还行，你这问题不算严重","文本"],["c","10-15 19:28","别的还好","文本"],["c","10-15 19:28","习惯性脱位༎ຶ‿༎ຶ","文本"],["c","10-15 19:29","肾结石算不算，现在应该没了","文本"],["s","10-15 19:29","你看一下以上情况有没有","文本"],["c","10-15 19:29","[表情]","文本"],["s","10-15 19:29","[图片]","文本"],["c","10-15 19:29","对的，专业的东西交给专业的人去做","文本"],["s","10-15 19:29","“客户：我能不带护腕基本上就不带，增强一下腕关节” ↪ 可以，到时候可以问一下老师，你这个问题怎么解决比较好","文本"],["s","10-15 19:30","学历如果太低的话，可能学理论会比较吃力。你大专没什么问题","文本"],["s","10-15 19:30","那没问题","文本"],["c","10-15 19:30","[捂脸]","文本"],["c","10-15 19:30","大专","文本"],["s","10-15 19:30","你是什么学历啊","文本"],["s","10-15 19:30","那可以","文本"],["s","10-15 19:30","“客户：肾结石算不算，现在应该没了” ↪ 不算","文本"],["c","10-15 19:30","没问题","文本"],["s","10-15 19:31","这是报名流程，500的定金预定班次，定金  ，剩余费用开学补齐，为了保证教学质量，每班名额有限，学位需要提前1-2个月预定哦，名额满了就不招了","文本"],["s","10-15 19:31","[图片]","文本"],["c","10-15 19:31","直接去地点，还是","文本"],["c","10-15 19:31","行的老师，那我11月20几号，怎么联系","文本"],["c","10-15 19:32","但是说明年，我晚上在跟家里说一声就行","文本"],["c","10-15 19:32","说了","文本"],["s","10-15 19:32","你来学习跟家里都说了吧","文本"],["s","10-15 19:33","然后入学前还要去做个体检","文本"],["c","10-15 19:33","可以","文本"],["s","10-15 19:33","“客户：但是说明年，我晚上在跟家里说一声就行” ↪ 可以啊，你今天晚上跟家里人说好了，就可以把班次定下来了","文本"],["s","10-15 19:33","[图片]","文本"],["s","10-15 19:33","可以的，你预定好班次以后，我可以帮你开通这个线上课，提前学习，到时候过来上手也快","文本"],["s","10-15 19:34","[表情]","文本"],["c","10-15 19:34","[表情]","文本"],["s","10-15 19:34","半年内的都可以","文本"],["c","10-15 19:34","体检一个月之内都可以吧","文本"],["c","10-15 19:35","您说","文本"],["c","10-15 19:35","您是老师","文本"],["c","10-15 19:35","好的","文本"],["s","10-15 19:35","就业方面跟你说一下吧，家里肯定是比较关心就业的","文本"],["s","10-15 19:36","全国有上千家就业合作单位，提前两个星期了解学生的就业意向城市，在综合从薪资待遇，品牌理念，发展前景，员工福利及职业规划各方面去评估，挑选出3-5家符合我们要求的就业单位安排给你自己，定时定月回访你的就业情况","文本"],["s","10-15 19:36","就业方面是保姆式就业推荐服务，\n课程的第四阶段，就业老师就会开始收集学员就业意向和需求，先筛选一遍匹配的单位，\n再让学生从中选择，就业老师帮助约面试，学生就业基本不用自己操心。\n（学校提供指导修改简历，有专业摄影拍摄照片这些。）","文本"],["s","10-15 19:36","[图片]","文本"],["s","10-15 19:36","[图片]","文本"],["s","10-15 19:36","[图片]","文本"],["s","10-15 19:37","这是部分学生的薪资情况","文本"],["c","10-15 19:37","可以的","文本"],["s","10-15 19:37","[图片]","文本"],["s","10-15 19:37","[图片]","文本"],["s","10-15 19:37","[图片]","文本"],["s","10-15 19:37","[图片]","文本"],["s","10-15 19:38","如果你想在南京工作的话，可以了解一下和体德同一集团的健萌[呲牙]","文本"],["c","10-15 19:38","可以的老师","文本"],["s","10-15 19:38","“客户：您是老师” ↪ 哈哈，在你入学之前，还是把所有东西给你讲清楚[呲牙]","文本"],["s","10-15 19:39","[图片]","文本"],["s","10-15 19:39","[图片]","文本"],["s","10-15 19:39","[图片]","文本"],["s","10-15 19:39","[图片]","文本"],["s","10-15 19:40","过完年以后回来继续学","文本"],["s","10-15 19:40","中间会过年，过年会放假，法定的节假日都会休息","文本"],["c","10-15 19:40","老师我问一下11月25号，三个月是怎么上的，上到过年还是","文本"],["s","10-15 19:41","[表情]","文本"],["c","10-15 19:41","[表情]","文本"],["c","10-15 19:42","我晚上打电话跟家里说一声","文本"],["c","10-15 19:42","OK的","文本"],["s","10-15 19:42","那就等你跟家里沟通完，没问题的话，我们明天就把班次定下来[嘿哈][嘿哈]","文本"],["s","10-15 19:43","3月份来学的话，学到六七月份，上个四五个月的班，又到过年了","文本"],["s","10-15 19:43","okok","文本"],["s","10-15 19:43","11月差不多3月份学完，年后的话是健身旺季，好就业","文本"],["c","10-15 19:44","我先学习一下","文本"],["c","10-15 19:44","老师我先20几号打离职看看，我现在岗位很少人干得了，开机器的。我怕他不放人。要是这边离职不给批我就12月16号去学习。但我先交定金","文本"],["c","10-15 19:45","我想","文本"],["c","10-15 19:45","我先早点去","文本"],["c","10-15 19:45","最坏的结果12月多","文本"],["s","10-15 19:45","没问题的[呲牙]","文本"],["s","10-15 19:45","这个可以的，时间安排不过来，可以延期","文本"],["c","10-15 19:45","[呲牙]","文本"],["c","10-15 19:45","所以就麻烦老师了","文本"],["c","10-15 19:46","[表情]","文本"],["s","10-15 19:46","那你确定的话，你这两天就可以提了","文本"],["c","10-15 19:46","美埃净化器，秣陵这边","文本"],["c","10-15 19:46","因为开这机器太麻烦了，要学习太多了","文本"],["s","10-15 19:46","提前一个月提离职还不通过啊[破涕为笑]","文本"],["s","10-15 19:47","你跟家里说好了，其实就可以跟公司说了","文本"],["s","10-15 19:47","等你晚上先跟家里说一下先[呲牙]","文本"],["c","10-15 19:47","可以的专业","文本"],["s","10-15 19:47","我们都是公司收款，个人不收款的[呲牙]","文本"],["s","10-15 19:47","我到时候发公司收款码给你就可以了","文本"],["c","10-15 19:47","老师定金我是怎么交","文本"],["c","10-15 19:48","是的","文本"],["s","10-15 19:48","好滴","文本"],["s","10-15 19:48","[破涕为笑][破涕为笑]","文本"],["s","10-15 19:48","越早说，通过的概率也会更高","文本"],["c","10-15 19:48","等会就说","文本"],["s","10-15 19:49","嗯嗯，那我明天跟你确定[呲牙][呲牙]","文本"],["c","10-15 19:50","OK，麻烦了老师","文本"],["s","10-15 19:51","[表情]","文本"],["c","10-16 11:59","老师我跟家里商量好了，家里让我干到12月再去[捂脸]，我这边也没批。老师我还是报名12月16号的班吧，麻烦了老师我预定一下","文本"],["c","10-16 12:01","[OK]","文本"],["s","10-16 12:01","可以的，那先预定南京校区12.16号的班次[呲牙]","文本"],["s","10-16 12:02","付完截图给我哈","文本"],["s","10-16 12:02","[图片]","文本"],["s","10-16 12:08","好滴，收到啦[嘿哈][嘿哈]","文本"],["c","10-16 12:08","[图片]","文本"],["s","10-16 12:09","到时候过来上手更快","文本"],["s","10-16 12:09","有时间可以看看，先预习预习[呲牙]","文本"],["s","10-16 12:09","你可以扫码领取线上课噢","文本"],["s","10-16 12:09","[图片]","文本"],["c","10-16 12:09","[表情]","文本"],["c","10-16 12:10","没问题的，那老师我提前几天去","文本"],["s","10-16 12:10","有问题随时联系[呲牙]","文本"],["s","10-16 12:10","[表情]","文本"],["c","10-16 12:10","我晚上每天学习","文本"],["c","10-16 12:10","好的老师","文本"],["s","10-16 12:11","[表情]","文本"],["c","10-16 12:11","OK","文本"],["s","10-16 12:11","可以的","文本"],["c","10-16 12:11","OK那我14号去","文本"],["s","10-16 12:11","告诉你入学和住宿的安排","文本"],["s","10-16 12:11","我到时候会提前联系你的","文本"],["s","10-16 12:11","提前1-2天到校就可以","文本"],["c","10-16 12:11","12月时候","文本"],["s","10-16 13:46","客户，你如果12月来学习的话，可以了解一下体德成都校区12月9号的班次啊，你这个班次学费可以优惠1500","文本"],["s","10-16 13:47","住宿费也便宜一点，双人间是500一个月","文本"],["s","10-16 13:47","[图片]","文本"],["s","10-16 13:47","[图片]","文本"],["s","10-16 13:48","[聊天记录]","文本"],["c","10-16 13:51","[呲牙]","文本"],["c","10-16 13:51","7号去","文本"],["c","10-16 13:51","那我提前","文本"],["c","10-16 13:51","可以的老师","文本"],["c","10-16 13:52","我还是去不了","文本"],["c","10-16 13:52","[捂脸]","文本"],["c","10-16 13:52","这在成都嘛","文本"],["c","10-16 13:52","不对哥","文本"],["c","10-16 13:54","我想想老师，我看去成都还是南京","文本"],["s","10-16 14:14","可以的，你考虑一下","文本"],["s","10-16 14:14","对的，这是成都校区，因为是首期班，所以有优惠，过了这个班，就和其他校区都是一样的了[呲牙]","文本"],["s","10-16 14:16","因为你是12月来，所以跟你说下","文本"],["c","10-16 14:18","[表情]","文本"],["s","11-09 14:06","客户，11.12.1月的班级参加跨年优惠哦，可以优惠1200[嘿哈][嘿哈]","文本"],["s","11-09 14:07","你跟主管提了离职的事没","文本"],["c","11-09 14:07","[OK]","文本"],["s","11-09 14:07","我帮你操作就可以","文本"],["c","11-09 14:07","好的","文本"],["s","11-09 14:07","你定的新国职是21800，21800-1200-500=20100，你到时候补齐这个学费就可以[呲牙][呲牙]","文本"],["c","11-09 14:07","12月咋参加老师","文本"],["c","11-09 14:13","14号离职，下个月14办理","文本"],["s","11-09 14:15","那16号的班应该来得及","文本"],["s","11-09 14:15","[图片]","文本"],["c","11-09 14:16","挺近的应该来得及","文本"],["s","11-09 14:37","ok","文本"]],"marks":{"16c1":[[70,1],[79,1],[84,2],[86,2],[120,2],[152,1],[154,2],[155,2],[158,1],[157,2]]},"tags":{"16c1":{"84":["4"],"86":["4"],"120":["4"],"154":["4"],"155":["4"],"157":["4"]}}}},"groups":{"02":{"bad":"b02","good":"客户·商量过了","type":"场景 4 · 要跟家里商量：给他一个能带回家的说法"},"11":{"bad":"b11","good":"客户·怕考不过先交订金","type":"场景 6 · 怕理论学得慢、怕考不过：只安慰「不会很难的」，没讲怎么教怎么考"},"c1":{"bad":"bc1","good":"客户·先定1月成都班","type":"候选 1 · 场景 5 · 「还没放假 我在考虑下」：没问考虑什么，只回「时间安排好跟我说」"},"16c1":{"bad":"b16c1","good":"客户·跟家里商量好了","type":"候选 1 · 场景 5 · 价值讲完后「年后去」：只回「随时保持联系」，没定年后哪期班"}}}</script>
+
+<script>
+/* 卡内「要点版 / 完整版」：完整版左右两栏并排、各自滚动。
+   数据在 #xfData，切到完整版才渲染（全站两千多条，不能进首屏 DOM）。
+   由 _状态/建异议处理页.py 生成，改配置重跑即可，别手改这一段。 */
+(function () {
+  var el = document.getElementById('xfData');
+  if (!el) return;
+  var D;
+  try { D = JSON.parse(el.textContent); } catch (e) { return; }
+  var MEDIA = { '图片': 1, '表情': 1, '文件': 1, '链接': 1, '语音': 1, '视频': 1, '聊天记录': 1, '14': 1, '28': 1 };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+
+  /* marks: [[句子下标, 1=卡里用到 / 2=卡里标红绿的那句], ...]
+     同一段会话被多组引用，标记按组传进来 —— 切 01 只标 01 用到的句子。
+     tags: {句子下标: ["1","4"]} —— 这句在完成哪一项（①自我介绍 ②称呼客户 ③说明来意 ④客户回应）。
+     一套口径来自《接通建联》页，颜色不另起一套。 */
+  var TG = { '1': ['#2563EB', '①', '#E8EFFF'], '2': ['#7C3AED', '②', '#F1EBFF'], '3': ['#0E9F6E', '③', '#E6F9F1'], '4': ['#D97706', '④', '#FFF4DF'] };
+  /* 句子上方那个小标签要写全：光一个 ④ 看到中间就忘了是啥意思。
+     要点条（xf-band）里只留圈号，不重复名称。 */
+  var TN = { '1': '先接住', '2': '识别真正卡点', '3': '再举证回应', '4': '可执行下一步' };
+
+  function render(t, marks, tags, notes) {
+    if (!t || !t.m || !t.m.length) return '<div class="xf-empty">这段记录没有取到原文</div>';
+    var M = {}, k;
+    for (k = 0; k < (marks || []).length; k++) M[marks[k][0]] = marks[k][1];
+    /* notes: [{i:完整版下标, k:'1', t:'一句要点'}] —— 在这条消息前插一条要点说明，
+       和要点版里那条一模一样，切过去位置也对得上 */
+    var NB = {};
+    for (k = 0; k < (notes || []).length; k++) NB[notes[k].i] = notes[k];
+    var out = [], lastDay = '';
+    for (var i = 0; i < t.m.length; i++) {
+      var m = t.m[i];
+      if (NB[i]) {
+        var NC = TG[NB[i].k] || ['#8A8A8A', '', '#F2F2F2'];
+        out.push('<div class="xf-band xf-note" style="color:' + NC[0] + ';background:' + (NC[2] || '#F2F2F2')
+          + ';border-left-color:' + NC[0] + '"><b>' + NC[1] + '</b> ' + esc(NB[i].t) + '</div>');
+      }
+      if (m[0] === 'band') { out.push('<div class="xf-band">' + esc(m[2]) + '</div>'); continue; }
+      var day = String(m[1] || '').slice(0, 5);
+      if (day && day !== lastDay) {
+        /* t.lab 可选：按天给「10 月 7 日 周三 · 建联 → 讲证书」这种带标题的日头。
+           不给就还是默认的小日期条，老页面行为不变。 */
+        var L = (t.lab || {})[day];
+        if (L) {
+          out.push('<div class="xf-dayhd"><b>' + esc(L[0]) + '</b>'
+            + (L[1] ? '<span>' + esc(L[1]) + '</span>' : '') + '</div>');
+        } else {
+          out.push('<div class="xf-day"><span>' + esc(day) + '</span></div>');
+        }
+        lastDay = day;
+      }
+      var who = m[0] === 'c' ? 'c' : 's';
+      var f = M[i] || 0;
+      var media = !!MEDIA[m[3]];
+      var tg = (tags || {})[i] || [];
+      var cls = 'xf-r ' + who + (media ? ' m' : '') + (tg.length ? ' tg' : '')
+        + (f === 2 ? ' hit2' : (f === 1 ? ' hit1' : ''));
+      var bcls = 'xf-bub' + (media ? ' media' : '');
+      var tm = m[1] ? ' title="' + esc(m[1]) + '"' : '';
+      var chips = '', bar = '';
+      if (tg.length) {
+        chips = '<div class="xf-chips">';
+        for (var q = 0; q < tg.length; q++) {
+          var C = TG[tg[q]] || ['#8A8A8A', ''];
+          chips += '<span class="xf-chip" style="background:' + C[0] + '">' + C[1]
+            + (TN[tg[q]] ? ' ' + TN[tg[q]] : '') + '</span>';
+        }
+        chips += '</div>';
+        /* 一句同属两项时色条画双色（接通页的做法）——硬分段，不用渐变过渡 */
+        var stops = [];
+        for (var r = 0; r < tg.length; r++) {
+          var c2 = (TG[tg[r]] || ['#8A8A8A'])[0];
+          stops.push(c2 + ' ' + (100 * r / tg.length) + '%');
+          stops.push(c2 + ' ' + (100 * (r + 1) / tg.length) + '%');
+        }
+        bar = '<i class="xf-tgbar" style="background:' +
+          (tg.length > 1 ? 'linear-gradient(' + stops.join(',') + ')' : stops[0].split(' ')[0]) + '"></i>';
+      }
+      out.push('<div class="' + cls + '">' + chips
+        + '<div class="xf-nm">' + (who === 'c' ? '客户' : '老师') + '</div>'
+        + '<div class="' + bcls + '"' + tm + '>' + bar + esc(m[2]) + '</div></div>');
+    }
+    return out.join('');
+  }
+
+  /* 自己算位移，比 scrollIntoView 稳（嵌套滚动容器里 smooth 经常不动） */
+  function center(chat, hit, smooth) {
+    if (!hit) return false;
+    var cr = chat.getBoundingClientRect(), hr = hit.getBoundingClientRect();
+    var top = Math.max(0, chat.scrollTop + (hr.top - cr.top) - chat.clientHeight / 2 + hr.height / 2);
+    if (smooth && chat.scrollTo) chat.scrollTo({ top: top, behavior: 'smooth' });
+    else chat.scrollTop = top;
+    return true;
+  }
+
+  function load(card, no) {
+    var g = D.groups[no];
+    if (!g) return;
+    var chats = card.querySelectorAll('.xfchat');
+    for (var i = 0; i < chats.length; i++) {
+      if (chats[i].getAttribute('data-done')) continue;
+      var side = chats[i].getAttribute('data-xside'), t, mk, tg = {}, nt = [];
+      if (side === 'bad') { t = D.bad[g.bad] || {}; mk = t.marks || []; }
+      else {
+        t = D.good[g.good] || {};
+        mk = (t.marks || {})[no];
+        tg = (t.tags || {})[no] || {};
+        nt = (t.notes || {})[no] || [];
+      }
+      chats[i].innerHTML = render(t, mk, tg, nt);
+      chats[i].setAttribute('data-done', '1');
+    }
+  }
+
+  function setMode(card, m) {
+    var btns = card.querySelectorAll('.xrmode');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-xmode') === m);
+    }
+    var panes = card.querySelectorAll('[data-xmode-pane]');
+    for (var j = 0; j < panes.length; j++) {
+      panes[j].hidden = panes[j].getAttribute('data-xmode-pane') !== m;
+    }
+    if (m !== 'full') return;
+    var no = card.getAttribute('data-xno');
+    load(card, no);
+    // 短记录：两侧各自停在对照处，一左一右同一屏看「同一处怎么答」。
+    // 长记录（整条线索，如接通页 242 条）：回到开头 —— 硬居中会把日头和第一天开头挤出去，
+    // 读者反而不知道从哪看起；要对齐到某一句用栏里的「跳到对照处」。
+    var chats = card.querySelectorAll('.xfchat');
+    for (var k = 0; k < chats.length; k++) {
+      var ch = chats[k];
+      if (ch.querySelectorAll('.xf-r').length > 60) { ch.scrollTop = 0; continue; }
+      center(ch, ch.querySelector('.hit2') || ch.querySelector('.hit1'), false);
+    }
+    // 切完把「切换条 + 两栏」框进一屏：以切换条为锚，不用再上下找
+    var wrap = card.querySelector('.xfwrap'), bar = card.querySelector('.xrmodes');
+    if (!wrap || !bar) return;
+    var rb = bar.getBoundingClientRect(), rw = wrap.getBoundingClientRect();
+    if (rb.top < 66 || rw.bottom > window.innerHeight - 6) {
+      var cur = window.pageYOffset || document.documentElement.scrollTop;
+      var y = Math.max(0, cur + rb.top - 68);
+      // 远距离用平滑滚动会拖两秒（主页面 html 还设了 scroll-behavior:smooth），
+      // 这里临时关掉它直接跳；只在近处才滑一下
+      if (Math.abs(y - cur) > window.innerHeight * 1.2) {
+        var root = document.documentElement, old = root.style.scrollBehavior;
+        root.style.scrollBehavior = 'auto';
+        window.scrollTo(0, y);
+        root.style.scrollBehavior = old;
+      } else {
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t.closest) return;
+    var b = t.closest('.xrmode');
+    if (b) {
+      var card = b.closest('article');
+      if (card) setMode(card, b.getAttribute('data-xmode'));
+      return;
+    }
+    var j = t.closest('.xfjump');
+    if (j) {
+      var col = j.closest('.xfcol');
+      var chat = col && col.querySelector('.xfchat');
+      if (!chat) return;
+      if (!center(chat, chat.querySelector('.hit2') || chat.querySelector('.hit1'), true)) {
+        var old = j.textContent;
+        j.textContent = '这组没有标出的句子';
+        setTimeout(function () { j.textContent = old; }, 1400);
+      }
+    }
+  });
+})();
+</script>
+<!--XR-DATA-E-->
+</body>
+</html>
